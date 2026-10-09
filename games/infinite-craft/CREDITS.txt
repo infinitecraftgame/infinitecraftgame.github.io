@@ -1,0 +1,13 @@
+Infinite Craft
+Original game by Neal Agarwal: https://neal.fun/infinite-craft/
+Local frontend copied from the user-specified https://infinite-craft.com/infinite-craft/ version.
+
+Known recipe database: InfiniteCraftWiki by expitau
+https://github.com/expitau/InfiniteCraftWiki
+Source snapshot retrieved 2026-10-09: web/data/index/idx-1..8.json and web/data/data/dat-1..78.json.
+The database project credits Neal Agarwal, Reu Zuidema, fan87 and Jcw87.
+6,671,590 source rows; 69 duplicate rows removed; 6,671,521 distinct recipes retained.
+Original recipe results and emoji are retained. No synthetic fallback recipes are generated.
+
+Local integration: relative asset paths, single game route, static recipe lookup, lazy binary recipe shards and bounded in-memory cache. PHP and external API dependency removed. Portal advertising, analytics and navigation removed in the previous local version.
+Original library copyright notices are retained in JavaScript files.
