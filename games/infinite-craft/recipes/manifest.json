@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "recipes": 6671521,
+  "elements": 793068,
+  "sourceRows": 6671590,
+  "ambiguousPairsExcluded": 0,
+  "duplicateRows": 69,
+  "pairBuckets": 256,
+  "nameBuckets": 64,
+  "elementChunkSize": 4096,
+  "source": "https://github.com/expitau/InfiniteCraftWiki"
+}
