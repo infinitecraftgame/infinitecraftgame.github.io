@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinite Craft Nature Recipes — Forest, Mountain, Ocean &amp; Every Landscape</title>
+<meta name="description" content="Infinite Craft nature recipes: make Forest, Mountain, Ocean, River, Desert, Beach, Storm and every landscape. Full chains with unlock order and cross-links.">
+<link rel="canonical" href="https://infinitecraftgame.github.io/nature-recipes/">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta property="og:title" content="Infinite Craft Nature Recipes — Forest, Mountain, Ocean &amp; Every Landscape">
+<meta property="og:description" content="Full chains for Forest, Mountain, Ocean, River, Desert, Beach, Storm and every natural element in Infinite Craft.">
+<meta property="og:image" content="images/nature-recipes-og.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://infinitecraftgame.github.io/nature-recipes/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infinite Craft Nature Recipes — Every Landscape Chain">
+<meta name="twitter:description" content="Forest, Mountain, Ocean, River, Desert, Beach, Storm and more. Full chains.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Infinite Craft Game">
+<meta name="keywords" content="infinite craft nature recipes, how to make forest in infinite craft, infinite craft mountain, infinite craft ocean, infinite craft river, infinite craft desert, infinite craft beach, infinite craft tree, infinite craft volcano, infinite craft storm, infinite craft cave, infinite craft crystal">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://infinitecraftgame.github.io/nature-recipes/#page",
+      "name": "Infinite Craft Nature Recipes",
+      "description": "Every nature recipe in Infinite Craft, grouped by landscape type. Full chains for Forest, Mountain, Ocean, River, Desert, Beach, Storm, and more.",
+      "url": "https://infinitecraftgame.github.io/nature-recipes/",
+      "isPartOf": {"@id": "https://infinitecraftgame.github.io/recipes/#page"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://infinitecraftgame.github.io/nature-recipes/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://infinitecraftgame.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Recipes", "item": "https://infinitecraftgame.github.io/recipes/"},
+        {"@type": "ListItem", "position": 3, "name": "Nature", "item": "https://infinitecraftgame.github.io/nature-recipes/"}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0d1c;
+  --text:#eef0ff;
+  --dim:#8f9bc4;
+  --r:14px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  line-height:1.7;font-size:16px;
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 18% 6%, rgba(16,185,129,.14), transparent 42%),
+    radial-gradient(ellipse at 82% 4%, rgba(56,189,248,.12), transparent 42%),
+    radial-gradient(ellipse at 50% 97%, rgba(163,230,53,.1), transparent 50%),
+    var(--bg);
+  background-attachment:fixed;
+}
+a{color:#22d3ee;text-decoration:none;transition:color .2s}
+a:hover{color:#f472b6}
+img{max-width:100%;height:auto;display:block}
+
+.nat-shell{display:flex;max-width:1280px;margin:0 auto;min-height:100vh}
+
+.nat-rail{
+  width:260px;flex-shrink:0;
+  background:linear-gradient(180deg,rgba(22,27,48,.85),rgba(15,18,32,.95));
+  backdrop-filter:blur(12px);
+  border-right:1px solid rgba(139,92,246,.18);
+  padding:24px 0;
+  position:sticky;top:0;height:100vh;
+  overflow-y:auto;
+  display:flex;flex-direction:column;
+}
+.nat-brand{
+  display:flex;align-items:center;gap:10px;
+  padding:0 20px 20px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  margin-bottom:16px;
+}
+.nat-brand .nat-mark{
+  font-size:2rem;line-height:1;
+  filter:drop-shadow(0 2px 8px rgba(34,211,238,.5));
+}
+.nat-brand .nat-name{
+  font-size:1.15rem;font-weight:800;
+  background:linear-gradient(135deg,#a78bfa,#22d3ee,#f472b6);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.nat-rail nav{flex:1;display:flex;flex-direction:column;gap:3px;padding:0 12px}
+.nat-rail nav a{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 14px;border-radius:10px;
+  color:var(--dim);font-size:.92rem;font-weight:500;
+  transition:all .25s;
+}
+.nat-rail nav a .nat-ico{font-size:1.15rem;width:24px;text-align:center}
+.nat-rail nav a:nth-child(1):hover,.nat-rail nav a:nth-child(1).on{background:linear-gradient(90deg,rgba(244,114,182,.22),transparent);color:#f472b6;box-shadow:inset 3px 0 0 #f472b6}
+.nat-rail nav a:nth-child(2):hover,.nat-rail nav a:nth-child(2).on{background:linear-gradient(90deg,rgba(167,139,250,.22),transparent);color:#a78bfa;box-shadow:inset 3px 0 0 #a78bfa}
+.nat-rail nav a:nth-child(3):hover,.nat-rail nav a:nth-child(3).on{background:linear-gradient(90deg,rgba(34,211,238,.22),transparent);color:#22d3ee;box-shadow:inset 3px 0 0 #22d3ee}
+.nat-rail nav a:nth-child(4):hover,.nat-rail nav a:nth-child(4).on{background:linear-gradient(90deg,rgba(16,185,129,.22),transparent);color:#10b981;box-shadow:inset 3px 0 0 #10b981}
+.nat-rail nav a:nth-child(5):hover,.nat-rail nav a:nth-child(5).on{background:linear-gradient(90deg,rgba(56,189,248,.22),transparent);color:#38bdf8;box-shadow:inset 3px 0 0 #38bdf8}
+.nat-rail nav a:nth-child(6):hover,.nat-rail nav a:nth-child(6).on{background:linear-gradient(90deg,rgba(251,113,133,.22),transparent);color:#fb7185;box-shadow:inset 3px 0 0 #fb7185}
+.nat-rail nav a:nth-child(7):hover,.nat-rail nav a:nth-child(7).on{background:linear-gradient(90deg,rgba(139,92,246,.22),transparent);color:#8b5cf6;box-shadow:inset 3px 0 0 #8b5cf6}
+.nat-rail nav a:nth-child(8):hover,.nat-rail nav a:nth-child(8).on{background:linear-gradient(90deg,rgba(251,146,60,.22),transparent);color:#fb923c;box-shadow:inset 3px 0 0 #fb923c}
+.nat-rail nav a:nth-child(9):hover,.nat-rail nav a:nth-child(9).on{background:linear-gradient(90deg,rgba(251,191,36,.22),transparent);color:#fbbf24;box-shadow:inset 3px 0 0 #fbbf24}
+.nat-dropdown{
+  padding:12px;border-top:1px solid rgba(139,92,246,.18);
+  margin-top:12px;
+}
+.nat-dropdown details{font-size:.88rem}
+.nat-dropdown summary{
+  color:var(--dim);cursor:pointer;padding:8px 14px;
+  border-radius:10px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:8px;
+  transition:color .2s;
+}
+.nat-dropdown summary:hover{color:#a78bfa}
+.nat-dropdown summary::-webkit-details-marker{display:none}
+.nat-dropdown summary::after{content:'▸';margin-left:auto;transition:transform .2s}
+.nat-dropdown details[open] summary::after{transform:rotate(90deg)}
+.nat-dropdown details a{
+  display:flex;align-items:center;gap:10px;
+  padding:8px 14px 8px 30px;border-radius:8px;
+  color:var(--dim);font-size:.85rem;transition:all .2s;
+}
+.nat-dropdown details a:hover{
+  background:linear-gradient(90deg,rgba(167,139,250,.15),transparent);
+  color:#a78bfa;box-shadow:inset 2px 0 0 #a78bfa;
+}
+
+.nat-stage{flex:1;padding:0 28px 60px;min-width:0}
+
+.nat-crumb{
+  padding:24px 0 0;
+  font-size:.82rem;color:var(--dim);
+  display:flex;align-items:center;gap:6px;
+}
+.nat-crumb a{color:var(--dim)}
+.nat-crumb a:hover{color:#22d3ee}
+.nat-crumb .sep{opacity:.5}
+
+.nat-head{
+  padding:20px 0 26px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  position:relative;
+}
+.nat-head::after{
+  content:'';
+  position:absolute;bottom:-1px;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,#10b981,#38bdf8,#a3e635,transparent);
+  opacity:.55;
+}
+.nat-head h1{
+  font-size:clamp(1.5rem,3vw,2.15rem);
+  font-weight:900;line-height:1.25;
+  background:linear-gradient(135deg,#fff 0%,#34d399 35%,#38bdf8 70%,#a3e635 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:12px;
+}
+.nat-head .nat-lede{
+  color:var(--dim);font-size:1.02rem;max-width:760px;
+  margin-bottom:12px;
+}
+.nat-head .nat-lede + .nat-lede{
+  font-size:.94rem;
+}
+.nat-head .nat-lede strong{color:var(--text);font-weight:800}
+
+/* Quick chips */
+.nat-quick{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  margin:26px 0 36px;
+}
+.nat-quick-chip{
+  padding:16px 14px;
+  border-radius:12px;
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  text-align:center;
+  transition:all .25s;
+  text-decoration:none;
+}
+.nat-quick-chip:nth-child(1){border-top:3px solid #34d399}
+.nat-quick-chip:nth-child(2){border-top:3px solid #38bdf8}
+.nat-quick-chip:nth-child(3){border-top:3px solid #a3e635}
+.nat-quick-chip:nth-child(4){border-top:3px solid #fb923c}
+.nat-quick-chip:nth-child(1):hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(52,211,153,.22)}
+.nat-quick-chip:nth-child(2):hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(56,189,248,.22)}
+.nat-quick-chip:nth-child(3):hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(163,230,53,.22)}
+.nat-quick-chip:nth-child(4):hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(251,146,60,.22)}
+.nat-quick-chip .nat-qc-emoji{
+  font-size:1.6rem;line-height:1;
+  margin-bottom:8px;display:block;
+}
+.nat-quick-chip .nat-qc-name{
+  font-size:.85rem;font-weight:900;
+  margin-bottom:4px;
+  display:block;
+  color:var(--text);
+}
+.nat-quick-chip .nat-qc-formula{
+  font-size:.7rem;color:var(--dim);
+  font-family:'Consolas','Monaco',monospace;
+  display:block;
+  line-height:1.4;
+}
+
+/* Foundation */
+.nat-foundation{
+  margin:0 0 40px;
+  padding:26px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(16,185,129,.08),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(16,185,129,.2);
+}
+.nat-foundation h2{
+  font-size:1.1rem;font-weight:900;color:#34d399;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.nat-foundation > p{
+  font-size:.88rem;color:var(--dim);margin-bottom:20px;line-height:1.65;
+}
+.nat-foundation > p strong{color:var(--text);font-weight:800}
+.nat-found-flow{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.nat-flow-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 16px;
+  border-radius:10px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(16,185,129,.12);
+  font-size:.85rem;
+}
+.nat-flow-row .nat-flow-num{
+  flex-shrink:0;
+  width:24px;height:24px;
+  border-radius:6px;
+  display:inline-flex;
+  align-items:center;justify-content:center;
+  font-size:.7rem;
+  font-weight:900;
+  color:#fff;
+  background:linear-gradient(135deg,#10b981,#34d399);
+}
+.nat-flow-row .nat-flow-formula{
+  flex:1;
+  color:var(--text);
+  font-weight:700;
+}
+.nat-flow-row .nat-flow-formula .nat-flow-hint{
+  color:var(--dim);
+  font-weight:500;
+  font-size:.76rem;
+  margin-left:6px;
+}
+.nat-flow-row .nat-flow-result{
+  flex-shrink:0;
+  color:#34d399;
+  font-weight:800;
+  font-size:.88rem;
+}
+.nat-flow-row.nat-flow-base .nat-flow-result{color:#a3e635}
+.nat-flow-row.nat-flow-base{background:linear-gradient(135deg,rgba(163,230,53,.08),rgba(15,18,32,.55));border-color:rgba(163,230,53,.25)}
+
+/* Screenshots */
+.nat-shot{
+  margin:0 0 40px;
+  padding:22px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(56,189,248,.06),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(56,189,248,.15);
+}
+.nat-shot-head{
+  font-size:1.05rem;font-weight:900;color:#38bdf8;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.nat-shot > p{
+  font-size:.88rem;color:var(--dim);margin-bottom:18px;line-height:1.65;
+  max-width:820px;
+}
+.nat-shot > p strong{color:var(--text);font-weight:800}
+.nat-shot-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+.nat-shot-card{
+  padding:14px;
+  border-radius:10px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(56,189,248,.15);
+}
+.nat-shot-card img{
+  border-radius:8px;
+  border:1px solid rgba(56,189,248,.2);
+  box-shadow:0 4px 14px rgba(0,0,0,.3);
+}
+.nat-shot-card .nat-shot-cap{
+  margin-top:10px;
+  font-size:.76rem;
+  color:var(--dim);
+  line-height:1.5;
+}
+.nat-shot-card .nat-shot-cap strong{color:var(--text);font-weight:800}
+
+/* Sections */
+.nat-section{
+  margin:0 0 40px;
+}
+.nat-section-head{
+  font-size:1.15rem;font-weight:900;
+  margin-bottom:8px;
+  display:flex;align-items:center;gap:10px;
+}
+.nat-section-head .nat-sh-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;
+  font-size:1.15rem;flex-shrink:0;
+}
+.nat-section-head.nat-sh-land .nat-sh-badge{background:linear-gradient(135deg,#a3e635,#84cc16);box-shadow:0 4px 14px rgba(163,230,53,.35)}
+.nat-section-head.nat-sh-water .nat-sh-badge{background:linear-gradient(135deg,#38bdf8,#0ea5e9);box-shadow:0 4px 14px rgba(56,189,248,.35)}
+.nat-section-head.nat-sh-veg .nat-sh-badge{background:linear-gradient(135deg,#10b981,#22c55e);box-shadow:0 4px 14px rgba(16,185,129,.35)}
+.nat-section-head.nat-sh-sky .nat-sh-badge{background:linear-gradient(135deg,#a78bfa,#8b5cf6);box-shadow:0 4px 14px rgba(167,139,250,.35)}
+.nat-section-head.nat-sh-under .nat-sh-badge{background:linear-gradient(135deg,#fb923c,#f97316);box-shadow:0 4px 14px rgba(251,146,60,.35)}
+.nat-section > p{
+  font-size:.9rem;color:var(--dim);
+  margin-bottom:20px;line-height:1.65;
+  max-width:820px;
+}
+.nat-section > p strong{color:var(--text);font-weight:800}
+
+.nat-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+.nat-card{
+  padding:20px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  border-top:4px solid;
+  transition:all .25s;
+  display:flex;
+  flex-direction:column;
+}
+.nat-card:nth-child(1){border-top-color:#10b981}
+.nat-card:nth-child(2){border-top-color:#38bdf8}
+.nat-card:nth-child(3){border-top-color:#a3e635}
+.nat-card:nth-child(4){border-top-color:#fb7185}
+.nat-card:nth-child(5){border-top-color:#a78bfa}
+.nat-card:nth-child(6){border-top-color:#fb923c}
+.nat-card:nth-child(1):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(16,185,129,.22)}
+.nat-card:nth-child(2):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(56,189,248,.22)}
+.nat-card:nth-child(3):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(163,230,53,.22)}
+.nat-card:nth-child(4):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(251,113,133,.22)}
+.nat-card:nth-child(5):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(167,139,250,.22)}
+.nat-card:nth-child(6):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(251,146,60,.22)}
+.nat-card .nat-c-emoji{
+  font-size:1.7rem;line-height:1;
+  margin-bottom:10px;
+}
+.nat-card .nat-c-name{
+  font-size:1rem;font-weight:900;
+  margin-bottom:8px;color:var(--text);
+}
+.nat-card .nat-c-formula{
+  font-size:.8rem;font-weight:800;
+  padding:8px 12px;
+  border-radius:8px;
+  background:rgba(15,18,32,.65);
+  border:1px solid rgba(139,92,246,.15);
+  color:#22d3ee;
+  margin-bottom:10px;
+  text-align:center;
+  font-family:'Consolas','Monaco',monospace;
+  line-height:1.5;
+}
+.nat-card .nat-c-text{
+  font-size:.8rem;color:var(--dim);
+  line-height:1.55;flex:1;
+}
+.nat-card .nat-c-text strong{color:var(--text);font-weight:800}
+
+/* Landform table */
+.nat-table{
+  margin:0 0 40px;
+  padding:24px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.12);
+}
+.nat-table h2{
+  font-size:1.1rem;font-weight:900;
+  margin-bottom:8px;
+  display:flex;align-items:center;gap:10px;
+}
+.nat-table h2 .nat-table-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:9px;
+  font-size:1.1rem;
+  background:linear-gradient(135deg,#a3e635,#22c55e);
+  box-shadow:0 4px 14px rgba(163,230,53,.35);
+}
+.nat-table > p{
+  font-size:.86rem;color:var(--dim);margin-bottom:16px;line-height:1.6;
+}
+.nat-table table{
+  width:100%;
+  border-collapse:collapse;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid rgba(139,92,246,.15);
+  background:rgba(15,18,32,.5);
+}
+.nat-table th,
+.nat-table td{
+  padding:11px 14px;
+  text-align:left;
+  font-size:.82rem;
+  border-bottom:1px solid rgba(139,92,246,.06);
+}
+.nat-table thead{
+  background:linear-gradient(135deg,rgba(163,230,53,.15),rgba(56,189,248,.08));
+}
+.nat-table th{
+  font-weight:800;
+  font-size:.76rem;
+  color:var(--text);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  border-bottom:1px solid rgba(163,230,53,.25);
+}
+.nat-table tbody tr:last-child td{border-bottom:none}
+.nat-table tbody tr:hover{background:rgba(163,230,53,.04)}
+.nat-table .nat-t-name{color:var(--text);font-weight:700}
+.nat-table .nat-t-formula{
+  color:#22d3ee;
+  font-family:'Consolas','Monaco',monospace;
+  font-weight:700;
+}
+.nat-table .nat-t-use{color:var(--dim)}
+
+/* Cross categories */
+.nat-cross{
+  margin:0 0 40px;
+  padding:26px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.12);
+}
+.nat-cross h2{
+  font-size:1.15rem;font-weight:900;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.nat-cross h2 .nat-cross-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;
+  font-size:1.15rem;
+  background:linear-gradient(135deg,#a78bfa,#22d3ee);
+  box-shadow:0 4px 14px rgba(167,139,250,.35);
+}
+.nat-cross > p{
+  font-size:.88rem;color:var(--dim);
+  margin-bottom:20px;line-height:1.65;
+}
+.nat-cross > p strong{color:var(--text);font-weight:800}
+.nat-cross-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+.nat-cross-card{
+  padding:18px 20px;
+  border-radius:12px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(139,92,246,.12);
+  border-left:4px solid;
+  transition:all .25s;
+  text-decoration:none;
+}
+.nat-cross-card:nth-child(1){border-left-color:#34d399}
+.nat-cross-card:nth-child(2){border-left-color:#38bdf8}
+.nat-cross-card:nth-child(3){border-left-color:#fbbf24}
+.nat-cross-card:nth-child(4){border-left-color:#a78bfa}
+.nat-cross-card:nth-child(5){border-left-color:#fb7185}
+.nat-cross-card:nth-child(6){border-left-color:#a3e635}
+.nat-cross-card:hover{
+  background:rgba(15,18,32,.8);
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+.nat-cross-card .nat-cc-title{
+  font-size:.88rem;
+  font-weight:800;
+  margin-bottom:4px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.nat-cross-card .nat-cc-text{
+  font-size:.78rem;
+  color:var(--dim);
+  line-height:1.5;
+  margin-bottom:8px;
+}
+.nat-cross-card .nat-cc-link{
+  font-size:.78rem;
+  font-weight:700;
+  color:#22d3ee;
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+}
+
+/* FAQ */
+.nat-faq{
+  margin:0 0 40px;
+}
+.nat-faq h2{
+  font-size:1.15rem;font-weight:900;
+  margin-bottom:18px;display:flex;align-items:center;gap:10px;
+}
+.nat-faq h2 .nat-faq-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;
+  font-size:1.15rem;
+  background:linear-gradient(135deg,#34d399,#38bdf8);
+  box-shadow:0 4px 14px rgba(52,211,153,.35);
+}
+.nat-faq-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+.nat-faq-item{
+  padding:18px 20px;
+  border-radius:12px;
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.1);
+  border-left:3px solid #34d399;
+}
+.nat-faq-item .nat-fq-q{
+  font-size:.88rem;
+  font-weight:800;
+  margin-bottom:6px;
+  display:flex;
+  align-items:flex-start;
+  gap:8px;
+}
+.nat-faq-item .nat-fq-q::before{
+  content:'Q.';
+  color:#34d399;
+  font-weight:900;
+  flex-shrink:0;
+}
+.nat-faq-item .nat-fq-a{
+  font-size:.82rem;
+  color:var(--dim);
+  line-height:1.6;
+  padding-left:22px;
+}
+.nat-faq-item .nat-fq-a a{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+}
+.nat-faq-item .nat-fq-a a:hover{color:#f472b6}
+
+.nat-inline{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+  transition:all .2s;
+}
+.nat-inline:hover{color:#f472b6;border-bottom-color:rgba(244,114,182,.6)}
+
+.nat-foot{
+  text-align:center;padding:36px 0 20px;
+  border-top:1px solid rgba(139,92,246,.18);
+  margin-top:52px;
+  font-size:.82rem;color:var(--dim);
+  position:relative;
+}
+.nat-foot::before{
+  content:'';
+  position:absolute;top:-1px;left:20%;right:20%;height:2px;
+  background:linear-gradient(90deg,transparent,#10b981,#38bdf8,#a3e635,transparent);
+  opacity:.55;
+}
+.nat-foot nav{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;
+  margin-bottom:12px;
+}
+.nat-foot nav a{color:var(--dim);font-size:.82rem;transition:color .2s}
+.nat-foot nav a:nth-child(1):hover{color:#f472b6}
+.nat-foot nav a:nth-child(2):hover{color:#a78bfa}
+.nat-foot nav a:nth-child(3):hover{color:#22d3ee}
+.nat-foot nav a:nth-child(4):hover{color:#fb923c}
+.nat-foot nav a:nth-child(5):hover{color:#fbbf24}
+.nat-foot nav a:nth-child(6):hover{color:#10b981}
+.nat-foot nav a:nth-child(7):hover{color:#fb7185}
+.nat-foot nav a:nth-child(8):hover{color:#38bdf8}
+.nat-foot nav a:nth-child(9):hover{color:#a78bfa}
+.nat-foot nav a:nth-child(10):hover{color:#f472b6}
+
+@media(max-width:960px){
+  .nat-shell{flex-direction:column}
+  .nat-rail{
+    width:100%;height:auto;position:static;
+    flex-direction:row;flex-wrap:wrap;
+    padding:12px;gap:8px;
+    border-right:none;border-bottom:1px solid rgba(139,92,246,.18);
+  }
+  .nat-brand{width:100%;justify-content:center;border:none;padding:0 0 8px;margin:0}
+  .nat-rail nav{flex-direction:row;flex-wrap:wrap;padding:0}
+  .nat-rail nav a{padding:8px 12px;font-size:.82rem}
+  .nat-dropdown{width:100%;border:none;padding:0}
+  .nat-stage{padding:0 16px 40px}
+  .nat-quick{grid-template-columns:1fr 1fr}
+  .nat-grid{grid-template-columns:repeat(2,1fr)}
+  .nat-shot-grid{grid-template-columns:1fr}
+  .nat-cross-grid{grid-template-columns:1fr}
+  .nat-faq-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .nat-rail nav a .nat-nav-text{display:none}
+  .nat-quick{grid-template-columns:1fr}
+  .nat-grid{grid-template-columns:1fr}
+}
+</style>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7305083056611385"
+     crossorigin="anonymous"></script>
+<style id="ic-ad-styles">
+main > .ic-ad-placement{
+  display:flow-root;
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  margin:18px 0;
+  padding:12px;
+  border:1px solid rgba(139,92,246,.18);
+  border-radius:16px;
+  background:linear-gradient(135deg,rgba(139,92,246,.08),rgba(34,211,238,.04)),#11162a;
+}
+main > .ic-ad-placement--top{text-align:center;line-height:0}
+main > :has(+ .ic-ad-placement){margin-bottom:0}
+main > .ic-ad-placement + *{margin-top:0}
+@media(max-width:960px){
+  .ic-ad-placement--top > .adsbygoogle{min-width:0!important;width:100%!important}
+}
+</style>
+</head>
+<body>
+<div class="nat-shell">
+
+<aside class="nat-rail">
+  <div class="nat-brand">
+    <span class="nat-mark">⚗️</span>
+    <span class="nat-name">Infinite Craft</span>
+  </div>
+  <nav>
+    <a href="/"><span class="nat-ico">🏠</span><span class="nat-nav-text">Home</span></a>
+    <a href="/how-to-play"><span class="nat-ico">🎮</span><span class="nat-nav-text">How to Play</span></a>
+    <a href="/recipes"><span class="nat-ico">📖</span><span class="nat-nav-text">All Recipes</span></a>
+    <a href="/how-to-make-life"><span class="nat-ico">🧬</span><span class="nat-nav-text">Make Life</span></a>
+    <a href="/how-to-make-human"><span class="nat-ico">🧑</span><span class="nat-nav-text">Make Human</span></a>
+    <a href="/how-to-make-anime"><span class="nat-ico">🎌</span><span class="nat-nav-text">Make Anime</span></a>
+    <a href="/how-to-make-gojo"><span class="nat-ico">👁️</span><span class="nat-nav-text">Make Gojo</span></a>
+    <a href="/unblocked"><span class="nat-ico">🔓</span><span class="nat-nav-text">Unblocked</span></a>
+    <a href="/similar-games"><span class="nat-ico">🎯</span><span class="nat-nav-text">Similar Games</span></a>
+  </nav>
+  <div class="nat-dropdown">
+    <details>
+      <summary>⋯ More</summary>
+      <a href="/how-to-make-planet">🪐 Make Planet</a>
+      <a href="/how-to-make-japan">🗾 Make Japan</a>
+      <a href="/how-to-make-money">💰 Make Money</a>
+      <a href="/how-to-make-roblox">🟥 Make Roblox</a>
+      <a href="/how-to-make-woman">👩 Make Woman</a>
+      <a href="/how-to-make-man">👨 Make Man</a>
+      <a href="/how-to-make-mud">🟤 Make Mud</a>
+      <a href="/how-to-make-engine">⚙️ Make Engine</a>
+      <a href="/how-to-make-67">6️⃣7️⃣ Make 67</a>
+      <a href="/tips-and-tricks">💡 Tips &amp; Tricks</a>
+      <a href="/faq">❓ FAQ</a>
+      <a href="/changelog">📋 Changelog</a>
+    </details>
+  </div>
+</aside>
+
+<main class="nat-stage">
+
+  <div class="nat-crumb">
+    <a href="/">Home</a>
+    <span class="sep">›</span>
+    <a href="/recipes">Recipes</a>
+    <span class="sep">›</span>
+    <span>Nature</span>
+  </div>
+
+  <div class="ic-ad-placement ic-ad-placement--top">
+<!-- infinitecraftgame-1 -->
+<ins class="adsbygoogle"
+     style="display: inline-block; min-width: 580px; max-width: 580px; width: 580px; height: 400px;"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="4235422509"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+  <header class="nat-head">
+    <h1>Infinite Craft Nature Recipes — Forest, Mountain, Ocean &amp; Every Landscape</h1>
+    <p class="nat-lede">Nature is the branch you build without realizing you are building it. Every recipe on this page comes from combinations you have already made in the first ten minutes of play — <strong>Water + Earth = Plant</strong>, <strong>Fire + Fire = Volcano</strong>, <strong>Earth + Wind = Dust</strong>. There is no hidden prerequisite chain, no letter puzzle, no threshold. The landscape is just there, waiting for you to notice what you can do with it.</p>
+    <p class="nat-lede">That makes nature recipes the easiest category in the game — and the most overlooked. Most players skip straight to <a href="/how-to-make-life" class="nat-inline">Life in Infinite Craft</a> without realizing that the elements they built along the way are themselves usable. Forest, Mountain, Ocean, River, Desert, and Volcano all exist as named elements in your library, and each one opens a different downstream branch.</p>
+  </header>
+
+  <nav class="nat-quick">
+    <a href="#land" class="nat-quick-chip">
+      <span class="nat-qc-emoji">🏔️</span>
+      <span class="nat-qc-name">Mountain</span>
+      <span class="nat-qc-formula">Earth + Earth</span>
+    </a>
+    <a href="#water" class="nat-quick-chip">
+      <span class="nat-qc-emoji">🌊</span>
+      <span class="nat-qc-name">Ocean</span>
+      <span class="nat-qc-formula">Lake + Lake</span>
+    </a>
+    <a href="#vegetation" class="nat-quick-chip">
+      <span class="nat-qc-emoji">🌲</span>
+      <span class="nat-qc-name">Forest</span>
+      <span class="nat-qc-formula">Tree + Tree</span>
+    </a>
+    <a href="#weather" class="nat-quick-chip">
+      <span class="nat-qc-emoji">🌧️</span>
+      <span class="nat-qc-name">Storm</span>
+      <span class="nat-qc-formula">Rain + Wind</span>
+    </a>
+  </nav>
+
+  <section class="nat-foundation">
+    <h2>🌱 The foundation — how every landscape starts</h2>
+    <p>Every element on this page traces back to a small set of chains that all begin with the four starting elements. None of them requires <a href="/how-to-make-human" class="nat-inline">Human in Infinite Craft</a> or any advanced unlock. These are the first real recipes most players make, whether they realize it or not.</p>
+    <div class="nat-found-flow">
+      <div class="nat-flow-row nat-flow-base">
+        <span class="nat-flow-num">01</span>
+        <span class="nat-flow-formula">Water + Water <span class="nat-flow-hint">— the water branch starts here</span></span>
+        <span class="nat-flow-result">Lake</span>
+      </div>
+      <div class="nat-flow-row">
+        <span class="nat-flow-num">02</span>
+        <span class="nat-flow-formula">Lake + Lake</span>
+        <span class="nat-flow-result">Ocean</span>
+      </div>
+      <div class="nat-flow-row nat-flow-base">
+        <span class="nat-flow-num">03</span>
+        <span class="nat-flow-formula">Earth + Water <span class="nat-flow-hint">— the vegetation branch starts here</span></span>
+        <span class="nat-flow-result">Plant</span>
+      </div>
+      <div class="nat-flow-row">
+        <span class="nat-flow-num">04</span>
+        <span class="nat-flow-formula">Plant + Plant</span>
+        <span class="nat-flow-result">Tree</span>
+      </div>
+      <div class="nat-flow-row nat-flow-base">
+        <span class="nat-flow-num">05</span>
+        <span class="nat-flow-formula">Earth + Earth <span class="nat-flow-hint">— the landform branch starts here</span></span>
+        <span class="nat-flow-result">Mountain</span>
+      </div>
+      <div class="nat-flow-row">
+        <span class="nat-flow-num">06</span>
+        <span class="nat-flow-formula">Fire + Fire</span>
+        <span class="nat-flow-result">Volcano</span>
+      </div>
+      <div class="nat-flow-row nat-flow-base">
+        <span class="nat-flow-num">07</span>
+        <span class="nat-flow-formula">Earth + Wind <span class="nat-flow-hint">— the sky branch starts here</span></span>
+        <span class="nat-flow-result">Dust</span>
+      </div>
+      <div class="nat-flow-row">
+        <span class="nat-flow-num">08</span>
+        <span class="nat-flow-formula">Dust + Dust</span>
+        <span class="nat-flow-result">Sand</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="nat-shot">
+    <div class="nat-shot-head">📸 What the nature branch looks like</div>
+    <p>Once you have built the eight foundation elements above, your sidebar shows them grouped together at the top of the library. The screenshots below are from two different save files — one just starting the nature branch, one with the full landscape set unlocked.</p>
+    <div class="nat-shot-grid">
+      <div class="nat-shot-card">
+        <img src="images/nature-recipes-foundation.png" alt="Infinite Craft sidebar showing Water, Lake, Ocean, Plant, Tree, Mountain, Volcano and Dust elements" loading="lazy" width="400" height="240">
+        <p class="nat-shot-cap"><strong>Foundation set in the sidebar.</strong> These eight elements unlock every recipe on this page and several dozen more across other categories.</p>
+      </div>
+      <div class="nat-shot-card">
+        <img src="images/nature-recipes-landscape.png" alt="Infinite Craft canvas showing the full landscape set including Forest, Desert, River and Beach" loading="lazy" width="400" height="240">
+        <p class="nat-shot-cap"><strong>Full landscape set.</strong> Forest, Desert, River, Beach and Cave visible on the canvas after building from the same foundation.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="ic-ad-placement ic-ad-placement--middle">
+<!-- infinitecraftgame-2 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="1015228766"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+  <section class="nat-section" id="land">
+    <h2 class="nat-section-head nat-sh-land"><span class="nat-sh-badge">🏔️</span> Landforms — mountains, deserts, islands</h2>
+    <p>Landforms are the skeleton of the world. Most of them come from <strong>Earth + Earth = Mountain</strong> as a starting point, then branch outward from there. <strong>Island</strong> is the most important of the group — it unlocks continent recipes, country recipes, and eventually <a href="/how-to-make-japan" class="nat-inline">Japan in Infinite Craft</a>.</p>
+    <div class="nat-grid">
+      <div class="nat-card">
+        <div class="nat-c-emoji">🏔️</div>
+        <div class="nat-c-name">Mountain</div>
+        <div class="nat-c-formula">Earth + Earth</div>
+        <p class="nat-c-text">The first landform most players build, often by accident. Mountain combines with <strong>Mountain</strong> to make Mountain Range, with <strong>Wind</strong> to make Avalanche, and with <strong>Lake</strong> to make Fjord. Required for every country recipe that involves terrain.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🏝️</div>
+        <div class="nat-c-name">Island</div>
+        <div class="nat-c-formula">Ocean + Earth — or Volcano + Ocean</div>
+        <p class="nat-c-text">Two working routes, and the choice depends on which ingredient you already have. Island combines with <strong>Island</strong> to make Continent, which is the gateway to every country recipe in the game. This is the single most important landform on the page.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌵</div>
+        <div class="nat-c-name">Desert</div>
+        <div class="nat-c-formula">Sand + Sand</div>
+        <p class="nat-c-text">Requires the Dust → Sand chain first. Desert combines with <strong>Plant</strong> to make Cactus, with <strong>Fossil</strong> to make Oil, and with <strong>Rainforest</strong> to open the Sahara branch. The starting point for most oil and archaeology recipes.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🏖️</div>
+        <div class="nat-c-name">Beach</div>
+        <div class="nat-c-formula">Sand + Water — or Ocean + Sunset</div>
+        <p class="nat-c-text">Beach combines with <strong>Sand</strong> to make Sandcastle, with <strong>Steam</strong> to make Sauna, and with <strong>Land</strong> to make Island. A surprisingly important junction between water and land recipes.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌋</div>
+        <div class="nat-c-name">Volcano</div>
+        <div class="nat-c-formula">Fire + Fire</div>
+        <p class="nat-c-text">One of the simplest recipes in the game — the only combination that uses Fire twice. Volcano combines with <strong>Lake</strong> to make Island, with <strong>Water</strong> to make Lava, and with <strong>Dust</strong> to make Ash. Required for Hawaii and every volcanic landscape.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🏞️</div>
+        <div class="nat-c-name">Fjord</div>
+        <div class="nat-c-formula">Lake + Mountain</div>
+        <p class="nat-c-text">An unusual recipe that mixes water and land. Fjord combines with <strong>Mountain</strong> to make Norway, with <strong>Continent</strong> to make Europe, and with <strong>Water</strong> to open the Scandinavian landscape branch. Short but often missed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nat-table">
+    <h2><span class="nat-table-badge">🏔️</span> Quick reference — landform combinations</h2>
+    <p>Every landform recipe in one table, for when you are mid-game and need the exact combination without reading the cards above.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Element</th>
+          <th>Recipe</th>
+          <th>What it unlocks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="nat-t-name">Mountain</td>
+          <td class="nat-t-formula">Earth + Earth</td>
+          <td class="nat-t-use">Mountain Range, Avalanche, Fjord</td>
+        </tr>
+        <tr>
+          <td class="nat-t-name">Island</td>
+          <td class="nat-t-formula">Ocean + Earth</td>
+          <td class="nat-t-use">Continent, every country recipe</td>
+        </tr>
+        <tr>
+          <td class="nat-t-name">Desert</td>
+          <td class="nat-t-formula">Sand + Sand</td>
+          <td class="nat-t-use">Cactus, Oil, Pyramid</td>
+        </tr>
+        <tr>
+          <td class="nat-t-name">Beach</td>
+          <td class="nat-t-formula">Sand + Water</td>
+          <td class="nat-t-use">Sandcastle, Sauna, Island</td>
+        </tr>
+        <tr>
+          <td class="nat-t-name">Volcano</td>
+          <td class="nat-t-formula">Fire + Fire</td>
+          <td class="nat-t-use">Island, Lava, Ash, Hawaii</td>
+        </tr>
+        <tr>
+          <td class="nat-t-name">Fjord</td>
+          <td class="nat-t-formula">Lake + Mountain</td>
+          <td class="nat-t-use">Norway, Europe</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="nat-section" id="water">
+    <h2 class="nat-section-head nat-sh-water"><span class="nat-sh-badge">🌊</span> Water — oceans, rivers, waterfalls</h2>
+    <p>The water branch is the deepest of the nature categories. It starts with <strong>Water + Water = Lake</strong> and expands into oceans, seas, rivers, and every water feature in the game. <strong>Ocean</strong> is the most important element here — it feeds into Island, Fish, and every aquatic recipe from <a href="/animals-recipes" class="nat-inline">the animal category</a>.</p>
+    <div class="nat-grid">
+      <div class="nat-card">
+        <div class="nat-c-emoji">💧</div>
+        <div class="nat-c-name">Lake</div>
+        <div class="nat-c-formula">Water + Water</div>
+        <p class="nat-c-text">The simplest water recipe in the game. Lake combines with <strong>Water</strong> to make Ocean, with <strong>Mountain</strong> to make Fjord, and with <strong>Volcano</strong> to make Island. Required for every other water element on this page.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌊</div>
+        <div class="nat-c-name">Ocean</div>
+        <div class="nat-c-formula">Lake + Lake</div>
+        <p class="nat-c-text">The gateway to every aquatic recipe. Ocean combines with <strong>Earth</strong> to make Island, with <strong>Fish</strong> to make Whale, and with <strong>Steampunk</strong> to make Steampunk Pirate. Without Ocean, the entire marine branch stays locked.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🏞️</div>
+        <div class="nat-c-name">River</div>
+        <div class="nat-c-formula">Tree + Water</div>
+        <p class="nat-c-text">An unusual recipe that requires the vegetation branch first. River combines with <strong>Tornado</strong> to make Flood, with <strong>Jungle</strong> to make Amazon, and with <strong>Crash</strong> to make Waterfall. Required for most landscape recipes with running water.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">💦</div>
+        <div class="nat-c-name">Waterfall</div>
+        <div class="nat-c-formula">Crash + River</div>
+        <p class="nat-c-text">Requires building Crash first — <strong>Airship + Fire = Crash</strong>. Waterfall combines with <strong>River</strong> to make Iceberg, and with <strong>Mountain</strong> to make Niagara Falls. A short chain once you already have River.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌅</div>
+        <div class="nat-c-name">Sea</div>
+        <div class="nat-c-formula">Lake + Ocean</div>
+        <p class="nat-c-text">A mid-tier water element. Sea combines with <strong>Lava</strong> to make Stone, with <strong>Incense</strong> to make Poseidon, and with <strong>Sunset</strong> to make Beach. Required for a handful of mythological sea recipes.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌊</div>
+        <div class="nat-c-name">Tsunami</div>
+        <div class="nat-c-formula">Wave + Water</div>
+        <p class="nat-c-text">Wave comes from <strong>Water + Wind</strong>. Tsunami combines with <strong>Water</strong> to make Ocean, with <strong>Incense</strong> to make Poseidon, and with <strong>Uranus</strong> to make Neptune. The starting point for the ocean mythology branch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nat-section" id="vegetation">
+    <h2 class="nat-section-head nat-sh-veg"><span class="nat-sh-badge">🌲</span> Vegetation — forests, trees, flowers</h2>
+    <p>Vegetation starts with <strong>Earth + Water = Plant</strong> — one of the first combinations every player makes. From there, it expands into trees, forests, jungles, flowers, and every plant-based element in the game. <strong>Forest</strong> and <strong>Flower</strong> are the two most useful mid-tier elements here; Forest feeds into wood and paper recipes, Flower feeds into the garden and bouquet branch.</p>
+    <div class="nat-grid">
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌿</div>
+        <div class="nat-c-name">Plant</div>
+        <div class="nat-c-formula">Earth + Water</div>
+        <p class="nat-c-text">The single most important vegetation element. Plant combines with <strong>Plant</strong> to make Tree, with <strong>Fire</strong> to make Ash, and with <strong>Wind</strong> to make Dandelion. Every other plant recipe on this page traces back to this combination.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌳</div>
+        <div class="nat-c-name">Tree</div>
+        <div class="nat-c-formula">Plant + Plant — or Plant + Earth</div>
+        <p class="nat-c-text">Two working routes, both equally valid. Tree combines with <strong>Tree</strong> to make Forest, with <strong>Water</strong> to make River, and with <strong>Fire</strong> to make Ash. Required for almost every wood and paper recipe in the game.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌲</div>
+        <div class="nat-c-name">Forest</div>
+        <div class="nat-c-formula">Tree + Tree</div>
+        <p class="nat-c-text">The gateway to wood, paper, and jungle recipes. Forest combines with <strong>Forest</strong> to make Jungle, with <strong>Tree</strong> to make Wood, and with <strong>Animal</strong> to make Bear. Required for <a href="/how-to-make-money" class="nat-inline">Money in Infinite Craft</a> through the Wish chain.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌸</div>
+        <div class="nat-c-name">Flower</div>
+        <div class="nat-c-formula">Fairy + Plant — or Dandelion + Earth</div>
+        <p class="nat-c-text">Two routes to the same result. Flower combines with <strong>Flower</strong> to make Garden, with <strong>Garden</strong> to make Bouquet, and with <strong>Tree</strong> to make Cherry Blossom. Required for the garden and spring-themed branches.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌴</div>
+        <div class="nat-c-name">Jungle</div>
+        <div class="nat-c-formula">Forest + Forest</div>
+        <p class="nat-c-text">Jungle combines with <strong>River</strong> to make Amazon, with <strong>Book</strong> to make Tarzan, and with <strong>Rainforest</strong> to make Chocolate. The gateway to the tropical landscape branch and several animal recipes.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌸</div>
+        <div class="nat-c-name">Cherry Blossom</div>
+        <div class="nat-c-formula">Bouquet + Tree</div>
+        <p class="nat-c-text">Requires the full flower chain first — <strong>Flower + Flower = Garden</strong>, <strong>Flower + Garden = Bouquet</strong>. Cherry Blossom combines with <strong>Japan</strong> to open the sakura branch, and with <strong>Spring</strong> to make Blossom Tree.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nat-section" id="weather">
+    <h2 class="nat-section-head nat-sh-sky"><span class="nat-sh-badge">🌧️</span> Sky and weather — clouds, storms, snow</h2>
+    <p>Weather recipes are the most indirect of the nature categories — none of them use the natural elements directly. Instead, they run through <strong>Steam</strong>, which comes from Water + Fire, and then build outward through cloud, rain, and storm chains. <strong>Cloud</strong> and <strong>Storm</strong> are the two most useful here, and both are required for different downstream branches.</p>
+    <div class="nat-grid">
+      <div class="nat-card">
+        <div class="nat-c-emoji">☁️</div>
+        <div class="nat-c-name">Cloud</div>
+        <div class="nat-c-formula">Steam + Steam</div>
+        <p class="nat-c-text">Steam comes from Water + Fire. Cloud combines with <strong>Water</strong> to make Rain, with <strong>Dust</strong> to make Cloudy, and with <strong>Fire</strong> to make Lightning. Required for every other weather element on this page.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌧️</div>
+        <div class="nat-c-name">Rain</div>
+        <div class="nat-c-formula">Cloud + Water</div>
+        <p class="nat-c-text">Rain combines with <strong>Rain</strong> to make Rainbow, with <strong>Earth</strong> to make Plant, and with <strong>Wind</strong> to make Storm. The single most useful weather element — it feeds into both the water cycle and the sky branch.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">⛈️</div>
+        <div class="nat-c-name">Storm</div>
+        <div class="nat-c-formula">Rain + Wind — or Planet + Wind</div>
+        <p class="nat-c-text">Two working routes. Storm combines with <strong>Tea</strong> to make Tempest, with <strong>Water</strong> to make Rain, and with <strong>Electricity</strong> to make Lightning. Required for the entire storm branch including Tornado and Hurricane.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌪️</div>
+        <div class="nat-c-name">Tornado</div>
+        <div class="nat-c-formula">Wind + Wind — or Storm + Wind</div>
+        <p class="nat-c-text">Tornado combines with <strong>River</strong> to make Flood, with <strong>Fire</strong> to make Fire Tornado, and with <strong>Water</strong> to make Waterspout. Required for the weather catastrophe branch.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌨️</div>
+        <div class="nat-c-name">Snow</div>
+        <div class="nat-c-formula">Avalanche + Avalanche — or Avalanche + Cloud</div>
+        <p class="nat-c-text">Avalanche comes from <strong>Mountain + Wind</strong>. Snow combines with <strong>Wind</strong> to make Blizzard, with <strong>Human</strong> to make Snowman, and with <strong>Whale</strong> to make Beluga. Required for every winter-themed recipe.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🌈</div>
+        <div class="nat-c-name">Rainbow</div>
+        <div class="nat-c-formula">Rain + Rain — or Rain + Cloud</div>
+        <p class="nat-c-text">Rainbow combines with <strong>Continent</strong> to make America, with <strong>Treasure</strong> to make Pot of Gold, and with <strong>Hope</strong> to make Color. Required for the <a href="/how-to-make-money" class="nat-inline">Money in Infinite Craft</a> branch through Leprechaun.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nat-section" id="underground">
+    <h2 class="nat-section-head nat-sh-under"><span class="nat-sh-badge">🪨</span> Underground — caves, stone, lava</h2>
+    <p>Underground recipes cover everything below the surface. <strong>Stone</strong> comes from Lava + Water, and from there you get caves, ores, and every mining recipe in the game. <strong>Cave</strong> is the most important element here — it feeds into Batman, fossil records, and the entire prehistoric branch.</p>
+    <div class="nat-grid">
+      <div class="nat-card">
+        <div class="nat-c-emoji">🔥</div>
+        <div class="nat-c-name">Lava</div>
+        <div class="nat-c-formula">Fire + Earth</div>
+        <p class="nat-c-text">Lava combines with <strong>Water</strong> to make Stone, with <strong>Volcano</strong> to make Molten, and with <strong>Sea</strong> to make Island. The starting point for every underground recipe on this page.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🪨</div>
+        <div class="nat-c-name">Stone</div>
+        <div class="nat-c-formula">Lava + Water</div>
+        <p class="nat-c-text">A short two-step chain once you have Lava. Stone combines with <strong>Stone</strong> to make Boulder, with <strong>Bear</strong> to make Cave, and with <strong>Wind</strong> to make Sand. Required for almost every construction and mining recipe.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">🕳️</div>
+        <div class="nat-c-name">Cave</div>
+        <div class="nat-c-formula">Bear + Stone — or Rain + Rock</div>
+        <p class="nat-c-text">Two working routes. Cave combines with <strong>Rat</strong> to make Bat, which unlocks <a href="/characters-recipes" class="nat-inline">Batman in Infinite Craft</a>. It also combines with <strong>Prison</strong> to make Dungeon and with <strong>Fossil</strong> to make Archaeological Cave.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">💎</div>
+        <div class="nat-c-name">Crystal</div>
+        <div class="nat-c-formula">Mountain + Glass</div>
+        <p class="nat-c-text">Glass comes from <strong>Sand + Fire</strong>. Crystal combines with <strong>Earth</strong> to make Diamond, with <strong>Water</strong> to make Crystal Ball, and with <strong>Magic</strong> to make Crystal Magic. Required for the treasure and mineral branch.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">⚫</div>
+        <div class="nat-c-name">Obsidian</div>
+        <div class="nat-c-formula">Lava + Stone — or Emerald + Lava</div>
+        <p class="nat-c-text">Two working routes. Obsidian combines with <strong>Sword</strong> to make Obsidian Sword, and with <strong>Blood</strong> to open the dark-mineral branch. Required for the Minecraft-themed recipes.</p>
+      </div>
+      <div class="nat-card">
+        <div class="nat-c-emoji">⛏️</div>
+        <div class="nat-c-name">Fossil</div>
+        <div class="nat-c-formula">Stone + Plant</div>
+        <p class="nat-c-text">Fossil combines with <strong>Desert</strong> to make Oil, with <strong>Cave</strong> to make Archaeological Cave, and with <strong>Time</strong> to make Dinosaur. Required for the prehistoric branch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nat-cross">
+    <h2><span class="nat-cross-badge">🧭</span> What nature unlocks in other categories</h2>
+    <p>Nature is not a separate branch — it is the foundation every other category builds on. Once the elements on this page are in your library, six other Infinite Craft recipe categories become accessible or easier to reach.</p>
+    <div class="nat-cross-grid">
+      <a href="/animals-recipes" class="nat-cross-card">
+        <div class="nat-cc-title">🐾 Animals</div>
+        <p class="nat-cc-text">Forest, Grass, and Tree are required inputs for Bear, Snake, and every wild-animal recipe.</p>
+        <span class="nat-cc-link">See animal recipes →</span>
+      </a>
+      <a href="/space-recipes" class="nat-cross-card">
+        <div class="nat-cc-title">🚀 Space</div>
+        <p class="nat-cc-text">Dust is the base ingredient for Planet, which opens the entire space branch. Without Dust, nothing above Earth is reachable.</p>
+        <span class="nat-cc-link">See space recipes →</span>
+      </a>
+      <a href="/food-recipes" class="nat-cross-card">
+        <div class="nat-cc-title">🍔 Food</div>
+        <p class="nat-cc-text">Plant, Tree, and River are required inputs for Tea, Coffee, and most crop-based recipes.</p>
+        <span class="nat-cc-link">See food recipes →</span>
+      </a>
+      <a href="/technology-recipes" class="nat-cross-card">
+        <div class="nat-cc-title">⚙️ Technology</div>
+        <p class="nat-cc-text">Stone, Crystal, and Lava are required for Metal, Glass, and every early tech recipe.</p>
+        <span class="nat-cc-link">See technology recipes →</span>
+      </a>
+      <a href="/mythology-recipes" class="nat-cross-card">
+        <div class="nat-cc-title">🔮 Mythology</div>
+        <p class="nat-cc-text">Volcano, Sea, and Tsunami are required for Poseidon, Hephaestus, and several mythological recipes.</p>
+        <span class="nat-cc-link">See mythology recipes →</span>
+      </a>
+      <a href="/life-recipes" class="nat-cross-card">
+        <div class="nat-cc-title">🧬 Life</div>
+        <p class="nat-cc-text">Plant is one of the two ingredients for Life. The full Life chain and every Life combination in one place.</p>
+        <span class="nat-cc-link">See Life recipes →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="nat-faq">
+    <h2><span class="nat-faq-badge">❓</span> Questions players ask about nature recipes</h2>
+    <div class="nat-faq-grid">
+      <div class="nat-faq-item">
+        <div class="nat-fq-q">Which nature element should I build first?</div>
+        <p class="nat-fq-a">Start with <strong>Mountain</strong> (Earth + Earth), <strong>Lake</strong> (Water + Water), and <strong>Plant</strong> (Earth + Water). These three take seconds to build and unlock every other recipe on this page. Then add <strong>Tree</strong> (Plant + Plant) and <strong>Ocean</strong> (Lake + Lake) to complete the foundation.</p>
+      </div>
+      <div class="nat-faq-item">
+        <div class="nat-fq-q">Why does my Forest recipe give something different?</div>
+        <p class="nat-fq-a">The engine sometimes returns a nearby result depending on context. If <strong>Tree + Tree</strong> gives something unexpected, try <strong>Tree + Earth</strong> instead. Both are accepted by the engine, and one usually works when the other does not. For more combining troubleshooting, see the <a href="/faq" class="nat-inline">FAQ page</a>.</p>
+      </div>
+      <div class="nat-faq-item">
+        <div class="nat-fq-q">Do I need Life before building nature elements?</div>
+        <p class="nat-fq-a">No. Every element on this page is reachable from the four starting elements alone. <a href="/how-to-make-life" class="nat-inline">Life in Infinite Craft</a> does use Plant as an ingredient, but Plant is one of the first elements you build — you do not need Life first, you need Plant first.</p>
+      </div>
+      <div class="nat-faq-item">
+        <div class="nat-fq-q">What is the hardest nature recipe?</div>
+        <p class="nat-fq-a">Cherry Blossom has the longest chain on this page — <strong>Flower + Flower = Garden</strong>, <strong>Flower + Garden = Bouquet</strong>, <strong>Bouquet + Tree = Cherry Blossom</strong>. The Flower itself requires either Fairy or Dandelion first, which adds another two steps. The full chain runs about eight combinations from base.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer class="nat-foot">
+  <nav>
+    <a href="/">Home</a>
+    <a href="/how-to-play">How to Play</a>
+    <a href="/recipes">Recipes</a>
+    <a href="/unblocked">Unblocked</a>
+    <a href="/similar-games">Similar Games</a>
+    <a href="/tips-and-tricks">Tips</a>
+    <a href="/faq">FAQ</a>
+    <a href="/changelog">Changelog</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <p>Infinite Craft Game — fan resource. Play free, discover recipes, and enjoy endless crafting.</p>
+
+<div class="ic-liveinternet" style="display:none">
+<!--LiveInternet counter--><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt7E62" width="0" height="0" style="border:0" 
+title="LiveInternet"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt7E62").src=
+"https://counter.yadro.ru/hit?t45.1;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->
+</div>
+</footer>
+
+</body>
+</html>

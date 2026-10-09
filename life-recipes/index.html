@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinite Craft Life Recipes — Every Element Made From Life &amp; How to Use It</title>
+<meta name="description" content="Infinite Craft Life recipes: every element made from Life. Human, Animal, Cyborg, Werewolf, Ghost and the full Life combination matrix with verified chains.">
+<link rel="canonical" href="https://infinitecraftgame.github.io/life-recipes/">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta property="og:title" content="Infinite Craft Life Recipes — Every Element Made From Life">
+<meta property="og:description" content="Human, Animal, Cyborg, Werewolf, Ghost and every Life combination in Infinite Craft.">
+<meta property="og:image" content="images/life-recipes-og.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://infinitecraftgame.github.io/life-recipes/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infinite Craft Life Recipes — Every Element Made From Life">
+<meta name="twitter:description" content="Human, Animal, Cyborg, Werewolf, Ghost and every Life combination.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Infinite Craft Game">
+<meta name="keywords" content="infinite craft life recipes, infinite craft life, how to make life in infinite craft, infinite craft life combinations, infinite craft life dust, infinite craft life zoo animal, infinite craft cyborg, infinite craft werewolf, infinite craft ecosystem, infinite craft heart">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://infinitecraftgame.github.io/life-recipes/#page",
+      "name": "Infinite Craft Life Recipes",
+      "description": "Every Life-based recipe in Infinite Craft. Full verified chains for Human, Animal, Cyborg, Werewolf, Ghost, Heart and every other element built from Life.",
+      "url": "https://infinitecraftgame.github.io/life-recipes/",
+      "isPartOf": {"@id": "https://infinitecraftgame.github.io/recipes/#page"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://infinitecraftgame.github.io/life-recipes/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://infinitecraftgame.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Recipes", "item": "https://infinitecraftgame.github.io/recipes/"},
+        {"@type": "ListItem", "position": 3, "name": "Life", "item": "https://infinitecraftgame.github.io/life-recipes/"}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0d1c;
+  --text:#eef0ff;
+  --dim:#8f9bc4;
+  --r:14px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  line-height:1.7;font-size:16px;
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 18% 6%, rgba(16,185,129,.16), transparent 42%),
+    radial-gradient(ellipse at 82% 4%, rgba(52,211,153,.12), transparent 42%),
+    radial-gradient(ellipse at 50% 97%, rgba(34,211,238,.1), transparent 50%),
+    var(--bg);
+  background-attachment:fixed;
+}
+a{color:#22d3ee;text-decoration:none;transition:color .2s}
+a:hover{color:#f472b6}
+img{max-width:100%;height:auto;display:block}
+
+.lf-shell{display:flex;max-width:1280px;margin:0 auto;min-height:100vh}
+
+.lf-rail{
+  width:260px;flex-shrink:0;
+  background:linear-gradient(180deg,rgba(22,27,48,.85),rgba(15,18,32,.95));
+  backdrop-filter:blur(12px);
+  border-right:1px solid rgba(139,92,246,.18);
+  padding:24px 0;
+  position:sticky;top:0;height:100vh;
+  overflow-y:auto;
+  display:flex;flex-direction:column;
+}
+.lf-brand{
+  display:flex;align-items:center;gap:10px;
+  padding:0 20px 20px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  margin-bottom:16px;
+}
+.lf-brand .lf-mark{
+  font-size:2rem;line-height:1;
+  filter:drop-shadow(0 2px 8px rgba(34,211,238,.5));
+}
+.lf-brand .lf-name{
+  font-size:1.15rem;font-weight:800;
+  background:linear-gradient(135deg,#a78bfa,#22d3ee,#f472b6);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.lf-rail nav{flex:1;display:flex;flex-direction:column;gap:3px;padding:0 12px}
+.lf-rail nav a{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 14px;border-radius:10px;
+  color:var(--dim);font-size:.92rem;font-weight:500;
+  transition:all .25s;
+}
+.lf-rail nav a .lf-ico{font-size:1.15rem;width:24px;text-align:center}
+.lf-rail nav a:nth-child(1):hover,.lf-rail nav a:nth-child(1).on{background:linear-gradient(90deg,rgba(244,114,182,.22),transparent);color:#f472b6;box-shadow:inset 3px 0 0 #f472b6}
+.lf-rail nav a:nth-child(2):hover,.lf-rail nav a:nth-child(2).on{background:linear-gradient(90deg,rgba(167,139,250,.22),transparent);color:#a78bfa;box-shadow:inset 3px 0 0 #a78bfa}
+.lf-rail nav a:nth-child(3):hover,.lf-rail nav a:nth-child(3).on{background:linear-gradient(90deg,rgba(34,211,238,.22),transparent);color:#22d3ee;box-shadow:inset 3px 0 0 #22d3ee}
+.lf-rail nav a:nth-child(4):hover,.lf-rail nav a:nth-child(4).on{background:linear-gradient(90deg,rgba(16,185,129,.22),transparent);color:#10b981;box-shadow:inset 3px 0 0 #10b981}
+.lf-rail nav a:nth-child(5):hover,.lf-rail nav a:nth-child(5).on{background:linear-gradient(90deg,rgba(56,189,248,.22),transparent);color:#38bdf8;box-shadow:inset 3px 0 0 #38bdf8}
+.lf-rail nav a:nth-child(6):hover,.lf-rail nav a:nth-child(6).on{background:linear-gradient(90deg,rgba(251,113,133,.22),transparent);color:#fb7185;box-shadow:inset 3px 0 0 #fb7185}
+.lf-rail nav a:nth-child(7):hover,.lf-rail nav a:nth-child(7).on{background:linear-gradient(90deg,rgba(139,92,246,.22),transparent);color:#8b5cf6;box-shadow:inset 3px 0 0 #8b5cf6}
+.lf-rail nav a:nth-child(8):hover,.lf-rail nav a:nth-child(8).on{background:linear-gradient(90deg,rgba(251,146,60,.22),transparent);color:#fb923c;box-shadow:inset 3px 0 0 #fb923c}
+.lf-rail nav a:nth-child(9):hover,.lf-rail nav a:nth-child(9).on{background:linear-gradient(90deg,rgba(251,191,36,.22),transparent);color:#fbbf24;box-shadow:inset 3px 0 0 #fbbf24}
+.lf-dropdown{
+  padding:12px;border-top:1px solid rgba(139,92,246,.18);
+  margin-top:12px;
+}
+.lf-dropdown details{font-size:.88rem}
+.lf-dropdown summary{
+  color:var(--dim);cursor:pointer;padding:8px 14px;
+  border-radius:10px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:8px;
+  transition:color .2s;
+}
+.lf-dropdown summary:hover{color:#a78bfa}
+.lf-dropdown summary::-webkit-details-marker{display:none}
+.lf-dropdown summary::after{content:'▸';margin-left:auto;transition:transform .2s}
+.lf-dropdown details[open] summary::after{transform:rotate(90deg)}
+.lf-dropdown details a{
+  display:flex;align-items:center;gap:10px;
+  padding:8px 14px 8px 30px;border-radius:8px;
+  color:var(--dim);font-size:.85rem;transition:all .2s;
+}
+.lf-dropdown details a:hover{
+  background:linear-gradient(90deg,rgba(167,139,250,.15),transparent);
+  color:#a78bfa;box-shadow:inset 2px 0 0 #a78bfa;
+}
+
+.lf-stage{flex:1;padding:0 28px 60px;min-width:0}
+
+.lf-crumb{
+  padding:24px 0 0;
+  font-size:.82rem;color:var(--dim);
+  display:flex;align-items:center;gap:6px;
+}
+.lf-crumb a{color:var(--dim)}
+.lf-crumb a:hover{color:#22d3ee}
+.lf-crumb .sep{opacity:.5}
+
+.lf-head{
+  padding:20px 0 26px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  position:relative;
+}
+.lf-head::after{
+  content:'';
+  position:absolute;bottom:-1px;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,#10b981,#34d399,#22d3ee,transparent);
+  opacity:.55;
+}
+.lf-head h1{
+  font-size:clamp(1.5rem,3vw,2.15rem);
+  font-weight:900;line-height:1.25;
+  background:linear-gradient(135deg,#fff 0%,#34d399 35%,#22d3ee 70%,#a78bfa 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:12px;
+}
+.lf-head .lf-lede{
+  color:var(--dim);font-size:1.02rem;max-width:760px;
+  margin-bottom:12px;
+}
+.lf-head .lf-lede + .lf-lede{
+  font-size:.94rem;
+}
+.lf-head .lf-lede strong{color:var(--text);font-weight:800}
+
+/* Life matrix */
+.lf-matrix{
+  margin:28px 0 36px;
+  padding:26px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(16,185,129,.1),rgba(34,211,238,.04) 55%,rgba(20,24,42,.92));
+  border:1px solid rgba(16,185,129,.22);
+}
+.lf-matrix-head{
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:8px;
+}
+.lf-matrix-head .lf-matrix-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:11px;
+  font-size:1.2rem;flex-shrink:0;
+  background:linear-gradient(135deg,#10b981,#34d399);
+  box-shadow:0 6px 18px rgba(16,185,129,.35);
+}
+.lf-matrix-head h2{
+  font-size:1.1rem;font-weight:900;color:#34d399;
+}
+.lf-matrix-head .lf-matrix-sub{
+  font-size:.8rem;color:var(--dim);margin-top:2px;
+}
+.lf-matrix > p{
+  font-size:.88rem;color:var(--dim);
+  margin-bottom:20px;line-height:1.65;
+  max-width:820px;
+}
+.lf-matrix > p strong{color:var(--text);font-weight:800}
+.lf-matrix-table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid rgba(16,185,129,.2);
+  background:rgba(15,18,32,.55);
+}
+.lf-matrix-table th,
+.lf-matrix-table td{
+  padding:11px 14px;
+  text-align:left;
+  font-size:.82rem;
+  border-bottom:1px solid rgba(139,92,246,.06);
+}
+.lf-matrix-table thead{
+  background:linear-gradient(135deg,rgba(16,185,129,.18),rgba(34,211,238,.08));
+}
+.lf-matrix-table th{
+  font-weight:800;
+  font-size:.72rem;
+  color:var(--text);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  border-bottom:1px solid rgba(16,185,129,.25);
+}
+.lf-matrix-table tbody tr:last-child td{border-bottom:none}
+.lf-matrix-table tbody tr:hover{background:rgba(16,185,129,.05)}
+.lf-matrix-table .lf-m-input{
+  color:#22d3ee;
+  font-family:'Consolas','Monaco',monospace;
+  font-weight:700;
+  white-space:nowrap;
+}
+.lf-matrix-table .lf-m-result{
+  color:#34d399;
+  font-weight:800;
+  white-space:nowrap;
+}
+.lf-matrix-table .lf-m-cat{
+  color:var(--dim);
+  font-size:.72rem;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+}
+.lf-matrix-table .lf-m-what{
+  color:var(--dim);
+  font-size:.78rem;
+}
+
+/* Screenshots */
+.lf-shot{
+  margin:0 0 40px;
+  padding:22px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(139,92,246,.06),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(139,92,246,.15);
+}
+.lf-shot-head{
+  font-size:1.05rem;font-weight:900;color:#a78bfa;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.lf-shot > p{
+  font-size:.88rem;color:var(--dim);margin-bottom:18px;line-height:1.65;
+  max-width:820px;
+}
+.lf-shot > p strong{color:var(--text);font-weight:800}
+.lf-shot-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+.lf-shot-card{
+  padding:14px;
+  border-radius:10px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(139,92,246,.15);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+.lf-shot-card img{
+  width:100%;
+  height:auto;
+  aspect-ratio:16/10;
+  object-fit:cover;
+  border-radius:8px;
+  border:1px solid rgba(139,92,246,.2);
+  box-shadow:0 4px 14px rgba(0,0,0,.3);
+  background:rgba(15,18,32,.8);
+  display:block;
+  flex-shrink:0;
+}
+.lf-shot-card .lf-shot-cap{
+  margin-top:10px;
+  font-size:.76rem;
+  color:var(--dim);
+  line-height:1.5;
+}
+.lf-shot-card .lf-shot-cap strong{color:var(--text);font-weight:800}
+
+/* Sections */
+.lf-section{
+  margin:0 0 40px;
+}
+.lf-section-head{
+  font-size:1.15rem;font-weight:900;
+  margin-bottom:8px;
+  display:flex;align-items:center;gap:10px;
+}
+.lf-section-head .lf-sh-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;
+  font-size:1.15rem;flex-shrink:0;
+}
+.lf-section-head.lf-sh-human .lf-sh-badge{background:linear-gradient(135deg,#38bdf8,#0ea5e9);box-shadow:0 4px 14px rgba(56,189,248,.35)}
+.lf-section-head.lf-sh-creature .lf-sh-badge{background:linear-gradient(135deg,#10b981,#34d399);box-shadow:0 4px 14px rgba(16,185,129,.35)}
+.lf-section-head.lf-sh-abstract .lf-sh-badge{background:linear-gradient(135deg,#a78bfa,#c084fc);box-shadow:0 4px 14px rgba(167,139,250,.35)}
+.lf-section-head.lf-sh-meme .lf-sh-badge{background:linear-gradient(135deg,#f472b6,#fb7185);box-shadow:0 4px 14px rgba(244,114,182,.35)}
+.lf-section > p{
+  font-size:.9rem;color:var(--dim);
+  margin-bottom:20px;line-height:1.65;
+  max-width:820px;
+}
+.lf-section > p strong{color:var(--text);font-weight:800}
+
+.lf-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+.lf-card{
+  padding:20px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  border-top:4px solid;
+  transition:all .25s;
+  display:flex;
+  flex-direction:column;
+}
+.lf-card:nth-child(1){border-top-color:#10b981}
+.lf-card:nth-child(2){border-top-color:#22d3ee}
+.lf-card:nth-child(3){border-top-color:#a78bfa}
+.lf-card:nth-child(1):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(16,185,129,.22)}
+.lf-card:nth-child(2):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(34,211,238,.22)}
+.lf-card:nth-child(3):hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(167,139,250,.22)}
+.lf-card .lf-c-emoji{
+  font-size:1.7rem;line-height:1;margin-bottom:10px;
+}
+.lf-card .lf-c-name{
+  font-size:1rem;font-weight:900;margin-bottom:6px;
+  color:var(--text);
+}
+.lf-card .lf-c-formula{
+  font-size:.78rem;font-weight:800;
+  padding:8px 12px;
+  border-radius:8px;
+  background:rgba(15,18,32,.65);
+  border:1px solid rgba(139,92,246,.15);
+  color:#22d3ee;
+  margin-bottom:10px;
+  text-align:center;
+  font-family:'Consolas','Monaco',monospace;
+  line-height:1.5;
+}
+.lf-card .lf-c-text{
+  font-size:.8rem;color:var(--dim);
+  line-height:1.55;flex:1;
+}
+.lf-card .lf-c-text strong{color:var(--text);font-weight:800}
+
+/* Chain spotlight */
+.lf-chain{
+  margin:0 0 40px;
+  padding:26px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(34,211,238,.06),rgba(16,185,129,.04) 55%,rgba(20,24,42,.92));
+  border:1px solid rgba(34,211,238,.18);
+}
+.lf-chain h2{
+  font-size:1.15rem;font-weight:900;color:#22d3ee;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.lf-chain > p{
+  font-size:.88rem;color:var(--dim);margin-bottom:20px;line-height:1.65;
+  max-width:820px;
+}
+.lf-chain > p strong{color:var(--text);font-weight:800}
+.lf-chain-track{
+  display:flex;
+  gap:6px;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:18px 16px;
+  border-radius:12px;
+  background:rgba(15,18,32,.5);
+  border:1px solid rgba(34,211,238,.12);
+  margin-bottom:12px;
+}
+.lf-chain-node{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 14px;
+  border-radius:10px;
+  background:rgba(22,27,48,.85);
+  border:1px solid rgba(34,211,238,.25);
+  font-size:.82rem;
+  font-weight:800;
+  color:var(--text);
+  white-space:nowrap;
+}
+.lf-chain-node .lf-chain-emoji{font-size:1rem;line-height:1}
+.lf-chain-node.lf-chain-start{
+  background:linear-gradient(135deg,rgba(16,185,129,.2),rgba(22,27,48,.85));
+  border-color:rgba(16,185,129,.5);
+  color:#34d399;
+}
+.lf-chain-node.lf-chain-mid{
+  background:linear-gradient(135deg,rgba(139,92,246,.2),rgba(22,27,48,.85));
+  border-color:rgba(167,139,250,.5);
+  color:#a78bfa;
+}
+.lf-chain-node.lf-chain-end{
+  background:linear-gradient(135deg,rgba(34,211,238,.25),rgba(251,191,36,.15));
+  border-color:rgba(34,211,238,.55);
+  color:#22d3ee;
+}
+.lf-chain-op{
+  color:#22d3ee;
+  font-weight:900;
+  font-size:.9rem;
+  padding:0 2px;
+}
+.lf-chain-note{
+  padding:12px 16px;
+  border-radius:10px;
+  background:rgba(15,18,32,.5);
+  border:1px dashed rgba(34,211,238,.35);
+  font-size:.8rem;
+  color:var(--dim);
+  line-height:1.55;
+}
+.lf-chain-note strong{color:#22d3ee;font-weight:800}
+
+/* Cross */
+.lf-cross{
+  margin:0 0 40px;
+  padding:26px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.12);
+}
+.lf-cross h2{
+  font-size:1.15rem;font-weight:900;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.lf-cross h2 .lf-cross-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;
+  font-size:1.15rem;
+  background:linear-gradient(135deg,#10b981,#22d3ee);
+  box-shadow:0 4px 14px rgba(16,185,129,.35);
+}
+.lf-cross > p{
+  font-size:.88rem;color:var(--dim);
+  margin-bottom:20px;line-height:1.65;
+}
+.lf-cross > p strong{color:var(--text);font-weight:800}
+.lf-cross-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+.lf-cross-card{
+  padding:18px 20px;
+  border-radius:12px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(139,92,246,.12);
+  border-left:4px solid;
+  transition:all .25s;
+  text-decoration:none;
+}
+.lf-cross-card:nth-child(1){border-left-color:#38bdf8}
+.lf-cross-card:nth-child(2){border-left-color:#10b981}
+.lf-cross-card:nth-child(3){border-left-color:#a78bfa}
+.lf-cross-card:nth-child(4){border-left-color:#fbbf24}
+.lf-cross-card:nth-child(5){border-left-color:#f472b6}
+.lf-cross-card:nth-child(6){border-left-color:#fb923c}
+.lf-cross-card:hover{
+  background:rgba(15,18,32,.8);
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+.lf-cross-card .lf-cc-title{
+  font-size:.88rem;font-weight:800;
+  margin-bottom:4px;
+  display:flex;align-items:center;gap:8px;
+}
+.lf-cross-card .lf-cc-text{
+  font-size:.78rem;color:var(--dim);
+  line-height:1.5;margin-bottom:8px;
+}
+.lf-cross-card .lf-cc-link{
+  font-size:.78rem;font-weight:700;color:#22d3ee;
+  display:inline-flex;align-items:center;gap:4px;
+}
+
+/* FAQ */
+.lf-faq{
+  margin:0 0 40px;
+}
+.lf-faq h2{
+  font-size:1.15rem;font-weight:900;
+  margin-bottom:18px;display:flex;align-items:center;gap:10px;
+}
+.lf-faq h2 .lf-faq-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;
+  font-size:1.15rem;
+  background:linear-gradient(135deg,#10b981,#22d3ee);
+  box-shadow:0 4px 14px rgba(16,185,129,.35);
+}
+.lf-faq-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+.lf-faq-item{
+  padding:18px 20px;
+  border-radius:12px;
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.1);
+  border-left:3px solid #34d399;
+}
+.lf-faq-item .lf-fq-q{
+  font-size:.88rem;font-weight:800;
+  margin-bottom:6px;
+  display:flex;align-items:flex-start;gap:8px;
+}
+.lf-faq-item .lf-fq-q::before{
+  content:'Q.';
+  color:#34d399;
+  font-weight:900;
+  flex-shrink:0;
+}
+.lf-faq-item .lf-fq-a{
+  font-size:.82rem;color:var(--dim);
+  line-height:1.6;padding-left:22px;
+}
+.lf-faq-item .lf-fq-a a{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+}
+.lf-faq-item .lf-fq-a a:hover{color:#f472b6}
+
+.lf-inline{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+  transition:all .2s;
+}
+.lf-inline:hover{color:#f472b6;border-bottom-color:rgba(244,114,182,.6)}
+
+.lf-foot{
+  text-align:center;padding:36px 0 20px;
+  border-top:1px solid rgba(139,92,246,.18);
+  margin-top:52px;
+  font-size:.82rem;color:var(--dim);
+  position:relative;
+}
+.lf-foot::before{
+  content:'';
+  position:absolute;top:-1px;left:20%;right:20%;height:2px;
+  background:linear-gradient(90deg,transparent,#10b981,#34d399,#22d3ee,transparent);
+  opacity:.55;
+}
+.lf-foot nav{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;
+  margin-bottom:12px;
+}
+.lf-foot nav a{color:var(--dim);font-size:.82rem;transition:color .2s}
+.lf-foot nav a:nth-child(1):hover{color:#f472b6}
+.lf-foot nav a:nth-child(2):hover{color:#a78bfa}
+.lf-foot nav a:nth-child(3):hover{color:#22d3ee}
+.lf-foot nav a:nth-child(4):hover{color:#fb923c}
+.lf-foot nav a:nth-child(5):hover{color:#fbbf24}
+.lf-foot nav a:nth-child(6):hover{color:#10b981}
+.lf-foot nav a:nth-child(7):hover{color:#fb7185}
+.lf-foot nav a:nth-child(8):hover{color:#38bdf8}
+.lf-foot nav a:nth-child(9):hover{color:#a78bfa}
+.lf-foot nav a:nth-child(10):hover{color:#f472b6}
+
+@media(max-width:960px){
+  .lf-shell{flex-direction:column}
+  .lf-rail{
+    width:100%;height:auto;position:static;
+    flex-direction:row;flex-wrap:wrap;
+    padding:12px;gap:8px;
+    border-right:none;border-bottom:1px solid rgba(139,92,246,.18);
+  }
+  .lf-brand{width:100%;justify-content:center;border:none;padding:0 0 8px;margin:0}
+  .lf-rail nav{flex-direction:row;flex-wrap:wrap;padding:0}
+  .lf-rail nav a{padding:8px 12px;font-size:.82rem}
+  .lf-dropdown{width:100%;border:none;padding:0}
+  .lf-stage{padding:0 16px 40px}
+  .lf-matrix-table{font-size:.72rem}
+  .lf-matrix-table th,.lf-matrix-table td{padding:8px 10px}
+  .lf-shot-grid{grid-template-columns:1fr}
+  .lf-grid{grid-template-columns:repeat(2,1fr)}
+  .lf-cross-grid{grid-template-columns:1fr}
+  .lf-faq-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .lf-rail nav a .lf-nav-text{display:none}
+  .lf-grid{grid-template-columns:1fr}
+  .lf-matrix-table .lf-m-what{display:none}
+}
+</style>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7305083056611385"
+     crossorigin="anonymous"></script>
+<style id="ic-ad-styles">
+main > .ic-ad-placement{
+  display:flow-root;
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  margin:18px 0;
+  padding:12px;
+  border:1px solid rgba(139,92,246,.18);
+  border-radius:16px;
+  background:linear-gradient(135deg,rgba(139,92,246,.08),rgba(34,211,238,.04)),#11162a;
+}
+main > .ic-ad-placement--top{text-align:center;line-height:0}
+main > :has(+ .ic-ad-placement){margin-bottom:0}
+main > .ic-ad-placement + *{margin-top:0}
+@media(max-width:960px){
+  .ic-ad-placement--top > .adsbygoogle{min-width:0!important;width:100%!important}
+}
+</style>
+</head>
+<body>
+<div class="lf-shell">
+
+<aside class="lf-rail">
+  <div class="lf-brand">
+    <span class="lf-mark">⚗️</span>
+    <span class="lf-name">Infinite Craft</span>
+  </div>
+  <nav>
+    <a href="/"><span class="lf-ico">🏠</span><span class="lf-nav-text">Home</span></a>
+    <a href="/how-to-play"><span class="lf-ico">🎮</span><span class="lf-nav-text">How to Play</span></a>
+    <a href="/recipes"><span class="lf-ico">📖</span><span class="lf-nav-text">All Recipes</span></a>
+    <a href="/how-to-make-life"><span class="lf-ico">🧬</span><span class="lf-nav-text">Make Life</span></a>
+    <a href="/how-to-make-human"><span class="lf-ico">🧑</span><span class="lf-nav-text">Make Human</span></a>
+    <a href="/how-to-make-anime"><span class="lf-ico">🎌</span><span class="lf-nav-text">Make Anime</span></a>
+    <a href="/how-to-make-gojo"><span class="lf-ico">👁️</span><span class="lf-nav-text">Make Gojo</span></a>
+    <a href="/unblocked"><span class="lf-ico">🔓</span><span class="lf-nav-text">Unblocked</span></a>
+    <a href="/similar-games"><span class="lf-ico">🎯</span><span class="lf-nav-text">Similar Games</span></a>
+  </nav>
+  <div class="lf-dropdown">
+    <details>
+      <summary>⋯ More</summary>
+      <a href="/how-to-make-planet">🪐 Make Planet</a>
+      <a href="/how-to-make-japan">🗾 Make Japan</a>
+      <a href="/how-to-make-money">💰 Make Money</a>
+      <a href="/how-to-make-roblox">🟥 Make Roblox</a>
+      <a href="/how-to-make-woman">👩 Make Woman</a>
+      <a href="/how-to-make-man">👨 Make Man</a>
+      <a href="/how-to-make-mud">🟤 Make Mud</a>
+      <a href="/how-to-make-engine">⚙️ Make Engine</a>
+      <a href="/how-to-make-67">6️⃣7️⃣ Make 67</a>
+      <a href="/tips-and-tricks">💡 Tips &amp; Tricks</a>
+      <a href="/faq">❓ FAQ</a>
+      <a href="/changelog">📋 Changelog</a>
+    </details>
+  </div>
+</aside>
+
+<main class="lf-stage">
+
+  <div class="lf-crumb">
+    <a href="/">Home</a>
+    <span class="sep">›</span>
+    <a href="/recipes">Recipes</a>
+    <span class="sep">›</span>
+    <span>Life</span>
+  </div>
+
+  <div class="ic-ad-placement ic-ad-placement--top">
+<!-- infinitecraftgame-1 -->
+<ins class="adsbygoogle"
+     style="display: inline-block; min-width: 580px; max-width: 580px; width: 580px; height: 400px;"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="4235422509"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+  <header class="lf-head">
+    <h1>Infinite Craft Life Recipes — Every Element Made From Life &amp; How to Use It</h1>
+    <p class="lf-lede">Life is the single most important element in Infinite Craft. Everything before it — Water, Fire, Earth, Wind, the whole element pyramid — exists to build toward Life. Everything after it — Human, Animal, Character, mythology — exists because Life made it possible. If you ever wonder why the game has so many dead ends in the early minutes, it is because you have not built Life yet.</p>
+    <p class="lf-lede">This page covers the <strong>Life trunk</strong> — the element itself, and every combination that produces a meaningful new branch. If you are still trying to <a href="/how-to-make-life" class="lf-inline">make Life in Infinite Craft</a> from scratch, that guide walks through the seven-step chain. This page assumes Life is already in your library.</p>
+  </header>
+
+  <section class="lf-matrix">
+    <div class="lf-matrix-head">
+      <span class="lf-matrix-badge">✖️</span>
+      <div>
+        <h2>Life as a multiplier — one input, twelve outcomes</h2>
+        <div class="lf-matrix-sub">The full Life matrix in one table</div>
+      </div>
+    </div>
+    <p>Life is unusual among Infinite Craft elements because it <strong>acts like a multiplier</strong>. Almost every other element in the game is a leaf — you build it and it does not lead anywhere new. Life is a hub: you drag it onto twelve different ingredients and get twelve different branches. The table below is the entire Life matrix. Nothing on this page is missing from it.</p>
+    <table class="lf-matrix-table">
+      <thead>
+        <tr>
+          <th>Input</th>
+          <th>Result</th>
+          <th>Category</th>
+          <th>What it unlocks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="lf-m-input">Life + Dust</td>
+          <td class="lf-m-result">Human</td>
+          <td class="lf-m-cat">Humanoid</td>
+          <td class="lf-m-what">Man, Woman, every named character</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Fog</td>
+          <td class="lf-m-result">Ghost</td>
+          <td class="lf-m-cat">Humanoid</td>
+          <td class="lf-m-what">Soul, Haunted House, Halloween</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Robot</td>
+          <td class="lf-m-result">Cyborg</td>
+          <td class="lf-m-cat">Humanoid</td>
+          <td class="lf-m-what">Dragon Ball Z, Robocop</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Zoo</td>
+          <td class="lf-m-result">Animal</td>
+          <td class="lf-m-cat">Creature</td>
+          <td class="lf-m-what">Fish, Bird, Dog, every animal</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Mars</td>
+          <td class="lf-m-result">Alien</td>
+          <td class="lf-m-cat">Creature</td>
+          <td class="lf-m-what">UFO, Invasion, First Contact</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Lightning</td>
+          <td class="lf-m-result">Frankenstein</td>
+          <td class="lf-m-cat">Creature</td>
+          <td class="lf-m-what">Monster, Novel, Horror</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Love</td>
+          <td class="lf-m-result">Heart</td>
+          <td class="lf-m-cat">Abstract</td>
+          <td class="lf-m-what">Valentine, Heartbreak, Love Song</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Truth</td>
+          <td class="lf-m-result">Reality</td>
+          <td class="lf-m-cat">Abstract</td>
+          <td class="lf-m-what">Illusion, Memory, Matrix</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + System</td>
+          <td class="lf-m-result">Ecosystem</td>
+          <td class="lf-m-cat">Abstract</td>
+          <td class="lf-m-what">Biosphere, Rainforest, Biodiversity</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Ban</td>
+          <td class="lf-m-result">Banana</td>
+          <td class="lf-m-cat">Meme</td>
+          <td class="lf-m-what">Banana Bread, Banana Split, Monkey</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Moon</td>
+          <td class="lf-m-result">Werewolf</td>
+          <td class="lf-m-cat">Meme</td>
+          <td class="lf-m-what">Transformation, Underworld, Lycanthropy</td>
+        </tr>
+        <tr>
+          <td class="lf-m-input">Life + Mummy</td>
+          <td class="lf-m-result">Zombie</td>
+          <td class="lf-m-cat">Meme</td>
+          <td class="lf-m-what">Monster, Zombie Pigman, Apocalypse</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="lf-shot">
+    <div class="lf-shot-head">📸 What the Life branch looks like</div>
+    <p>The screenshots below are from two save files at different stages of Life progression — one just after Life was built, one with all four branches partially unlocked.</p>
+    <div class="lf-shot-grid">
+      <div class="lf-shot-card">
+        <img src="images/life-recipes-trunk.png" alt="Infinite Craft sidebar showing Life element alongside Steam and Venus" loading="lazy" width="400" height="250">
+        <p class="lf-shot-cap"><strong>The Life trunk.</strong> Life in the sidebar next to Steam and Venus — the two ingredients it was built from.</p>
+      </div>
+      <div class="lf-shot-card">
+        <img src="images/life-recipes-branches.png" alt="Infinite Craft canvas showing Human, Animal, Alien and Cyborg elements connected to Life" loading="lazy" width="400" height="250">
+        <p class="lf-shot-cap"><strong>The four branches.</strong> Human, Animal, Alien and Cyborg on the canvas, all connected through the same Life element.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="ic-ad-placement ic-ad-placement--middle">
+<!-- infinitecraftgame-2 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="1015228766"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+  <section class="lf-section" id="humanoid">
+    <h2 class="lf-section-head lf-sh-human"><span class="lf-sh-badge">🧑</span> Humanoid branch — the human-shaped outcomes</h2>
+    <p>These are the recipes that produce something human-shaped. <strong>Human is the most important</strong> — it is the prerequisite for Man, Woman, and every named character in the game. <strong>Ghost</strong> and <strong>Cyborg</strong> are secondary — they open the mythology and technology branches respectively.</p>
+    <div class="lf-grid">
+      <div class="lf-card">
+        <div class="lf-c-emoji">🧑</div>
+        <div class="lf-c-name">Human</div>
+        <div class="lf-c-formula">Life + Dust</div>
+        <p class="lf-c-text">The single most useful result of combining Life. Human opens the entire character and society branches. Full guide on our <a href="/how-to-make-human" class="lf-inline">Human page</a>.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">👻</div>
+        <div class="lf-c-name">Ghost</div>
+        <div class="lf-c-formula">Life + Fog</div>
+        <p class="lf-c-text">Ghost opens the afterlife branch. Combines with <strong>Human</strong> to make Soul, with <strong>House</strong> to make Haunted House, and with <strong>Halloween</strong> to make Spooky.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">🦾</div>
+        <div class="lf-c-name">Cyborg</div>
+        <div class="lf-c-formula">Life + Robot — or Life + Future</div>
+        <p class="lf-c-text">Two working routes. Combines with <strong>Dragon</strong> to make Dragon Ball Z, and with <strong>Human</strong> to make Robocop. Required for the anime-tech crossover branch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lf-section" id="creature">
+    <h2 class="lf-section-head lf-sh-creature"><span class="lf-sh-badge">🐾</span> Creature branch — new species and bodies</h2>
+    <p>The creature branch produces non-human living things. <strong>Animal</strong> is the base — it opens Fish, Bird, Dog, and everything in our <a href="/animals-recipes" class="lf-inline">animal recipes hub</a>. <strong>Alien</strong> opens the extraterrestrial branch. <strong>Frankenstein</strong> is the monster-creation bridge.</p>
+    <div class="lf-grid">
+      <div class="lf-card">
+        <div class="lf-c-emoji">🐾</div>
+        <div class="lf-c-name">Animal</div>
+        <div class="lf-c-formula">Life + Zoo</div>
+        <p class="lf-c-text">The base of the entire creature branch. Combines with <strong>Water</strong> to make Fish, with <strong>Sky</strong> to make Bird, and with <strong>Forest</strong> to make Bear.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">👽</div>
+        <div class="lf-c-name">Alien</div>
+        <div class="lf-c-formula">Life + Mars</div>
+        <p class="lf-c-text">Opens the entire extraterrestrial branch. Combines with <strong>Rocket</strong> to make UFO, with <strong>Earth</strong> to make Invasion, and with <strong>Space</strong> to make First Contact.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">⚡</div>
+        <div class="lf-c-name">Frankenstein</div>
+        <div class="lf-c-formula">Life + Lightning</div>
+        <p class="lf-c-text">The classic "creating life from electricity" recipe. Combines with <strong>Human</strong> to make Monster, with <strong>Book</strong> to make Novel, and with <strong>Halloween</strong> to make Horror.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lf-section" id="abstract">
+    <h2 class="lf-section-head lf-sh-abstract"><span class="lf-sh-badge">💫</span> Abstract branch — concepts built from Life</h2>
+    <p>This is where the game stops producing physical outcomes and starts producing <strong>ideas</strong>. <strong>Heart</strong> leads to the holiday and love branches. <strong>Reality</strong> leads to philosophy and consciousness. <strong>Ecosystem</strong> leads to biology and environmental recipes.</p>
+    <div class="lf-grid">
+      <div class="lf-card">
+        <div class="lf-c-emoji">❤️</div>
+        <div class="lf-c-name">Heart</div>
+        <div class="lf-c-formula">Life + Love</div>
+        <p class="lf-c-text">Combines with <strong>Cupid</strong> to make Valentine, with <strong>Broken</strong> to make Heartbreak, and with <strong>Music</strong> to make Love Song. Required for the entire holiday-romance branch.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">🌌</div>
+        <div class="lf-c-name">Reality</div>
+        <div class="lf-c-formula">Life + Truth</div>
+        <p class="lf-c-text">Combines with <strong>Dream</strong> to make Illusion, with <strong>Time</strong> to make Memory, and with <strong>Simulation</strong> to make Matrix. Required for the philosophy branch.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">🌿</div>
+        <div class="lf-c-name">Ecosystem</div>
+        <div class="lf-c-formula">Life + System</div>
+        <p class="lf-c-text">Combines with <strong>Planet</strong> to make Biosphere, with <strong>Forest</strong> to make Rainforest, and with <strong>Diversity</strong> to make Biodiversity. Required for the environmental branch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lf-section" id="meme">
+    <h2 class="lf-section-head lf-sh-meme"><span class="lf-sh-badge">🎭</span> Meme branch — the unexpected Life outcomes</h2>
+    <p>The meme branch is where Infinite Craft stops taking itself seriously. These recipes make no logical sense on paper, but they are some of the most-used combinations in the game — either as shortcuts to other branches or as fan-favourite recipes that players share with friends.</p>
+    <div class="lf-grid">
+      <div class="lf-card">
+        <div class="lf-c-emoji">🍌</div>
+        <div class="lf-c-name">Banana</div>
+        <div class="lf-c-formula">Life + Ban</div>
+        <p class="lf-c-text">The most famous Life combination. Combines with <strong>Monkey</strong> to make Monkey, with <strong>Bread</strong> to make Banana Bread, and with <strong>Ice Cream</strong> to make Banana Split.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">🐺</div>
+        <div class="lf-c-name">Werewolf</div>
+        <div class="lf-c-formula">Life + Moon — or Human + Wolf</div>
+        <p class="lf-c-text">Two working routes. A crossover between Life and mythology. Combines with <strong>Full Moon</strong> to make Transformation, with <strong>Vampire</strong> to make Underworld, and with <strong>Curse</strong> to make Lycanthropy.</p>
+      </div>
+      <div class="lf-card">
+        <div class="lf-c-emoji">🧟</div>
+        <div class="lf-c-name">Zombie</div>
+        <div class="lf-c-formula">Life + Mummy</div>
+        <p class="lf-c-text">Combines with <strong>Human</strong> to make Frankenstein, and with <strong>Obsidian</strong> to make Zombie Pigman. Required for the horror-apocalypse branch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lf-chain">
+    <h2>🔗 Chain spotlight — Life to King in five combinations</h2>
+    <p>This is the single most productive Life chain on the site. <strong>Every recipe uses a different branch</strong> — Humanoid, then Family, then Royalty — and the final result opens the entire political and medieval branch. If you understand this one chain, you understand how Life connects to everything else.</p>
+    <div class="lf-chain-track">
+      <span class="lf-chain-node lf-chain-start"><span class="lf-chain-emoji">🧬</span> Life</span>
+      <span class="lf-chain-op">+</span>
+      <span class="lf-chain-node"><span class="lf-chain-emoji">🌫️</span> Dust</span>
+      <span class="lf-chain-op">=</span>
+      <span class="lf-chain-node lf-chain-mid"><span class="lf-chain-emoji">🧑</span> Human</span>
+      <span class="lf-chain-op">+</span>
+      <span class="lf-chain-node"><span class="lf-chain-emoji">🌍</span> Earth</span>
+      <span class="lf-chain-op">=</span>
+      <span class="lf-chain-node lf-chain-mid"><span class="lf-chain-emoji">👨</span> Man</span>
+      <span class="lf-chain-op">+</span>
+      <span class="lf-chain-node"><span class="lf-chain-emoji">👨</span> Man</span>
+      <span class="lf-chain-op">=</span>
+      <span class="lf-chain-node lf-chain-mid"><span class="lf-chain-emoji">🏘️</span> Village</span>
+      <span class="lf-chain-op">+</span>
+      <span class="lf-chain-node"><span class="lf-chain-emoji">🧱</span> Wall</span>
+      <span class="lf-chain-op">=</span>
+      <span class="lf-chain-node lf-chain-mid"><span class="lf-chain-emoji">🏰</span> Castle</span>
+      <span class="lf-chain-op">+</span>
+      <span class="lf-chain-node"><span class="lf-chain-emoji">👨</span> Man</span>
+      <span class="lf-chain-op">=</span>
+      <span class="lf-chain-node lf-chain-end"><span class="lf-chain-emoji">🤴</span> King</span>
+    </div>
+    <div class="lf-chain-note">
+      <strong>What this unlocks:</strong> King opens Kingdom, which leads to Empire, Emperor, and eventually the entire medieval-recipe branch. Every step in this chain is reusable — you already had Dust and Earth from earlier recipes, and Wall comes from Brick + Brick.
+    </div>
+  </section>
+
+  <section class="lf-cross">
+    <h2><span class="lf-cross-badge">🧭</span> Where the Life branch takes you next</h2>
+    <p>The Life branch is <strong>the trunk that connects to every other category</strong>. Once Life is in your library, six other Infinite Craft recipe categories become accessible or easier to reach. These are the most direct paths from Life.</p>
+    <div class="lf-cross-grid">
+      <a href="/how-to-make-human" class="lf-cross-card">
+        <div class="lf-cc-title">🧑 Human</div>
+        <p class="lf-cc-text">The direct next step from Life. Human opens the entire character and society branch — every named character in the game traces back to it.</p>
+        <span class="lf-cc-link">See Human guide →</span>
+      </a>
+      <a href="/animals-recipes" class="lf-cross-card">
+        <div class="lf-cc-title">🐾 Animals</div>
+        <p class="lf-cc-text">Animal (Life + Zoo) is the base of every creature in the game — Dog, Cat, Fish, Bird, Dinosaur, and Dragon.</p>
+        <span class="lf-cc-link">See animal recipes →</span>
+      </a>
+      <a href="/mythology-recipes" class="lf-cross-card">
+        <div class="lf-cc-title">🔮 Mythology</div>
+        <p class="lf-cc-text">Werewolf, Ghost, and Frankenstein all use Life as an input. The mythology branch overlaps directly with Life.</p>
+        <span class="lf-cc-link">See mythology recipes →</span>
+      </a>
+      <a href="/technology-recipes" class="lf-cross-card">
+        <div class="lf-cc-title">⚙️ Technology</div>
+        <p class="lf-cc-text">Cyborg (Life + Robot) is the bridge between the Life branch and the technology branch. Required for several sci-fi recipes.</p>
+        <span class="lf-cc-link">See technology recipes →</span>
+      </a>
+      <a href="/space-recipes" class="lf-cross-card">
+        <div class="lf-cc-title">🚀 Space</div>
+        <p class="lf-cc-text">Alien (Life + Mars) opens the entire extraterrestrial branch. The space and Life branches converge at exactly this recipe.</p>
+        <span class="lf-cc-link">See space recipes →</span>
+      </a>
+      <a href="/recipes" class="lf-cross-card">
+        <div class="lf-cc-title">📖 All Recipes</div>
+        <p class="lf-cc-text">The full recipes hub, organised by category. Useful when you know what element you want but not which branch it lives in.</p>
+        <span class="lf-cc-link">Browse all recipes →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="lf-faq">
+    <h2><span class="lf-faq-badge">❓</span> Questions players ask about Life</h2>
+    <div class="lf-faq-grid">
+      <div class="lf-faq-item">
+        <div class="lf-fq-q">How do you make Life in Infinite Craft?</div>
+        <p class="lf-fq-a"><strong>Steam + Venus = Life.</strong> The full seven-step chain from the four starting elements is on our <a href="/how-to-make-life" class="lf-inline">how to make Life in Infinite Craft</a> page. It is the single most important recipe for opening the mid-game.</p>
+      </div>
+      <div class="lf-faq-item">
+        <div class="lf-fq-q">What is Life used for?</div>
+        <p class="lf-faq-a">Life combines with twelve different elements to produce twelve different branches — Human, Animal, Ghost, Cyborg, Alien, Frankenstein, Heart, Reality, Ecosystem, Banana, Werewolf, and Zombie. Nothing else in the game has that many direct outcomes.</p>
+      </div>
+      <div class="lf-faq-item">
+        <div class="lf-fq-q">Should I build Life before or after other elements?</div>
+        <p class="lf-faq-a"><strong>Build Life as early as possible.</strong> It takes seven steps, but every step is reusable, and once Life exists you unlock dozens of new recipes at once. Players who delay Life end up stuck watching other branches close off — Human, Animal, Alien and Cyborg all require it.</p>
+      </div>
+      <div class="lf-faq-item">
+        <div class="lf-fq-q">Why does my Life recipe give something different?</div>
+        <p class="lf-faq-a">The engine sometimes returns a nearby result depending on context. If <strong>Steam + Venus</strong> gives something unexpected, check that both ingredients are named exactly right — <em>Venus</em>, not <em>Planet</em>. The <a href="/how-to-make-life" class="lf-inline">Life guide</a> walks through the exact chain with screenshots.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer class="lf-foot">
+  <nav>
+    <a href="/">Home</a>
+    <a href="/how-to-play">How to Play</a>
+    <a href="/recipes">Recipes</a>
+    <a href="/unblocked">Unblocked</a>
+    <a href="/similar-games">Similar Games</a>
+    <a href="/tips-and-tricks">Tips</a>
+    <a href="/faq">FAQ</a>
+    <a href="/changelog">Changelog</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <p>Infinite Craft Game — fan resource. Play free, discover recipes, and enjoy endless crafting.</p>
+
+<div class="ic-liveinternet" style="display:none">
+<!--LiveInternet counter--><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt7E62" width="0" height="0" style="border:0" 
+title="LiveInternet"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt7E62").src=
+"https://counter.yadro.ru/hit?t45.1;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->
+</div>
+</footer>
+
+</body>
+</html>

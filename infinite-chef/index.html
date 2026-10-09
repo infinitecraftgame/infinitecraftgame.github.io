@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinite Chef — Endless Cooking Sandbox vs Infinite Craft</title>
+<meta name="description" content="Infinite Chef is a browser cooking sandbox with 400+ ingredients and a dish name generator. Compare it to Infinite Craft, learn the controls, and try your first recipe.">
+<link rel="canonical" href="https://infinitecraftgame.github.io/infinite-chef/">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta property="og:title" content="Infinite Chef — Endless Cooking Sandbox vs Infinite Craft">
+<meta property="og:description" content="400+ ingredients, three plating modes, and a dish name generator. Full guide to Infinite Chef and how it compares to Infinite Craft.">
+<meta property="og:image" content="images/infinite-chef-og.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://infinitecraftgame.github.io/infinite-chef/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infinite Chef — Endless Cooking Sandbox">
+<meta name="twitter:description" content="400+ ingredients and a dish name generator. Full guide to Infinite Chef.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Infinite Craft Game">
+<meta name="keywords" content="infinite chef, infinite chef game, infinite chef vs infinite craft, games like infinite craft, infinite chef how to play">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://infinitecraftgame.github.io/infinite-chef/#game",
+      "name": "Infinite Chef",
+      "description": "A browser-based cooking sandbox with over 400 ingredients, three plating modes, and a dish name generator. Players experiment freely with combinations and tools.",
+      "genre": "Simulation",
+      "gamePlatform": "Web browser",
+      "playMode": "SinglePlayer",
+      "applicationCategory": "Game",
+      "operatingSystem": "Any"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://infinitecraftgame.github.io/infinite-chef/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Infinite Chef?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Infinite Chef is a browser cooking sandbox with over 400 ingredients, three plating modes (Bowl, Plate, Cup), and a dish name generator. You type ingredients into a search bar, drop them into a workstation, and combine them with tools like blender and whisk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Infinite Chef the same as Infinite Craft?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Infinite Chef is a cooking sandbox where you combine ingredients using real cooking tools. Infinite Craft is a word-combining game where you merge text elements. Both share the 'combine two things to get a third' structure, but the mechanics and feel are completely different."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you play Infinite Chef?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Type an ingredient name into the search bar. Tap the result to select it, then click above the workstation to drop it in. You can heat, blend, whisk, or stack ingredients. Press the checkmark icon to serve your dish and get a generated name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many ingredients are in Infinite Chef?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Infinite Chef starts with over 400 ingredients. The library continues to grow with community suggestions and updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the three modes in Infinite Chef?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bowl mode is for layered compositions like salads and soups. Plate mode is for composed entrees where you arrange protein, sides, and sauce. Cup mode is for drinks, smoothies, and desserts you sip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you play Infinite Chef unblocked at school?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes. Infinite Chef runs in any modern browser without downloads or plugins. Many school networks block games by domain, so a game hosted on a different domain often loads fine."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://infinitecraftgame.github.io/infinite-chef/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://infinitecraftgame.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Similar Games", "item": "https://infinitecraftgame.github.io/similar-games/"},
+        {"@type": "ListItem", "position": 3, "name": "Infinite Chef", "item": "https://infinitecraftgame.github.io/infinite-chef/"}
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://infinitecraftgame.github.io/infinite-chef/#article",
+      "headline": "Infinite Chef — Endless Cooking Sandbox vs Infinite Craft",
+      "description": "Full guide to Infinite Chef compared to Infinite Craft: 400+ ingredients, three modes, dish naming, and beginner tips.",
+      "image": "https://infinitecraftgame.github.io/images/infinite-chef-og.png",
+      "author": {"@type": "Organization", "name": "Infinite Craft Game"},
+      "publisher": {"@type": "Organization", "name": "Infinite Craft Game"},
+      "mainEntityOfPage": "https://infinitecraftgame.github.io/infinite-chef/",
+      "about": [
+        {"@type": "VideoGame", "name": "Infinite Chef"},
+        {"@type": "VideoGame", "name": "Infinite Craft"}
+      ],
+      "mentions": [
+        {"@type": "Thing", "name": "Sandboxels"},
+        {"@type": "Thing", "name": "Cooking simulation"}
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", ".page-head .lede", ".ic-short-answer", ".ic-intro"]
+      }
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0d1c;
+  --text:#eef0ff;
+  --dim:#8f9bc4;
+  --r:14px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  line-height:1.7;font-size:16px;
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 20% 5%, rgba(251,191,36,.14), transparent 42%),
+    radial-gradient(ellipse at 80% 0%, rgba(244,114,182,.1), transparent 42%),
+    radial-gradient(ellipse at 50% 98%, rgba(34,211,238,.08), transparent 50%),
+    var(--bg);
+  background-attachment:fixed;
+}
+a{color:#22d3ee;text-decoration:none;transition:color .2s}
+a:hover{color:#f472b6}
+img{max-width:100%;height:auto;display:block}
+
+.ic-shell{display:flex;max-width:1280px;margin:0 auto;min-height:100vh}
+
+.ic-rail{
+  width:260px;flex-shrink:0;
+  background:linear-gradient(180deg,rgba(22,27,48,.85),rgba(15,18,32,.95));
+  backdrop-filter:blur(12px);
+  border-right:1px solid rgba(139,92,246,.18);
+  padding:24px 0;
+  position:sticky;top:0;height:100vh;
+  overflow-y:auto;
+  display:flex;flex-direction:column;
+}
+.ic-brand{
+  display:flex;align-items:center;gap:10px;
+  padding:0 20px 20px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  margin-bottom:16px;
+}
+.ic-brand .ic-mark{
+  font-size:2rem;line-height:1;
+  filter:drop-shadow(0 2px 8px rgba(34,211,238,.5));
+}
+.ic-brand .ic-name{
+  font-size:1.15rem;font-weight:800;
+  background:linear-gradient(135deg,#a78bfa,#22d3ee,#f472b6);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.ic-rail nav{flex:1;display:flex;flex-direction:column;gap:3px;padding:0 12px}
+.ic-rail nav a{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 14px;border-radius:10px;
+  color:var(--dim);font-size:.92rem;font-weight:500;
+  transition:all .25s;
+}
+.ic-rail nav a .ic-ico{font-size:1.15rem;width:24px;text-align:center}
+.ic-rail nav a:nth-child(1):hover,.ic-rail nav a:nth-child(1).on{background:linear-gradient(90deg,rgba(244,114,182,.22),transparent);color:#f472b6;box-shadow:inset 3px 0 0 #f472b6}
+.ic-rail nav a:nth-child(2):hover,.ic-rail nav a:nth-child(2).on{background:linear-gradient(90deg,rgba(167,139,250,.22),transparent);color:#a78bfa;box-shadow:inset 3px 0 0 #a78bfa}
+.ic-rail nav a:nth-child(3):hover,.ic-rail nav a:nth-child(3).on{background:linear-gradient(90deg,rgba(34,211,238,.22),transparent);color:#22d3ee;box-shadow:inset 3px 0 0 #22d3ee}
+.ic-rail nav a:nth-child(4):hover,.ic-rail nav a:nth-child(4).on{background:linear-gradient(90deg,rgba(16,185,129,.22),transparent);color:#10b981;box-shadow:inset 3px 0 0 #10b981}
+.ic-rail nav a:nth-child(5):hover,.ic-rail nav a:nth-child(5).on{background:linear-gradient(90deg,rgba(56,189,248,.22),transparent);color:#38bdf8;box-shadow:inset 3px 0 0 #38bdf8}
+.ic-rail nav a:nth-child(6):hover,.ic-rail nav a:nth-child(6).on{background:linear-gradient(90deg,rgba(251,113,133,.22),transparent);color:#fb7185;box-shadow:inset 3px 0 0 #fb7185}
+.ic-rail nav a:nth-child(7):hover,.ic-rail nav a:nth-child(7).on{background:linear-gradient(90deg,rgba(139,92,246,.22),transparent);color:#8b5cf6;box-shadow:inset 3px 0 0 #8b5cf6}
+.ic-rail nav a:nth-child(8):hover,.ic-rail nav a:nth-child(8).on{background:linear-gradient(90deg,rgba(251,146,60,.22),transparent);color:#fb923c;box-shadow:inset 3px 0 0 #fb923c}
+.ic-rail nav a:nth-child(9):hover,.ic-rail nav a:nth-child(9).on{background:linear-gradient(90deg,rgba(251,191,36,.22),transparent);color:#fbbf24;box-shadow:inset 3px 0 0 #fbbf24}
+.ic-dropdown{
+  padding:12px;border-top:1px solid rgba(139,92,246,.18);
+  margin-top:12px;
+}
+.ic-dropdown details{font-size:.88rem}
+.ic-dropdown summary{
+  color:var(--dim);cursor:pointer;padding:8px 14px;
+  border-radius:10px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:8px;
+  transition:color .2s;
+}
+.ic-dropdown summary:hover{color:#a78bfa}
+.ic-dropdown summary::-webkit-details-marker{display:none}
+.ic-dropdown summary::after{content:'▸';margin-left:auto;transition:transform .2s}
+.ic-dropdown details[open] summary::after{transform:rotate(90deg)}
+.ic-dropdown details a{
+  display:flex;align-items:center;gap:10px;
+  padding:8px 14px 8px 30px;border-radius:8px;
+  color:var(--dim);font-size:.85rem;transition:all .2s;
+}
+.ic-dropdown details a:hover{
+  background:linear-gradient(90deg,rgba(167,139,250,.15),transparent);
+  color:#a78bfa;box-shadow:inset 2px 0 0 #a78bfa;
+}
+
+.ic-stage{flex:1;padding:0 28px 60px;min-width:0}
+
+.ic-crumb{
+  padding:24px 0 0;
+  font-size:.82rem;color:var(--dim);
+  display:flex;align-items:center;gap:6px;
+}
+.ic-crumb a{color:var(--dim)}
+.ic-crumb a:hover{color:#22d3ee}
+.ic-crumb .sep{opacity:.5}
+
+.ic-head{
+  padding:20px 0 26px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  position:relative;
+}
+.ic-head::after{
+  content:'';
+  position:absolute;bottom:-1px;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,#fbbf24,#f472b6,#22d3ee,transparent);
+  opacity:.55;
+}
+.ic-head h1{
+  font-size:clamp(1.5rem,3vw,2.15rem);
+  font-weight:900;line-height:1.25;
+  background:linear-gradient(135deg,#fff 0%,#fbbf24 35%,#f472b6 70%,#22d3ee 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:12px;
+}
+.ic-head .lede{
+  color:var(--dim);font-size:1.02rem;max-width:760px;
+}
+
+.ic-short-answer{
+  margin:24px 0 8px;
+  padding:20px 24px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(251,191,36,.08),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(251,191,36,.2);
+}
+.ic-short-answer p{
+  font-size:1rem;
+  color:var(--text);
+  line-height:1.7;
+  margin:0;
+}
+.ic-short-answer strong.sa-label{
+  color:#fbbf24;
+}
+
+.ic-deck{
+  margin:28px 0 8px;
+}
+.ic-deck-top{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:14px;
+}
+.ic-deck-top .deck-mark{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:12px;
+  background:linear-gradient(135deg,#fbbf24,#f472b6);
+  font-size:1.4rem;
+  box-shadow:0 6px 20px rgba(251,191,36,.4);
+  flex-shrink:0;
+}
+.ic-deck-top .deck-labels{display:flex;flex-direction:column}
+.ic-deck-top .deck-name{
+  font-size:1.15rem;font-weight:800;
+  line-height:1.2;color:var(--text);
+}
+.ic-deck-top .deck-hint{
+  font-size:.82rem;color:var(--dim);
+  margin-top:2px;
+}
+.ic-deck-frame{
+  position:relative;
+  width:100%;
+  max-width:1040px;
+  aspect-ratio:16/9;
+  border-radius:var(--r);
+  overflow:hidden;
+  border:2px solid transparent;
+  background:
+    linear-gradient(#000,#000) padding-box,
+    linear-gradient(135deg,#fbbf24,#f472b6,#22d3ee) border-box;
+  box-shadow:
+    0 0 40px rgba(251,191,36,.28),
+    0 0 80px rgba(244,114,182,.14),
+    0 8px 32px rgba(0,0,0,.5);
+}
+.ic-deck-frame iframe{width:100%;height:100%;border:none}
+.ic-deck-btn{
+  position:absolute;bottom:12px;right:12px;z-index:10;
+  background:linear-gradient(135deg,#fbbf24,#f472b6);
+  color:#fff;border:none;border-radius:10px;padding:9px 18px;
+  font-size:.85rem;font-weight:700;cursor:pointer;
+  display:flex;align-items:center;gap:6px;
+  box-shadow:0 6px 20px rgba(251,191,36,.5);
+  transition:all .25s;
+}
+.ic-deck-btn:hover{
+  background:linear-gradient(135deg,#22d3ee,#a78bfa);
+  box-shadow:0 6px 24px rgba(34,211,238,.55);
+  transform:translateY(-1px);
+}
+
+.ic-intro{
+  margin:24px 0 8px;
+  padding:22px 24px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.65);
+  border:1px solid rgba(139,92,246,.15);
+  display:grid;
+  grid-template-columns:1.4fr 1fr;
+  gap:20px;
+  align-items:center;
+}
+.ic-intro .ic-text h2{
+  font-size:1.15rem;
+  font-weight:900;
+  color:#fbbf24;
+  margin-bottom:8px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.ic-intro .ic-text p{
+  font-size:.88rem;
+  color:var(--dim);
+  line-height:1.6;
+}
+.ic-intro .ic-text p+p{margin-top:6px}
+.ic-intro .ic-shot img{
+  border-radius:10px;
+  border:1px solid rgba(251,191,36,.25);
+  box-shadow:0 6px 20px rgba(0,0,0,.35);
+  max-width:100%;
+}
+.ic-intro .ic-shot .ic-cap{
+  margin-top:8px;
+  font-size:.72rem;
+  color:var(--dim);
+  text-align:center;
+  line-height:1.4;
+}
+
+.ic-compare{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+  margin:32px 0;
+}
+.ic-side{
+  padding:24px;
+  border-radius:var(--r);
+  position:relative;
+  transition:transform .25s,box-shadow .25s;
+}
+.ic-side.ic-left{
+  background:linear-gradient(150deg,rgba(251,191,36,.1),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(251,191,36,.25);
+  border-top:4px solid #fbbf24;
+}
+.ic-side.ic-right{
+  background:linear-gradient(150deg,rgba(167,139,250,.1),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(167,139,250,.25);
+  border-top:4px solid #a78bfa;
+}
+.ic-side.ic-left:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(251,191,36,.25)}
+.ic-side.ic-right:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(167,139,250,.25)}
+.ic-side .ic-side-head{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:14px;
+}
+.ic-side .ic-side-emoji{
+  font-size:2rem;
+  line-height:1;
+}
+.ic-side .ic-side-name{
+  font-size:1.15rem;
+  font-weight:900;
+}
+.ic-side.ic-left .ic-side-name{color:#fbbf24}
+.ic-side.ic-right .ic-side-name{color:#a78bfa}
+.ic-side .ic-side-tag{
+  font-size:.82rem;
+  color:var(--dim);
+  margin-bottom:14px;
+  line-height:1.5;
+}
+.ic-side .ic-list{
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.ic-side .ic-list li{
+  font-size:.85rem;
+  color:var(--dim);
+  padding-left:22px;
+  position:relative;
+  line-height:1.5;
+}
+.ic-side .ic-list li::before{
+  content:'✦';
+  position:absolute;
+  left:0;
+  color:var(--dim);
+  opacity:.6;
+}
+.ic-side .ic-list li strong{
+  color:var(--text);
+  font-weight:800;
+}
+
+.ic-block-head{
+  font-size:1.2rem;
+  font-weight:800;
+  margin:40px 0 18px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.ic-block-head .ic-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;
+  border-radius:10px;
+  font-size:1.2rem;
+  background:linear-gradient(135deg,#fbbf24,#f472b6);
+}
+
+.ic-control-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+  margin:24px 0;
+}
+.ic-control{
+  padding:18px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  border-left:4px solid;
+  transition:all .25s;
+}
+.ic-control:nth-child(1){border-left-color:#fbbf24}
+.ic-control:nth-child(2){border-left-color:#f472b6}
+.ic-control:nth-child(3){border-left-color:#22d3ee}
+.ic-control:nth-child(4){border-left-color:#a78bfa}
+.ic-control:nth-child(5){border-left-color:#10b981}
+.ic-control:nth-child(6){border-left-color:#fb7185}
+.ic-control:nth-child(1):hover{box-shadow:0 8px 22px rgba(251,191,36,.18)}
+.ic-control:nth-child(2):hover{box-shadow:0 8px 22px rgba(244,114,182,.18)}
+.ic-control:nth-child(3):hover{box-shadow:0 8px 22px rgba(34,211,238,.18)}
+.ic-control:nth-child(4):hover{box-shadow:0 8px 22px rgba(167,139,250,.18)}
+.ic-control:nth-child(5):hover{box-shadow:0 8px 22px rgba(16,185,129,.18)}
+.ic-control:nth-child(6):hover{box-shadow:0 8px 22px rgba(251,113,133,.18)}
+.ic-control .ic-control-key{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  padding:4px 10px;
+  border-radius:6px;
+  background:rgba(15,18,32,.7);
+  border:1px solid rgba(139,92,246,.2);
+  font-size:.78rem;
+  font-weight:800;
+  color:#fbbf24;
+  margin-bottom:8px;
+}
+.ic-control .ic-control-title{
+  font-size:.92rem;
+  font-weight:800;
+  margin-bottom:4px;
+}
+.ic-control .ic-control-text{
+  font-size:.82rem;
+  color:var(--dim);
+  line-height:1.5;
+}
+
+.ic-naming-block{
+  margin:32px 0;
+  padding:24px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(251,191,36,.08),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(251,191,36,.22);
+}
+.ic-naming-block h3{
+  font-size:1.05rem;
+  font-weight:800;
+  margin-bottom:14px;
+  color:#fbbf24;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.ic-naming-block p{
+  font-size:.88rem;
+  color:var(--dim);
+  line-height:1.6;
+}
+.ic-naming-block p+p{margin-top:8px}
+.ic-naming-block .ic-example{
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:8px;
+  background:rgba(15,18,32,.7);
+  border:1px solid rgba(251,191,36,.3);
+  color:#fbbf24;
+  font-weight:700;
+  font-size:.85rem;
+  margin-top:10px;
+  margin-right:6px;
+  margin-bottom:6px;
+}
+
+.ic-modes-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin:24px 0;
+}
+.ic-mode{
+  padding:22px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  border-top:4px solid;
+  transition:transform .25s,box-shadow .25s;
+}
+.ic-mode:nth-child(1){border-top-color:#22d3ee}
+.ic-mode:nth-child(2){border-top-color:#fbbf24}
+.ic-mode:nth-child(3){border-top-color:#f472b6}
+.ic-mode:nth-child(1):hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(34,211,238,.22)}
+.ic-mode:nth-child(2):hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(251,191,36,.22)}
+.ic-mode:nth-child(3):hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(244,114,182,.22)}
+.ic-mode .ic-mode-emoji{
+  font-size:1.6rem;
+  line-height:1;
+  margin-bottom:10px;
+}
+.ic-mode .ic-mode-name{
+  font-size:.98rem;
+  font-weight:800;
+  margin-bottom:6px;
+}
+.ic-mode:nth-child(1) .ic-mode-name{color:#22d3ee}
+.ic-mode:nth-child(2) .ic-mode-name{color:#fbbf24}
+.ic-mode:nth-child(3) .ic-mode-name{color:#f472b6}
+.ic-mode .ic-mode-text{
+  font-size:.83rem;
+  color:var(--dim);
+  line-height:1.55;
+}
+
+.ic-qa{
+  margin:32px 0;
+}
+.ic-qa h2{
+  font-size:1.2rem;
+  font-weight:800;
+  margin-bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.ic-qa h2 .qa-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;
+  border-radius:10px;
+  font-size:1.2rem;
+  background:linear-gradient(135deg,#fbbf24,#fb923c);
+}
+.ic-qa-stack{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.ic-qa-item{
+  padding:18px 22px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.1);
+  transition:all .25s;
+}
+.ic-qa-item:hover{
+  border-color:rgba(34,211,238,.3);
+  background:rgba(22,27,48,.7);
+}
+.ic-qa-item .ic-q{
+  font-size:.92rem;
+  font-weight:700;
+  margin-bottom:6px;
+  display:flex;
+  align-items:flex-start;
+  gap:8px;
+}
+.ic-qa-item .ic-q::before{
+  content:'Q.';
+  color:#fbbf24;
+  font-weight:900;
+  flex-shrink:0;
+}
+.ic-qa-item .ic-a{
+  font-size:.85rem;
+  color:var(--dim);
+  line-height:1.6;
+  padding-left:26px;
+}
+
+.ic-next-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin:32px 0;
+}
+.ic-next{
+  padding:20px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  transition:all .25s;
+}
+.ic-next:hover{
+  border-color:rgba(167,139,250,.35);
+  box-shadow:0 8px 22px rgba(139,92,246,.15);
+  transform:translateY(-2px);
+}
+.ic-next h3{
+  font-size:.95rem;
+  font-weight:700;
+  margin-bottom:6px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.ic-next p{
+  font-size:.82rem;
+  color:var(--dim);
+  line-height:1.55;
+  margin-bottom:10px;
+}
+.ic-next .ic-next-link{
+  font-size:.82rem;
+  font-weight:700;
+  color:#22d3ee;
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+}
+.ic-next .ic-next-link:hover{color:#f472b6}
+
+.ic-inline{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+  transition:all .2s;
+}
+.ic-inline:hover{color:#f472b6;border-bottom-color:rgba(244,114,182,.6)}
+
+.ic-foot{
+  text-align:center;padding:36px 0 20px;
+  border-top:1px solid rgba(139,92,246,.18);
+  margin-top:52px;
+  font-size:.82rem;color:var(--dim);
+  position:relative;
+}
+.ic-foot::before{
+  content:'';
+  position:absolute;top:-1px;left:20%;right:20%;height:2px;
+  background:linear-gradient(90deg,transparent,#fbbf24,#f472b6,#22d3ee,transparent);
+  opacity:.55;
+}
+.ic-foot nav{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;
+  margin-bottom:12px;
+}
+.ic-foot nav a{color:var(--dim);font-size:.82rem;transition:color .2s}
+.ic-foot nav a:nth-child(1):hover{color:#f472b6}
+.ic-foot nav a:nth-child(2):hover{color:#a78bfa}
+.ic-foot nav a:nth-child(3):hover{color:#22d3ee}
+.ic-foot nav a:nth-child(4):hover{color:#fb923c}
+.ic-foot nav a:nth-child(5):hover{color:#fbbf24}
+.ic-foot nav a:nth-child(6):hover{color:#10b981}
+.ic-foot nav a:nth-child(7):hover{color:#fb7185}
+.ic-foot nav a:nth-child(8):hover{color:#38bdf8}
+.ic-foot nav a:nth-child(9):hover{color:#a78bfa}
+.ic-foot nav a:nth-child(10):hover{color:#f472b6}
+
+@media(max-width:960px){
+  .ic-shell{flex-direction:column}
+  .ic-rail{
+    width:100%;height:auto;position:static;
+    flex-direction:row;flex-wrap:wrap;
+    padding:12px;gap:8px;
+    border-right:none;border-bottom:1px solid rgba(139,92,246,.18);
+  }
+  .ic-brand{width:100%;justify-content:center;border:none;padding:0 0 8px;margin:0}
+  .ic-rail nav{flex-direction:row;flex-wrap:wrap;padding:0}
+  .ic-rail nav a{padding:8px 12px;font-size:.82rem}
+  .ic-dropdown{width:100%;border:none;padding:0}
+  .ic-stage{padding:0 16px 40px}
+  .ic-intro{grid-template-columns:1fr}
+  .ic-compare{grid-template-columns:1fr}
+  .ic-control-grid{grid-template-columns:1fr}
+  .ic-modes-grid{grid-template-columns:1fr}
+  .ic-next-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .ic-rail nav a .ic-nav-text{display:none}
+}
+</style>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7305083056611385"
+     crossorigin="anonymous"></script>
+<style id="ic-ad-styles">
+main > .ic-ad-placement{
+  display:flow-root;
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  margin:18px 0;
+  padding:12px;
+  border:1px solid rgba(139,92,246,.18);
+  border-radius:16px;
+  background:linear-gradient(135deg,rgba(139,92,246,.08),rgba(34,211,238,.04)),#11162a;
+}
+main > .ic-ad-placement--top{text-align:center;line-height:0}
+main > :has(+ .ic-ad-placement){margin-bottom:0}
+main > .ic-ad-placement + *{margin-top:0}
+@media(max-width:960px){
+  .ic-ad-placement--top > .adsbygoogle{min-width:0!important;width:100%!important}
+}
+</style>
+</head>
+<body>
+<div class="ic-shell">
+
+<aside class="ic-rail">
+  <div class="ic-brand">
+    <span class="ic-mark">⚗️</span>
+    <span class="ic-name">Infinite Craft</span>
+  </div>
+  <nav>
+    <a href="/"><span class="ic-ico">🏠</span><span class="ic-nav-text">Home</span></a>
+    <a href="/how-to-play"><span class="ic-ico">🎮</span><span class="ic-nav-text">How to Play</span></a>
+    <a href="/recipes"><span class="ic-ico">📖</span><span class="ic-nav-text">All Recipes</span></a>
+    <a href="/how-to-make-life"><span class="ic-ico">🧬</span><span class="ic-nav-text">Make Life</span></a>
+    <a href="/how-to-make-human"><span class="ic-ico">🧑</span><span class="ic-nav-text">Make Human</span></a>
+    <a href="/how-to-make-anime"><span class="ic-ico">🎌</span><span class="ic-nav-text">Make Anime</span></a>
+    <a href="/how-to-make-gojo"><span class="ic-ico">👁️</span><span class="ic-nav-text">Make Gojo</span></a>
+    <a href="/unblocked"><span class="ic-ico">🔓</span><span class="ic-nav-text">Unblocked</span></a>
+    <a href="/similar-games"><span class="ic-ico">🎯</span><span class="ic-nav-text">Similar Games</span></a>
+  </nav>
+  <div class="ic-dropdown">
+    <details>
+      <summary>⋯ More</summary>
+      <a href="/how-to-make-planet">🪐 Make Planet</a>
+      <a href="/how-to-make-japan">🗾 Make Japan</a>
+      <a href="/how-to-make-money">💰 Make Money</a>
+      <a href="/how-to-make-roblox">🟥 Make Roblox</a>
+      <a href="/how-to-make-woman">👩 Make Woman</a>
+      <a href="/how-to-make-man">👨 Make Man</a>
+      <a href="/how-to-make-mud">🟤 Make Mud</a>
+      <a href="/how-to-make-engine">⚙️ Make Engine</a>
+      <a href="/how-to-make-67">6️⃣7️⃣ Make 67</a>
+      <a href="/tips-and-tricks">💡 Tips &amp; Tricks</a>
+      <a href="/faq">❓ FAQ</a>
+      <a href="/changelog">📋 Changelog</a>
+    </details>
+  </div>
+</aside>
+
+<main class="ic-stage">
+
+  <div class="ic-crumb">
+    <a href="/">Home</a>
+    <span class="sep">›</span>
+    <a href="/similar-games">Similar Games</a>
+    <span class="sep">›</span>
+    <span>Infinite Chef</span>
+  </div>
+
+  <div class="ic-ad-placement ic-ad-placement--top">
+<!-- infinitecraftgame-1 -->
+<ins class="adsbygoogle"
+     style="display: inline-block; min-width: 580px; max-width: 580px; width: 580px; height: 400px;"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="4235422509"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+  <header class="ic-head">
+    <h1>Infinite Chef — Endless Cooking Sandbox vs Infinite Craft</h1>
+    <p class="lede">If Infinite Craft is a word game that happens to have recipes, Infinite Chef is a cooking simulator that happens to have combinations. You type ingredients into a search bar, drop them into a workstation, and use real cooking tools to transform them. There are no orders, no timers, and no fail states. Just you and a pantry that never runs out.</p>
+  </header>
+
+  <section class="ic-short-answer">
+    <p>
+      <strong class="sa-label">Short answer:</strong> Infinite Chef is a <strong>browser cooking sandbox</strong> with over 400 ingredients, three plating modes (Bowl, Plate, Cup), and a dish name generator. Infinite Craft is a word-combining game. Both share the "combine two things to get a third" structure, but Infinite Chef feels like a kitchen; Infinite Craft feels like a dictionary.
+    </p>
+  </section>
+
+  <section class="ic-deck">
+    <div class="ic-deck-top">
+      <span class="deck-mark">🍳</span>
+      <div class="deck-labels">
+        <span class="deck-name">Play Infinite Chef</span>
+        <span class="deck-hint">Runs directly in your browser. No download, no sign-up.</span>
+      </div>
+    </div>
+    <div class="ic-deck-frame" id="infiniteChefDeck">
+      <iframe src="https://r74n.com/cook/" title="Play Infinite Chef" allowfullscreen loading="lazy"></iframe>
+      <button class="ic-deck-btn" onclick="document.getElementById('infiniteChefDeck').requestFullscreen()">⛶ Fullscreen</button>
+    </div>
+  </section>
+
+  <div class="ic-ad-placement ic-ad-placement--middle">
+<!-- infinitecraftgame-2 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="1015228766"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+  <section class="ic-intro">
+    <div class="ic-text">
+      <h2>🍳 What Infinite Chef actually is</h2>
+      <p>You start with an empty workstation and a search bar. Type "shrimp", tap the result, and it drops into your bowl. Add tomato, add salt, and hit the checkmark. The game generates a name for what you made — in this case, Salted Shrimp Stew. That naming system is the core hook: it turns every experiment into a tiny story.</p>
+      <p>What separates it from typical cooking games is the absence of pressure. There are no orders to fill, no timers, no angry customers. You cook because you want to see what happens. The game was created by the same developer behind Sandboxels, and it shares that project's philosophy — build a physics-accurate sandbox, then let players break it.</p>
+    </div>
+    <div class="ic-shot">
+      <img src="images/infinite-chef-interface.png" alt="Infinite Chef interface with ingredient search bar and cooking workstation" loading="lazy" width="400" height="240">
+      <p class="ic-cap">Search, drop, combine, serve. The entire loop in one screen.</p>
+    </div>
+  </section>
+
+  <section class="ic-compare">
+    <div class="ic-side ic-left">
+      <div class="ic-side-head">
+        <span class="ic-side-emoji">🍳</span>
+        <span class="ic-side-name">Infinite Chef</span>
+      </div>
+      <div class="ic-side-tag">Ingredients · Tools · Plating · Cooking feel</div>
+      <ul class="ic-list">
+        <li><strong>400+</strong> ingredients to start</li>
+        <li>Three modes: Bowl, Plate, Cup</li>
+        <li>Real cooking tools — blender, whisk, tongs</li>
+        <li>Dish name generator for every creation</li>
+        <li>No timers, no orders, no fail states</li>
+        <li>Works offline after loading</li>
+      </ul>
+    </div>
+    <div class="ic-side ic-right">
+      <div class="ic-side-head">
+        <span class="ic-side-emoji">⚗️</span>
+        <span class="ic-side-name">Infinite Craft</span>
+      </div>
+      <div class="ic-side-tag">Words · Combinations · No cooking tools</div>
+      <ul class="ic-list">
+        <li>Unlimited text combinations</li>
+        <li>Results depend on word context</li>
+        <li>Almost every pair produces something</li>
+        <li>No physical tools or plating</li>
+        <li>No naming system — results are just elements</li>
+        <li>Requires an internet connection</li>
+      </ul>
+    </div>
+  </section>
+
+  <h2 class="ic-block-head"><span class="ic-badge">🎮</span> Controls you actually need to know</h2>
+  <p style="color:var(--dim);font-size:.92rem;margin-bottom:16px">The game is designed to be learned in under a minute. These six interactions cover everything important.</p>
+  <div class="ic-control-grid">
+    <div class="ic-control">
+      <span class="ic-control-key">Type + Tap</span>
+      <div class="ic-control-title">Add an ingredient</div>
+      <p class="ic-control-text">Open the search bar, type any ingredient name, and tap the result. It drops into your workstation immediately.</p>
+    </div>
+    <div class="ic-control">
+      <span class="ic-control-key">Click</span>
+      <div class="ic-control-title">Drop above the workstation</div>
+      <p class="ic-control-text">After selecting an ingredient, click anywhere above the bowl or plate to place it. The game handles the physical drop.</p>
+    </div>
+    <div class="ic-control">
+      <span class="ic-control-key">Checkmark</span>
+      <div class="ic-control-title">Serve the dish</div>
+      <p class="ic-control-text">Press the checkmark icon when you are done. The simulation analyses your ingredients and generates a dish name.</p>
+    </div>
+    <div class="ic-control">
+      <span class="ic-control-key">Blend</span>
+      <div class="ic-control-title">Mix ingredients</div>
+      <p class="ic-control-text">The Blend tool combines everything into a smooth mixture. Try it on fruit to extract juice, or on vegetables for a soup base.</p>
+    </div>
+    <div class="ic-control">
+      <span class="ic-control-key">Heat</span>
+      <div class="ic-control-title">Cook ingredients</div>
+      <p class="ic-control-text">Applies heat to whatever is under the cursor. Used for frying, boiling, and toasting. Watch the colour change to know when it is done.</p>
+    </div>
+    <div class="ic-control">
+      <span class="ic-control-key">Mode Switch</span>
+      <div class="ic-control-title">Change container</div>
+      <p class="ic-control-text">Switch between Bowl, Plate, and Cup at any time. Each mode changes how ingredients are arranged and what dishes are possible.</p>
+    </div>
+  </div>
+
+  <section class="ic-naming-block">
+    <h3>📝 The dish naming system — why it matters</h3>
+    <p>Most cooking games give you a fixed list of recipes and score you on how closely you followed them. Infinite Chef does the opposite. It takes whatever you put in, analyses the combination, and generates a name that describes what you made. Sometimes it is sensible. Sometimes it is absurd. Both are correct.</p>
+    <p>The generator is what makes the game feel endless. You are not trying to match a hidden recipe — you are trying to create something that has never been named before.</p>
+    <span class="ic-example">Water + Shrimp + Tomato + Salt (Cooked) = Salted Shrimp Stew</span>
+    <span class="ic-example">Strawberry + Banana + Milk (Blended) = Strawberry Banana Smoothie</span>
+    <span class="ic-example">Cheese + Bread + Fire = Grilled Cheese Sandwich</span>
+  </section>
+
+  <h2 class="ic-block-head"><span class="ic-badge" style="background:linear-gradient(135deg,#22d3ee,#38bdf8)">🥣</span> Three modes that change everything</h2>
+  <p style="color:var(--dim);font-size:.92rem;margin-bottom:16px">The mode you pick determines how ingredients stack, how tools behave, and what the final dish looks like. Switching modes mid-session is allowed — experiment freely.</p>
+  <div class="ic-modes-grid">
+    <div class="ic-mode">
+      <div class="ic-mode-emoji">🥣</div>
+      <div class="ic-mode-name">Bowl Mode</div>
+      <p class="ic-mode-text">For layered compositions — grain bases, vegetables, crunchy toppings, dressings. Ingredients stack vertically. Best for salads, soups, ramen, and parfaits. The bowl encourages you to think in strata.</p>
+    </div>
+    <div class="ic-mode">
+      <div class="ic-mode-emoji">🍽️</div>
+      <div class="ic-mode-name">Plate Mode</div>
+      <p class="ic-mode-text">For composed entrees. Place a protein, arrange sides around it, drag a sauce trail with tongs, and finish with herbs. Plate mode is about presentation — the visual arrangement matters as much as the ingredients.</p>
+    </div>
+    <div class="ic-mode">
+      <div class="ic-mode-emoji">🥤</div>
+      <div class="ic-mode-name">Cup Mode</div>
+      <p class="ic-mode-text">For drinks, smoothies, and layered desserts you sip. Cup mode is the most forgiving — almost any combination of liquid and sweet ingredients produces something drinkable. Best for experimentation.</p>
+    </div>
+  </div>
+
+  <section class="ic-qa">
+    <h2><span class="qa-badge">❓</span> Questions players ask</h2>
+    <div class="ic-qa-stack">
+      <div class="ic-qa-item">
+        <div class="ic-q">What is Infinite Chef?</div>
+        <div class="ic-a">A browser cooking sandbox with over 400 ingredients, three plating modes, and a dish name generator. You type ingredients, drop them into a workstation, and combine them with real cooking tools.</div>
+      </div>
+      <div class="ic-qa-item">
+        <div class="ic-q">Is it the same as Infinite Craft?</div>
+        <div class="ic-a">No. Infinite Chef is a cooking sandbox where you combine ingredients using tools. Infinite Craft is a word-combining game. Both share the "combine two things" structure, but the mechanics and feel are completely different.</div>
+      </div>
+      <div class="ic-qa-item">
+        <div class="ic-q">How do you play it?</div>
+        <div class="ic-a">Type an ingredient name into the search bar. Tap the result, then click above the workstation to drop it in. Heat, blend, or whisk your ingredients. Press the checkmark to serve and get a generated name.</div>
+      </div>
+      <div class="ic-qa-item">
+        <div class="ic-q">How many ingredients are there?</div>
+        <div class="ic-a">Over 400 to start, and the library continues to grow with community suggestions and updates.</div>
+      </div>
+      <div class="ic-qa-item">
+        <div class="ic-q">What are the three modes?</div>
+        <div class="ic-a">Bowl for layered compositions like salads and soups. Plate for composed entrees where you arrange protein, sides, and sauce. Cup for drinks, smoothies, and desserts you sip.</div>
+      </div>
+      <div class="ic-qa-item">
+        <div class="ic-q">Can you play it unblocked at school?</div>
+        <div class="ic-a">Usually yes. It runs in any modern browser without downloads or plugins. Many school filters block by domain, so a game hosted elsewhere often loads fine.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ic-next-grid">
+    <div class="ic-next">
+      <h3>⚗️ Back to Infinite Craft</h3>
+      <p>If you want the word-combining version instead — unlimited text combinations, dynamic results, no tools — start with the main game.</p>
+      <a href="/" class="ic-next-link">Play Infinite Craft →</a>
+    </div>
+    <div class="ic-next">
+      <h3>📖 Recipes hub</h3>
+      <p>Every verified combination in one place, filtered by category. Useful if you are switching between games.</p>
+      <a href="/recipes" class="ic-next-link">Browse all recipes →</a>
+    </div>
+    <div class="ic-next">
+      <h3>🎯 More similar games</h3>
+      <p>Four browser crafting games compared: Little Alchemy, Doodle God, Sandboxels, and Infinite Chef.</p>
+      <a href="/similar-games" class="ic-next-link">Compare all four →</a>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer class="ic-foot">
+  <nav>
+    <a href="/">Home</a>
+    <a href="/how-to-play">How to Play</a>
+    <a href="/recipes">Recipes</a>
+    <a href="/unblocked">Unblocked</a>
+    <a href="/similar-games">Similar Games</a>
+    <a href="/tips-and-tricks">Tips</a>
+    <a href="/faq">FAQ</a>
+    <a href="/changelog">Changelog</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <p>Infinite Craft Game — fan resource. Play free, discover recipes, and enjoy endless crafting.</p>
+
+<div class="ic-liveinternet" style="display:none">
+<!--LiveInternet counter--><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt7E62" width="0" height="0" style="border:0" 
+title="LiveInternet"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt7E62").src=
+"https://counter.yadro.ru/hit?t45.1;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->
+</div>
+</footer>
+
+</body>
+</html>
