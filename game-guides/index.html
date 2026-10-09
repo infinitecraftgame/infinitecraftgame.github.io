@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinite Craft Game Guides — Session Walkthrough, Glossary &amp; Every Guide</title>
+<meta name="description" content="Infinite Craft game guides hub: how a real session plays out, glossary of terms, and every guide on the site organised by what you need.">
+<link rel="canonical" href="https://infinitecraftgame.github.io/game-guides/">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta property="og:title" content="Infinite Craft Game Guides — Session Walkthrough, Glossary &amp; Every Guide">
+<meta property="og:description" content="How a real session plays out, glossary of terms, and every guide on the site organised by what you need.">
+<meta property="og:image" content="images/game-guides-og.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://infinitecraftgame.github.io/game-guides/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infinite Craft Game Guides — Session Walkthrough &amp; Glossary">
+<meta name="twitter:description" content="Session walkthrough, glossary of terms, and every guide organised by what you need.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Infinite Craft Game">
+<meta name="keywords" content="infinite craft game guides, infinite craft guides, infinite craft how to play, infinite craft beginner guide, infinite craft walkthrough, infinite craft glossary, infinite craft strategy, infinite craft browser, infinite craft recipes">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://infinitecraftgame.github.io/game-guides/#page",
+      "name": "Infinite Craft Game Guides",
+      "description": "Hub for every guide on the site. Includes a session walkthrough, glossary of terms, and all recipe and tutorial guides organised by what you need.",
+      "url": "https://infinitecraftgame.github.io/game-guides/",
+      "isPartOf": {"@id": "https://infinitecraftgame.github.io/recipes/#page"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://infinitecraftgame.github.io/game-guides/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://infinitecraftgame.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Game Guides", "item": "https://infinitecraftgame.github.io/game-guides/"}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0d1c;
+  --text:#eef0ff;
+  --dim:#8f9bc4;
+  --r:14px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  line-height:1.7;font-size:16px;
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 18% 6%, rgba(139,92,246,.16), transparent 42%),
+    radial-gradient(ellipse at 82% 4%, rgba(251,191,36,.12), transparent 42%),
+    radial-gradient(ellipse at 50% 97%, rgba(34,211,238,.1), transparent 50%),
+    var(--bg);
+  background-attachment:fixed;
+}
+a{color:#22d3ee;text-decoration:none;transition:color .2s}
+a:hover{color:#f472b6}
+img{max-width:100%;height:auto;display:block}
+
+.gg-shell{display:flex;max-width:1280px;margin:0 auto;min-height:100vh}
+
+.gg-rail{
+  width:260px;flex-shrink:0;
+  background:linear-gradient(180deg,rgba(22,27,48,.85),rgba(15,18,32,.95));
+  backdrop-filter:blur(12px);
+  border-right:1px solid rgba(139,92,246,.18);
+  padding:24px 0;
+  position:sticky;top:0;height:100vh;
+  overflow-y:auto;
+  display:flex;flex-direction:column;
+}
+.gg-brand{
+  display:flex;align-items:center;gap:10px;
+  padding:0 20px 20px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  margin-bottom:16px;
+}
+.gg-brand .gg-mark{
+  font-size:2rem;line-height:1;
+  filter:drop-shadow(0 2px 8px rgba(34,211,238,.5));
+}
+.gg-brand .gg-name{
+  font-size:1.15rem;font-weight:800;
+  background:linear-gradient(135deg,#a78bfa,#22d3ee,#f472b6);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.gg-rail nav{flex:1;display:flex;flex-direction:column;gap:3px;padding:0 12px}
+.gg-rail nav a{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 14px;border-radius:10px;
+  color:var(--dim);font-size:.92rem;font-weight:500;
+  transition:all .25s;
+}
+.gg-rail nav a .gg-ico{font-size:1.15rem;width:24px;text-align:center}
+.gg-rail nav a:nth-child(1):hover,.gg-rail nav a:nth-child(1).on{background:linear-gradient(90deg,rgba(244,114,182,.22),transparent);color:#f472b6;box-shadow:inset 3px 0 0 #f472b6}
+.gg-rail nav a:nth-child(2):hover,.gg-rail nav a:nth-child(2).on{background:linear-gradient(90deg,rgba(167,139,250,.22),transparent);color:#a78bfa;box-shadow:inset 3px 0 0 #a78bfa}
+.gg-rail nav a:nth-child(3):hover,.gg-rail nav a:nth-child(3).on{background:linear-gradient(90deg,rgba(34,211,238,.22),transparent);color:#22d3ee;box-shadow:inset 3px 0 0 #22d3ee}
+.gg-rail nav a:nth-child(4):hover,.gg-rail nav a:nth-child(4).on{background:linear-gradient(90deg,rgba(16,185,129,.22),transparent);color:#10b981;box-shadow:inset 3px 0 0 #10b981}
+.gg-rail nav a:nth-child(5):hover,.gg-rail nav a:nth-child(5).on{background:linear-gradient(90deg,rgba(56,189,248,.22),transparent);color:#38bdf8;box-shadow:inset 3px 0 0 #38bdf8}
+.gg-rail nav a:nth-child(6):hover,.gg-rail nav a:nth-child(6).on{background:linear-gradient(90deg,rgba(251,113,133,.22),transparent);color:#fb7185;box-shadow:inset 3px 0 0 #fb7185}
+.gg-rail nav a:nth-child(7):hover,.gg-rail nav a:nth-child(7).on{background:linear-gradient(90deg,rgba(139,92,246,.22),transparent);color:#8b5cf6;box-shadow:inset 3px 0 0 #8b5cf6}
+.gg-rail nav a:nth-child(8):hover,.gg-rail nav a:nth-child(8).on{background:linear-gradient(90deg,rgba(251,146,60,.22),transparent);color:#fb923c;box-shadow:inset 3px 0 0 #fb923c}
+.gg-rail nav a:nth-child(9):hover,.gg-rail nav a:nth-child(9).on{background:linear-gradient(90deg,rgba(251,191,36,.22),transparent);color:#fbbf24;box-shadow:inset 3px 0 0 #fbbf24}
+.gg-dropdown{
+  padding:12px;border-top:1px solid rgba(139,92,246,.18);
+  margin-top:12px;
+}
+.gg-dropdown details{font-size:.88rem}
+.gg-dropdown summary{
+  color:var(--dim);cursor:pointer;padding:8px 14px;
+  border-radius:10px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:8px;
+  transition:color .2s;
+}
+.gg-dropdown summary:hover{color:#a78bfa}
+.gg-dropdown summary::-webkit-details-marker{display:none}
+.gg-dropdown summary::after{content:'▸';margin-left:auto;transition:transform .2s}
+.gg-dropdown details[open] summary::after{transform:rotate(90deg)}
+.gg-dropdown details a{
+  display:flex;align-items:center;gap:10px;
+  padding:8px 14px 8px 30px;border-radius:8px;
+  color:var(--dim);font-size:.85rem;transition:all .2s;
+}
+.gg-dropdown details a:hover{
+  background:linear-gradient(90deg,rgba(167,139,250,.15),transparent);
+  color:#a78bfa;box-shadow:inset 2px 0 0 #a78bfa;
+}
+
+.gg-stage{flex:1;padding:0 28px 60px;min-width:0}
+
+.gg-crumb{
+  padding:24px 0 0;
+  font-size:.82rem;color:var(--dim);
+  display:flex;align-items:center;gap:6px;
+}
+.gg-crumb a{color:var(--dim)}
+.gg-crumb a:hover{color:#22d3ee}
+.gg-crumb .sep{opacity:.5}
+
+.gg-head{
+  padding:20px 0 26px;
+  border-bottom:1px solid rgba(139,92,246,.18);
+  position:relative;
+}
+.gg-head::after{
+  content:'';
+  position:absolute;bottom:-1px;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,#a78bfa,#22d3ee,#fbbf24,transparent);
+  opacity:.55;
+}
+.gg-head h1{
+  font-size:clamp(1.5rem,3vw,2.15rem);
+  font-weight:900;line-height:1.25;
+  background:linear-gradient(135deg,#fff 0%,#a78bfa 35%,#22d3ee 70%,#fbbf24 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:12px;
+}
+.gg-head .gg-lede{
+  color:var(--dim);font-size:1.02rem;max-width:760px;
+  margin-bottom:12px;
+}
+.gg-head .gg-lede + .gg-lede{
+  font-size:.94rem;
+}
+.gg-head .gg-lede strong{color:var(--text);font-weight:800}
+
+/* Walkthrough block — the main content of this page */
+.gg-walk{
+  margin:28px 0 40px;
+  padding:26px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(34,211,238,.08),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(34,211,238,.2);
+}
+.gg-walk-head{
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:8px;
+}
+.gg-walk-head .gg-walk-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:11px;
+  font-size:1.2rem;flex-shrink:0;
+  background:linear-gradient(135deg,#22d3ee,#10b981);
+  box-shadow:0 6px 18px rgba(34,211,238,.35);
+}
+.gg-walk-head h2{
+  font-size:1.1rem;font-weight:900;color:#22d3ee;
+}
+.gg-walk-head .gg-walk-sub{
+  font-size:.8rem;color:var(--dim);margin-top:2px;
+}
+.gg-walk > p{
+  font-size:.9rem;color:var(--dim);
+  margin-bottom:22px;line-height:1.7;
+  max-width:840px;
+}
+.gg-walk > p strong{color:var(--text);font-weight:800}
+.gg-walk-steps{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+.gg-walk-step{
+  display:grid;
+  grid-template-columns:1fr 1.1fr;
+  gap:22px;
+  align-items:center;
+  padding:20px 22px;
+  border-radius:12px;
+  background:rgba(15,18,32,.6);
+  border:1px solid rgba(139,92,246,.12);
+}
+.gg-walk-step:nth-child(1){border-left:4px solid #22d3ee}
+.gg-walk-step:nth-child(2){border-left:4px solid #a78bfa}
+.gg-walk-step:nth-child(3){border-left:4px solid #10b981}
+.gg-walk-step:nth-child(4){border-left:4px solid #fbbf24}
+.gg-walk-step:nth-child(2),
+.gg-walk-step:nth-child(4){
+  grid-template-columns:1.1fr 1fr;
+}
+.gg-walk-step:nth-child(2) .gg-ws-body{order:2}
+.gg-walk-step:nth-child(2) .gg-ws-shot{order:1}
+.gg-walk-step:nth-child(4) .gg-ws-body{order:2}
+.gg-walk-step:nth-child(4) .gg-ws-shot{order:1}
+.gg-ws-body .gg-ws-num{
+  display:inline-flex;
+  align-items:center;justify-content:center;
+  width:26px;height:26px;
+  border-radius:7px;
+  font-size:.72rem;
+  font-weight:900;
+  color:#fff;
+  background:linear-gradient(135deg,#a78bfa,#22d3ee);
+  margin-bottom:8px;
+}
+.gg-ws-body h3{
+  font-size:1rem;font-weight:900;color:var(--text);
+  margin-bottom:8px;
+}
+.gg-ws-body p{
+  font-size:.84rem;color:var(--dim);line-height:1.65;
+  margin-bottom:10px;
+}
+.gg-ws-body p strong{color:var(--text);font-weight:800}
+.gg-ws-body .gg-ws-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+.gg-ws-body .gg-ws-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 10px;
+  border-radius:7px;
+  background:rgba(15,18,32,.6);
+  border:1px solid rgba(34,211,238,.18);
+  font-size:.72rem;
+  font-weight:700;
+  color:#22d3ee;
+  transition:all .2s;
+}
+.gg-ws-body .gg-ws-chip:hover{
+  background:linear-gradient(135deg,rgba(34,211,238,.15),rgba(15,18,32,.7));
+  border-color:rgba(34,211,238,.4);
+}
+.gg-ws-shot{
+  padding:12px;
+  border-radius:10px;
+  background:rgba(15,18,32,.6);
+  border:1px solid rgba(34,211,238,.15);
+  overflow:hidden;
+}
+.gg-ws-shot img{
+  width:100%;
+  height:auto;
+  aspect-ratio:16/10;
+  object-fit:cover;
+  border-radius:8px;
+  border:1px solid rgba(34,211,238,.2);
+  box-shadow:0 4px 14px rgba(0,0,0,.3);
+  background:rgba(15,18,32,.8);
+  display:block;
+}
+.gg-ws-shot .gg-ws-cap{
+  margin-top:8px;
+  font-size:.72rem;
+  color:var(--dim);
+  line-height:1.45;
+}
+.gg-ws-shot .gg-ws-cap strong{color:var(--text);font-weight:800}
+
+/* Glossary */
+.gg-gloss{
+  margin:0 0 40px;
+  padding:26px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.12);
+}
+.gg-gloss-head{
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:8px;
+}
+.gg-gloss-head .gg-gloss-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:11px;
+  font-size:1.2rem;flex-shrink:0;
+  background:linear-gradient(135deg,#a78bfa,#c084fc);
+  box-shadow:0 6px 18px rgba(167,139,250,.35);
+}
+.gg-gloss-head h2{
+  font-size:1.1rem;font-weight:900;color:#a78bfa;
+}
+.gg-gloss-head .gg-gloss-sub{
+  font-size:.8rem;color:var(--dim);margin-top:2px;
+}
+.gg-gloss > p{
+  font-size:.88rem;color:var(--dim);
+  margin-bottom:20px;line-height:1.65;
+  max-width:820px;
+}
+.gg-gloss > p strong{color:var(--text);font-weight:800}
+.gg-gloss-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+.gg-gloss-item{
+  padding:16px 18px;
+  border-radius:10px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(139,92,246,.1);
+  border-left:3px solid #a78bfa;
+  transition:all .2s;
+}
+.gg-gloss-item:hover{
+  background:rgba(15,18,32,.75);
+  border-left-color:#22d3ee;
+}
+.gg-gloss-item .gg-gi-term{
+  font-size:.9rem;
+  font-weight:900;
+  margin-bottom:4px;
+  color:#a78bfa;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.gg-gloss-item .gg-gi-def{
+  font-size:.8rem;
+  color:var(--dim);
+  line-height:1.55;
+}
+.gg-gloss-item .gg-gi-def strong{color:var(--text);font-weight:800}
+.gg-gloss-item .gg-gi-def a{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+}
+.gg-gloss-item .gg-gi-def a:hover{color:#f472b6}
+
+/* Progress stages — compressed */
+.gg-stages{
+  margin:0 0 40px;
+  padding:26px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(251,191,36,.08),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(251,191,36,.18);
+}
+.gg-stages-head{
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:20px;
+}
+.gg-stages-head .gg-stages-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:11px;
+  font-size:1.2rem;flex-shrink:0;
+  background:linear-gradient(135deg,#fbbf24,#fb923c);
+  box-shadow:0 6px 18px rgba(251,191,36,.35);
+}
+.gg-stages-head h2{
+  font-size:1.1rem;font-weight:900;color:#fbbf24;
+}
+.gg-stages-head .gg-stages-sub{
+  font-size:.8rem;color:var(--dim);margin-top:2px;
+}
+.gg-stages > p{
+  font-size:.88rem;color:var(--dim);
+  margin-bottom:20px;line-height:1.65;
+  max-width:820px;
+}
+.gg-stages > p strong{color:var(--text);font-weight:800}
+.gg-stages-list{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.gg-stage-line{
+  display:grid;
+  grid-template-columns:120px 1fr auto;
+  gap:16px;
+  padding:14px 18px;
+  border-radius:10px;
+  background:rgba(15,18,32,.6);
+  border:1px solid rgba(139,92,246,.1);
+  align-items:center;
+  transition:all .2s;
+  text-decoration:none;
+}
+.gg-stage-line:hover{
+  border-color:rgba(251,191,36,.35);
+  background:rgba(15,18,32,.8);
+  transform:translateX(4px);
+}
+.gg-stage-label{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:.72rem;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+}
+.gg-stage-line:nth-child(1) .gg-stage-label{color:#a78bfa}
+.gg-stage-line:nth-child(2) .gg-stage-label{color:#22d3ee}
+.gg-stage-line:nth-child(3) .gg-stage-label{color:#10b981}
+.gg-stage-line:nth-child(4) .gg-stage-label{color:#fbbf24}
+.gg-stage-line:nth-child(5) .gg-stage-label{color:#fb7185}
+.gg-stage-label .gg-sl-num{
+  display:inline-flex;
+  align-items:center;justify-content:center;
+  width:24px;height:24px;
+  border-radius:7px;
+  font-size:.7rem;
+  color:#fff;
+  background:linear-gradient(135deg,rgba(167,139,250,.7),rgba(34,211,238,.5));
+}
+.gg-stage-line:nth-child(1) .gg-sl-num{background:linear-gradient(135deg,#a78bfa,#c084fc)}
+.gg-stage-line:nth-child(2) .gg-sl-num{background:linear-gradient(135deg,#22d3ee,#38bdf8)}
+.gg-stage-line:nth-child(3) .gg-sl-num{background:linear-gradient(135deg,#10b981,#34d399)}
+.gg-stage-line:nth-child(4) .gg-sl-num{background:linear-gradient(135deg,#fbbf24,#fb923c)}
+.gg-stage-line:nth-child(5) .gg-sl-num{background:linear-gradient(135deg,#fb7185,#f472b6)}
+.gg-stage-desc{
+  font-size:.82rem;
+  color:var(--dim);
+  line-height:1.5;
+}
+.gg-stage-desc strong{color:var(--text);font-weight:800}
+.gg-stage-arrow{
+  color:var(--dim);
+  font-size:1rem;
+  transition:all .2s;
+}
+.gg-stage-line:hover .gg-stage-arrow{
+  color:#fbbf24;
+  transform:translateX(2px);
+}
+
+/* Category tags */
+.gg-cats{
+  margin:0 0 40px;
+  padding:24px;
+  border-radius:var(--r);
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.12);
+}
+.gg-cats h2{
+  font-size:1.1rem;font-weight:900;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.gg-cats h2 .gg-cats-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;
+  font-size:1.15rem;
+  background:linear-gradient(135deg,#f472b6,#a78bfa);
+  box-shadow:0 4px 14px rgba(244,114,182,.35);
+}
+.gg-cats > p{
+  font-size:.86rem;color:var(--dim);
+  margin-bottom:16px;line-height:1.6;
+}
+.gg-cats > p strong{color:var(--text);font-weight:800}
+.gg-cats-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.gg-cat-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:8px 14px;
+  border-radius:10px;
+  background:rgba(15,18,32,.6);
+  border:1px solid rgba(139,92,246,.15);
+  font-size:.82rem;
+  font-weight:700;
+  color:var(--text);
+  transition:all .2s;
+  text-decoration:none;
+}
+.gg-cat-tag:hover{
+  background:linear-gradient(135deg,rgba(34,211,238,.12),rgba(15,18,32,.7));
+  border-color:rgba(34,211,238,.4);
+  color:#22d3ee;
+  transform:translateY(-2px);
+}
+.gg-cat-tag .gg-ct-emoji{font-size:1rem;line-height:1}
+
+/* Honest — what guides cannot do */
+.gg-cannot{
+  margin:0 0 40px;
+  padding:24px 26px;
+  border-radius:var(--r);
+  background:linear-gradient(150deg,rgba(251,113,133,.06),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(251,113,133,.2);
+  border-left:4px solid #fb7185;
+}
+.gg-cannot h2{
+  font-size:1.05rem;
+  font-weight:900;
+  color:#fb7185;
+  margin-bottom:14px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.gg-cannot-list{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+.gg-cannot-item{
+  padding:14px 18px;
+  border-radius:10px;
+  background:rgba(15,18,32,.5);
+  border-left:3px solid #fb7185;
+}
+.gg-cannot-item .gg-ci-title{
+  font-size:.86rem;
+  font-weight:800;
+  color:var(--text);
+  margin-bottom:4px;
+}
+.gg-cannot-item .gg-ci-text{
+  font-size:.78rem;
+  color:var(--dim);
+  line-height:1.55;
+}
+
+.gg-inline{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+  transition:all .2s;
+}
+.gg-inline:hover{color:#f472b6;border-bottom-color:rgba(244,114,182,.6)}
+
+.gg-foot{
+  text-align:center;padding:36px 0 20px;
+  border-top:1px solid rgba(139,92,246,.18);
+  margin-top:52px;
+  font-size:.82rem;color:var(--dim);
+  position:relative;
+}
+.gg-foot::before{
+  content:'';
+  position:absolute;top:-1px;left:20%;right:20%;height:2px;
+  background:linear-gradient(90deg,transparent,#a78bfa,#22d3ee,#fbbf24,transparent);
+  opacity:.55;
+}
+.gg-foot nav{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;
+  margin-bottom:12px;
+}
+.gg-foot nav a{color:var(--dim);font-size:.82rem;transition:color .2s}
+.gg-foot nav a:nth-child(1):hover{color:#f472b6}
+.gg-foot nav a:nth-child(2):hover{color:#a78bfa}
+.gg-foot nav a:nth-child(3):hover{color:#22d3ee}
+.gg-foot nav a:nth-child(4):hover{color:#fb923c}
+.gg-foot nav a:nth-child(5):hover{color:#fbbf24}
+.gg-foot nav a:nth-child(6):hover{color:#10b981}
+.gg-foot nav a:nth-child(7):hover{color:#fb7185}
+.gg-foot nav a:nth-child(8):hover{color:#38bdf8}
+.gg-foot nav a:nth-child(9):hover{color:#a78bfa}
+.gg-foot nav a:nth-child(10):hover{color:#f472b6}
+
+@media(max-width:960px){
+  .gg-shell{flex-direction:column}
+  .gg-rail{
+    width:100%;height:auto;position:static;
+    flex-direction:row;flex-wrap:wrap;
+    padding:12px;gap:8px;
+    border-right:none;border-bottom:1px solid rgba(139,92,246,.18);
+  }
+  .gg-brand{width:100%;justify-content:center;border:none;padding:0 0 8px;margin:0}
+  .gg-rail nav{flex-direction:row;flex-wrap:wrap;padding:0}
+  .gg-rail nav a{padding:8px 12px;font-size:.82rem}
+  .gg-dropdown{width:100%;border:none;padding:0}
+  .gg-stage{padding:0 16px 40px}
+  .gg-walk-step{grid-template-columns:1fr !important}
+  .gg-walk-step:nth-child(2) .gg-ws-body,
+  .gg-walk-step:nth-child(4) .gg-ws-body{order:1}
+  .gg-walk-step:nth-child(2) .gg-ws-shot,
+  .gg-walk-step:nth-child(4) .gg-ws-shot{order:2}
+  .gg-gloss-grid{grid-template-columns:1fr}
+  .gg-stage-line{grid-template-columns:auto 1fr;gap:12px}
+  .gg-stage-arrow{display:none}
+  .gg-cannot-list{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .gg-rail nav a .gg-nav-text{display:none}
+  .gg-walk{padding:20px}
+  .gg-gloss,.gg-stages,.gg-cats,.gg-cannot{padding:20px}
+}
+</style>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7305083056611385"
+     crossorigin="anonymous"></script>
+<style id="ic-ad-styles">
+main > .ic-ad-placement{
+  display:flow-root;
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  margin:18px 0;
+  padding:12px;
+  border:1px solid rgba(139,92,246,.18);
+  border-radius:16px;
+  background:linear-gradient(135deg,rgba(139,92,246,.08),rgba(34,211,238,.04)),#11162a;
+}
+main > .ic-ad-placement--top{text-align:center;line-height:0}
+main > :has(+ .ic-ad-placement){margin-bottom:0}
+main > .ic-ad-placement + *{margin-top:0}
+@media(max-width:960px){
+  .ic-ad-placement--top > .adsbygoogle{min-width:0!important;width:100%!important}
+}
+</style>
+</head>
+<body>
+<div class="gg-shell">
+
+<aside class="gg-rail">
+  <div class="gg-brand">
+    <span class="gg-mark">⚗️</span>
+    <span class="gg-name">Infinite Craft</span>
+  </div>
+  <nav>
+    <a href="/"><span class="gg-ico">🏠</span><span class="gg-nav-text">Home</span></a>
+    <a href="/how-to-play"><span class="gg-ico">🎮</span><span class="gg-nav-text">How to Play</span></a>
+    <a href="/recipes"><span class="gg-ico">📖</span><span class="gg-nav-text">All Recipes</span></a>
+    <a href="/how-to-make-life"><span class="gg-ico">🧬</span><span class="gg-nav-text">Make Life</span></a>
+    <a href="/how-to-make-human"><span class="gg-ico">🧑</span><span class="gg-nav-text">Make Human</span></a>
+    <a href="/how-to-make-anime"><span class="gg-ico">🎌</span><span class="gg-nav-text">Make Anime</span></a>
+    <a href="/how-to-make-gojo"><span class="gg-ico">👁️</span><span class="gg-nav-text">Make Gojo</span></a>
+    <a href="/unblocked"><span class="gg-ico">🔓</span><span class="gg-nav-text">Unblocked</span></a>
+    <a href="/similar-games"><span class="gg-ico">🎯</span><span class="gg-nav-text">Similar Games</span></a>
+  </nav>
+  <div class="gg-dropdown">
+    <details>
+      <summary>⋯ More</summary>
+      <a href="/how-to-make-planet">🪐 Make Planet</a>
+      <a href="/how-to-make-japan">🗾 Make Japan</a>
+      <a href="/how-to-make-money">💰 Make Money</a>
+      <a href="/how-to-make-roblox">🟥 Make Roblox</a>
+      <a href="/how-to-make-woman">👩 Make Woman</a>
+      <a href="/how-to-make-man">👨 Make Man</a>
+      <a href="/how-to-make-mud">🟤 Make Mud</a>
+      <a href="/how-to-make-engine">⚙️ Make Engine</a>
+      <a href="/how-to-make-67">6️⃣7️⃣ Make 67</a>
+      <a href="/tips-and-tricks">💡 Tips &amp; Tricks</a>
+      <a href="/faq">❓ FAQ</a>
+      <a href="/changelog">📋 Changelog</a>
+    </details>
+  </div>
+</aside>
+
+<main class="gg-stage">
+
+  <div class="gg-crumb">
+    <a href="/">Home</a>
+    <span class="sep">›</span>
+    <span>Game Guides</span>
+  </div>
+
+  <div class="ic-ad-placement ic-ad-placement--top">
+<!-- infinitecraftgame-1 -->
+<ins class="adsbygoogle"
+     style="display: inline-block; min-width: 580px; max-width: 580px; width: 580px; height: 400px;"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="4235422509"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+  <header class="gg-head">
+    <h1>Infinite Craft Game Guides — Session Walkthrough, Glossary &amp; Every Guide</h1>
+    <p class="gg-lede">Most guide hubs are lists. This one is a working page. Below is a <strong>real walkthrough of a session</strong> — what actually happens on the canvas from the first combination to a completed goal — plus a <strong>glossary of every term</strong> used across the site, and then the full index of guides sorted by what you need. If you want to skip straight to a specific guide, there is a compressed index at the bottom.</p>
+    <p class="gg-lede">Two warnings before you start. First, <strong>there is no Infinite Craft 2</strong> — the game is still one browser release, and anything claiming a sequel is a fan clone or a mirror. Second, this site only publishes recipes that were built from scratch in a clean save file. If a chain has an alternate route, the page shows both.</p>
+  </header>
+
+  <section class="gg-walk">
+    <div class="gg-walk-head">
+      <span class="gg-walk-badge">🎬</span>
+      <div>
+        <h2>What a session actually looks like</h2>
+        <div class="gg-walk-sub">Four stages — from empty canvas to a completed goal</div>
+      </div>
+    </div>
+    <p>A session in Infinite Craft is not linear. You do not pick one target and follow it to the end — you pick a target, hit a wall, notice you already have half the ingredients, and switch. The four steps below describe what that actually looks like on the canvas, with real screenshots. <strong>If you are brand new, read these in order. They explain why most guides assume you already have certain elements.</strong></p>
+    <div class="gg-walk-steps">
+
+      <div class="gg-walk-step">
+        <div class="gg-ws-body">
+          <span class="gg-ws-num">1</span>
+          <h3>You start with four elements and no plan</h3>
+          <p>Every session opens the same way: Water, Fire, Earth, Wind on the sidebar, and a blank canvas. The instinct is to combine randomly. <strong>Do not.</strong> The first five combinations you make in any session determine how fast everything else opens up. The <a href="/how-to-play" class="gg-inline">how to play guide</a> covers the eight that matter.</p>
+          <p>If you have played before, you will already have a library full of elements. That is when you skip straight to step 3 — no point rebuilding Steam if it is already in your sidebar.</p>
+          <div class="gg-ws-links">
+            <a href="/how-to-play" class="gg-ws-chip">🎮 How to Play</a>
+            <a href="/elements-recipes" class="gg-ws-chip">🔤 Elements Recipes</a>
+          </div>
+        </div>
+        <div class="gg-ws-shot">
+          <img src="images/game-guides-session-start.png" alt="Infinite Craft canvas in a fresh session with four starting elements and a few basic combinations" loading="lazy" width="400" height="250">
+          <p class="gg-ws-cap"><strong>Early session.</strong> The sidebar has only the four starting elements and a few Tier 2 combinations. The canvas is clean.</p>
+        </div>
+      </div>
+
+      <div class="gg-walk-step">
+        <div class="gg-ws-body">
+          <span class="gg-ws-num">2</span>
+          <h3>You hit the first milestone — Life</h3>
+          <p>Around element 20, the game stops being about combining ingredients and starts being about building toward a target. The <a href="/how-to-make-life" class="gg-inline">how to make Life in Infinite Craft</a> guide walks through the seven-step chain that unlocks everything else. Life is the gate — without it, half the branches on the site are closed.</p>
+          <p>Most players spend ten minutes here. The chain is not long, but it requires building Venus first, which itself requires Fog and Planet. Every step is reusable.</p>
+          <div class="gg-ws-links">
+            <a href="/how-to-make-life" class="gg-ws-chip">🧬 Make Life</a>
+            <a href="/life-recipes" class="gg-ws-chip">📖 Life Recipes Hub</a>
+          </div>
+        </div>
+        <div class="gg-ws-shot">
+          <img src="images/game-guides-session-mid.png" alt="Infinite Craft canvas mid-session with Life, Steam, Venus and other mid-tier elements arranged in an active chain" loading="lazy" width="400" height="250">
+          <p class="gg-ws-cap"><strong>Mid-session.</strong> Life, Steam, and Venus on the canvas. The sidebar now has dozens of elements and the branches are starting to separate.</p>
+        </div>
+      </div>
+
+      <div class="gg-walk-step">
+        <div class="gg-ws-body">
+          <span class="gg-ws-num">3</span>
+          <h3>You pick a target and work backwards</h3>
+          <p>With Life in your library, the game shifts to goal-chasing. You want a specific character, or a specific planet, or a specific recipe. The <a href="/recipes" class="gg-inline">full recipes hub</a> exists for exactly this moment — you pick a target, and the page shows the chain from the four starting elements to the result.</p>
+          <p>The trick most players miss: before starting a chain, check what is already in your library. Half the ingredients you need usually exist from earlier sessions. The <a href="/tips-and-tricks" class="gg-inline">tips &amp; tricks guide</a> explains the reverse-engineering method that turns a target into a plan.</p>
+          <div class="gg-ws-links">
+            <a href="/recipes" class="gg-ws-chip">📖 All Recipes</a>
+            <a href="/tips-and-tricks" class="gg-ws-chip">💡 Tips &amp; Tricks</a>
+          </div>
+        </div>
+        <div class="gg-ws-shot">
+          <img src="images/game-guides-session-complete.png" alt="Infinite Craft canvas showing a completed character chain with the target element highlighted in the sidebar" loading="lazy" width="400" height="250">
+          <p class="gg-ws-cap"><strong>Completed goal.</strong> The target element landed in the sidebar. The intermediate chains stay on the canvas — you will need them again.</p>
+        </div>
+      </div>
+
+      <div class="gg-walk-step">
+        <div class="gg-ws-body">
+          <span class="gg-ws-num">4</span>
+          <h3>Something does not work, and you need to know why</h3>
+          <p>At some point a combination refuses to work, or a save file disappears, or the game behaves differently than you remember. When that happens, the <a href="/faq" class="gg-inline">FAQ</a> is the fastest way to diagnose it — it covers the three real reasons two elements will not merge.</p>
+          <p>If the problem is that a recipe used to work and now gives a different result, the <a href="/changelog" class="gg-inline">changelog</a> documents every interface update that altered how the game behaves. Behaviour changes are rare but real.</p>
+          <div class="gg-ws-links">
+            <a href="/faq" class="gg-ws-chip">❓ FAQ</a>
+            <a href="/changelog" class="gg-ws-chip">📋 Changelog</a>
+          </div>
+        </div>
+        <div class="gg-ws-shot">
+          <img src="images/game-guides-session-debug.png" alt="Infinite Craft canvas showing two elements that failed to combine, with the sidebar still showing the library" loading="lazy" width="400" height="250">
+          <p class="gg-ws-cap"><strong>Troubleshooting moment.</strong> Two elements dropped on each other with no result. The FAQ explains the three possible causes.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="gg-gloss">
+    <div class="gg-gloss-head">
+      <span class="gg-gloss-badge">📚</span>
+      <div>
+        <h2>Glossary — every term used on this site</h2>
+        <div class="gg-gloss-sub">Eight definitions, no filler</div>
+      </div>
+    </div>
+    <p>These are the terms that appear across the recipes, tips, and troubleshooting guides. If you have read a page on this site and wondered what something meant, the definition is here. <strong>Each term also links to the guide where it is explained in full.</strong></p>
+    <div class="gg-gloss-grid">
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">First Discovery</div>
+        <div class="gg-gi-def">The label the game gives to a combination that has never been tried by any player before. First Discoveries glow faintly in your sidebar and are permanent. <a href="/tips-and-tricks">Tips &amp; Tricks</a> explains how to hunt them.</div>
+      </div>
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">Bridge element</div>
+        <div class="gg-gi-def">An element that belongs to two branches at once — like Electricity, which connects the Nature chain to the Tech chain. Unlocking a bridge element opens every recipe on the other side. <a href="/tips-and-tricks">Tips &amp; Tricks</a> lists the five most useful.</div>
+      </div>
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">Tier</div>
+        <div class="gg-gi-def">A way of measuring how deep an element sits in the crafting tree. Tier 1 is the four starting elements. Tier 2 is what you build from them directly. Tier 3 requires a Tier 2 ingredient. <a href="/elements-recipes">Elements Recipes</a> walks through the full pyramid.</div>
+      </div>
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">Dead card</div>
+        <div class="gg-gi-def">An element that refuses to combine with anything. Three causes: it is too long (over 30 characters), it has a capitalisation error, or it desynchronised from the server. <a href="/faq">FAQ</a> explains all three.</div>
+      </div>
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">Order-sensitive</div>
+        <div class="gg-gi-def">A combination where Water + Fire gives a different result than Fire + Water. Most pairs are order-independent, but a small number are not. If a combination fails, try it in reverse. <a href="/tips-and-tricks">Tips &amp; Tricks</a> covers this.</div>
+      </div>
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">Dead end</div>
+        <div class="gg-gi-def">A pair of elements that produces nothing, in either order. Unlike dead cards, dead ends are a normal part of the game — the engine has decided those two concepts do not relate. <a href="/faq">FAQ</a> explains how to spot them.</div>
+      </div>
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">Chain</div>
+        <div class="gg-gi-def">A sequence of combinations that leads from the starting elements to a specific target. Every recipe guide on this site is structured as a chain. <a href="/how-to-make-life">How to Make Life</a> is the shortest useful chain — seven steps.</div>
+      </div>
+      <div class="gg-gloss-item">
+        <div class="gg-gi-term">Library</div>
+        <div class="gg-gi-def">The right-hand sidebar in the game. Everything you have ever discovered lives here permanently. The canvas is temporary — clearing it does not touch the library. <a href="/how-to-play">How to Play</a> explains the difference.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ic-ad-placement ic-ad-placement--middle">
+<!-- infinitecraftgame-2 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="1015228766"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+  <section class="gg-stages">
+    <div class="gg-stages-head">
+      <span class="gg-stages-badge">🗺️</span>
+      <div>
+        <h2>Guides by progress stage</h2>
+        <div class="gg-stages-sub">Five stages from first hour to hardest recipes</div>
+      </div>
+    </div>
+    <p>Each stage below points to the guides that actually help at that moment. <strong>You can read in order or skip straight to the stage that matches you.</strong> These are not categories — they are moments in the game.</p>
+    <div class="gg-stages-list">
+      <a href="/how-to-play" class="gg-stage-line">
+        <span class="gg-stage-label"><span class="gg-sl-num">1</span> First hour</span>
+        <span class="gg-stage-desc">You just opened the game. <strong>Read the controls, the first recipes, and the tips guide</strong> — about fifteen minutes of reading that saves an hour of guessing.</span>
+        <span class="gg-stage-arrow">→</span>
+      </a>
+      <a href="/how-to-make-life" class="gg-stage-line">
+        <span class="gg-stage-label"><span class="gg-sl-num">2</span> First milestone</span>
+        <span class="gg-stage-desc">The game starts to feel stuck. <strong>Build Life</strong> — it is the gate to every character recipe on the site, and it takes seven combinations.</span>
+        <span class="gg-stage-arrow">→</span>
+      </a>
+      <a href="/recipes" class="gg-stage-line">
+        <span class="gg-stage-label"><span class="gg-sl-num">3</span> Mid-game</span>
+        <span class="gg-stage-desc">Life is in your library. <strong>Chase a specific target</strong> — Human, Anime, Planet, or Engine. The recipes hub shows the full chain for each.</span>
+        <span class="gg-stage-arrow">→</span>
+      </a>
+      <a href="/how-to-make-gojo" class="gg-stage-line">
+        <span class="gg-stage-label"><span class="gg-sl-num">4</span> Late-game</span>
+        <span class="gg-stage-desc">Most mid-tier elements are done. <strong>Go after the long chains</strong> — Gojo, Roblox, and 67 all take over an hour from a fresh save.</span>
+        <span class="gg-stage-arrow">→</span>
+      </a>
+      <a href="/faq" class="gg-stage-line">
+        <span class="gg-stage-label"><span class="gg-sl-num">5</span> Troubleshooting</span>
+        <span class="gg-stage-desc">A combination refuses to work. A save file disappeared. <strong>Start with the FAQ</strong> — it diagnoses the three real causes rather than telling you to try again.</span>
+        <span class="gg-stage-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="gg-cats">
+    <h2><span class="gg-cats-badge">🗂️</span> Category hubs — browse by theme</h2>
+    <p>If you know which theme you want to explore — animals, mythology, food, technology — these hubs collect all the recipes in that category. <strong>Each one contains dozens of recipes</strong>, not just the top three or four. They are also the fastest way to find an alternative route to an element you are stuck on.</p>
+    <div class="gg-cats-tags">
+      <a href="/life-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🧬</span>Life recipes</a>
+      <a href="/human-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🧑</span>Human recipes</a>
+      <a href="/anime-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🎌</span>Anime recipes</a>
+      <a href="/animals-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🐾</span>Animals recipes</a>
+      <a href="/characters-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🎭</span>Characters recipes</a>
+      <a href="/nature-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🌿</span>Nature recipes</a>
+      <a href="/technology-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">⚙️</span>Technology recipes</a>
+      <a href="/food-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🍔</span>Food recipes</a>
+      <a href="/mythology-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🔮</span>Mythology recipes</a>
+      <a href="/space-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🚀</span>Space recipes</a>
+      <a href="/elements-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🔤</span>Elements recipes</a>
+      <a href="/word-recipes" class="gg-cat-tag"><span class="gg-ct-emoji">🔠</span>Word recipes</a>
+    </div>
+  </section>
+
+  <section class="gg-cannot">
+    <h2>⚠️ What guides cannot help with</h2>
+    <div class="gg-cannot-list">
+      <div class="gg-cannot-item">
+        <div class="gg-ci-title">Cannot predict First Discoveries</div>
+        <div class="gg-ci-text">By definition, no guide can tell you which combinations nobody has tried yet. The tips page teaches the method, but the discovery itself has to be yours.</div>
+      </div>
+      <div class="gg-cannot-item">
+        <div class="gg-ci-title">Cannot guarantee identical results</div>
+        <div class="gg-ci-text">The engine returns different results depending on what else is on the canvas. If a recipe gives something unexpected, that is the system working as designed, not the guide being wrong.</div>
+      </div>
+      <div class="gg-cannot-item">
+        <div class="gg-ci-title">Cannot bypass network blocks</div>
+        <div class="gg-ci-text">The unblocked guide shows what methods work, but it cannot override a school or workplace filter directly. Some environments are simply not going to allow the game.</div>
+      </div>
+      <div class="gg-cannot-item">
+        <div class="gg-ci-title">Cannot restore a lost save file</div>
+        <div class="gg-ci-text">If you did not export your library before clearing your browser, no guide on this site can bring it back. The game has no server-side backup.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer class="gg-foot">
+  <nav>
+    <a href="/">Home</a>
+    <a href="/how-to-play">How to Play</a>
+    <a href="/recipes">Recipes</a>
+    <a href="/unblocked">Unblocked</a>
+    <a href="/similar-games">Similar Games</a>
+    <a href="/tips-and-tricks">Tips</a>
+    <a href="/faq">FAQ</a>
+    <a href="/changelog">Changelog</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <p>Infinite Craft Game — fan resource. Play free, discover recipes, and enjoy endless crafting.</p>
+
+<div class="ic-liveinternet" style="display:none">
+<!--LiveInternet counter--><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt7E62" width="0" height="0" style="border:0" 
+title="LiveInternet"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt7E62").src=
+"https://counter.yadro.ru/hit?t45.1;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->
+</div>
+</footer>
+
+</body>
+</html>

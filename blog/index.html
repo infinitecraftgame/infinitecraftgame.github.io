@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinite Craft Blog — Essays on Recipes, Shortcuts & the Browser Game</title>
+<meta name="description" content="Infinite Craft blog: essays on how the combining engine works, why shortcuts feel like cheating, and where Infinite Craft 2 would go. Recipes, browser game thoughts, small theories.">
+<link rel="canonical" href="https://infinitecraftgame.github.io/blog/">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta property="og:title" content="Infinite Craft Blog — Essays on Recipes, Shortcuts & the Browser Game">
+<meta property="og:description" content="Essays about how the Infinite Craft combining engine works, why shortcuts feel like cheating, and where Infinite Craft 2 would go.">
+<meta property="og:image" content="images/blog-og.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://infinitecraftgame.github.io/blog/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infinite Craft Blog — Essays on Recipes & the Browser Game">
+<meta name="twitter:description" content="Essays about how the combining engine works and where Infinite Craft 2 would go.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Infinite Craft Game">
+<meta name="keywords" content="infinite craft blog, infinite craft essays, infinite craft articles, infinite craft game, infinite craft browser, infinite craft recipes, infinite craft 2, neal.fun infinite craft">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "@id": "https://infinitecraftgame.github.io/blog/#blog",
+      "name": "Infinite Craft Blog",
+      "description": "Essays about the Infinite Craft browser game, its combining engine, and how players actually interact with it.",
+      "url": "https://infinitecraftgame.github.io/blog/",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Infinite Craft Game",
+        "url": "https://infinitecraftgame.github.io/"
+      },
+      "about": [
+        {"@type": "VideoGame", "name": "Infinite Craft"}
+      ],
+      "blogPost": [
+        {"@type": "BlogPosting", "headline": "It is not really about crafting", "url": "https://infinitecraftgame.github.io/blog/#essay-language"},
+        {"@type": "BlogPosting", "headline": "The five patterns behind every Infinite Craft recipe", "url": "https://infinitecraftgame.github.io/blog/#essay-patterns"},
+        {"@type": "BlogPosting", "headline": "Reading the shape of your library", "url": "https://infinitecraftgame.github.io/blog/#essay-library"},
+        {"@type": "BlogPosting", "headline": "Two hours without a plan", "url": "https://infinitecraftgame.github.io/blog/#essay-session"},
+        {"@type": "BlogPosting", "headline": "Why Infinite Craft shortcuts feel like cheating", "url": "https://infinitecraftgame.github.io/blog/#essay-shortcuts"},
+        {"@type": "BlogPosting", "headline": "The quiet joy of a dead-end chain", "url": "https://infinitecraftgame.github.io/blog/#essay-deadend"},
+        {"@type": "BlogPosting", "headline": "Where Infinite Craft 2 would go", "url": "https://infinitecraftgame.github.io/blog/#essay-sequel"},
+        {"@type": "BlogPosting", "headline": "Five recipes I keep coming back to", "url": "https://infinitecraftgame.github.io/blog/#essay-recipes"}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://infinitecraftgame.github.io/blog/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://infinitecraftgame.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://infinitecraftgame.github.io/blog/"}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0d1c;--text:#eef0ff;--dim:#8f9bc4;--r:14px}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  color:var(--text);line-height:1.75;font-size:16px;min-height:100vh;
+  background:
+    radial-gradient(ellipse at 15% 8%, rgba(244,114,182,.12), transparent 42%),
+    radial-gradient(ellipse at 85% 5%, rgba(34,211,238,.14), transparent 42%),
+    radial-gradient(ellipse at 50% 96%, rgba(251,191,36,.08), transparent 50%),
+    var(--bg);
+  background-attachment:fixed;
+}
+a{color:#22d3ee;text-decoration:none;transition:color .2s}
+a:hover{color:#f472b6}
+img{max-width:100%;height:auto;display:block}
+
+.blg-shell{display:flex;max-width:1280px;margin:0 auto;min-height:100vh}
+
+.blg-rail{
+  width:260px;flex-shrink:0;
+  background:linear-gradient(180deg,rgba(22,27,48,.85),rgba(15,18,32,.95));
+  backdrop-filter:blur(12px);
+  border-right:1px solid rgba(139,92,246,.18);
+  padding:24px 0;position:sticky;top:0;height:100vh;overflow-y:auto;
+  display:flex;flex-direction:column;
+}
+.blg-brand{display:flex;align-items:center;gap:10px;padding:0 20px 20px;border-bottom:1px solid rgba(139,92,246,.18);margin-bottom:16px}
+.blg-brand .blg-mark{font-size:2rem;line-height:1;filter:drop-shadow(0 2px 8px rgba(34,211,238,.5))}
+.blg-brand .blg-name{
+  font-size:1.15rem;font-weight:800;
+  background:linear-gradient(135deg,#a78bfa,#22d3ee,#f472b6);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.blg-rail nav{flex:1;display:flex;flex-direction:column;gap:3px;padding:0 12px}
+.blg-rail nav a{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;color:var(--dim);font-size:.92rem;font-weight:500;transition:all .25s}
+.blg-rail nav a .blg-ico{font-size:1.15rem;width:24px;text-align:center}
+.blg-rail nav a:nth-child(1):hover,.blg-rail nav a:nth-child(1).on{background:linear-gradient(90deg,rgba(244,114,182,.22),transparent);color:#f472b6;box-shadow:inset 3px 0 0 #f472b6}
+.blg-rail nav a:nth-child(2):hover,.blg-rail nav a:nth-child(2).on{background:linear-gradient(90deg,rgba(167,139,250,.22),transparent);color:#a78bfa;box-shadow:inset 3px 0 0 #a78bfa}
+.blg-rail nav a:nth-child(3):hover,.blg-rail nav a:nth-child(3).on{background:linear-gradient(90deg,rgba(34,211,238,.22),transparent);color:#22d3ee;box-shadow:inset 3px 0 0 #22d3ee}
+.blg-rail nav a:nth-child(4):hover,.blg-rail nav a:nth-child(4).on{background:linear-gradient(90deg,rgba(16,185,129,.22),transparent);color:#10b981;box-shadow:inset 3px 0 0 #10b981}
+.blg-rail nav a:nth-child(5):hover,.blg-rail nav a:nth-child(5).on{background:linear-gradient(90deg,rgba(56,189,248,.22),transparent);color:#38bdf8;box-shadow:inset 3px 0 0 #38bdf8}
+.blg-rail nav a:nth-child(6):hover,.blg-rail nav a:nth-child(6).on{background:linear-gradient(90deg,rgba(251,113,133,.22),transparent);color:#fb7185;box-shadow:inset 3px 0 0 #fb7185}
+.blg-rail nav a:nth-child(7):hover,.blg-rail nav a:nth-child(7).on{background:linear-gradient(90deg,rgba(139,92,246,.22),transparent);color:#8b5cf6;box-shadow:inset 3px 0 0 #8b5cf6}
+.blg-rail nav a:nth-child(8):hover,.blg-rail nav a:nth-child(8).on{background:linear-gradient(90deg,rgba(251,146,60,.22),transparent);color:#fb923c;box-shadow:inset 3px 0 0 #fb923c}
+.blg-rail nav a:nth-child(9):hover,.blg-rail nav a:nth-child(9).on{background:linear-gradient(90deg,rgba(251,191,36,.22),transparent);color:#fbbf24;box-shadow:inset 3px 0 0 #fbbf24}
+.blg-dropdown{padding:12px;border-top:1px solid rgba(139,92,246,.18);margin-top:12px}
+.blg-dropdown details{font-size:.88rem}
+.blg-dropdown summary{
+  color:var(--dim);cursor:pointer;padding:8px 14px;border-radius:10px;font-weight:600;
+  list-style:none;display:flex;align-items:center;gap:8px;transition:color .2s;
+}
+.blg-dropdown summary:hover{color:#a78bfa}
+.blg-dropdown summary::-webkit-details-marker{display:none}
+.blg-dropdown summary::after{content:'▸';margin-left:auto;transition:transform .2s}
+.blg-dropdown details[open] summary::after{transform:rotate(90deg)}
+.blg-dropdown details a{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 30px;border-radius:8px;color:var(--dim);font-size:.85rem;transition:all .2s}
+.blg-dropdown details a:hover{background:linear-gradient(90deg,rgba(167,139,250,.15),transparent);color:#a78bfa;box-shadow:inset 2px 0 0 #a78bfa}
+.blg-dropdown details a.on{background:linear-gradient(90deg,rgba(244,114,182,.2),transparent);color:#f472b6;box-shadow:inset 2px 0 0 #f472b6}
+
+.blg-stage{flex:1;padding:0 28px 60px;min-width:0}
+
+.blg-crumb{padding:24px 0 0;font-size:.82rem;color:var(--dim);display:flex;align-items:center;gap:6px}
+.blg-crumb a{color:var(--dim)}
+.blg-crumb a:hover{color:#22d3ee}
+.blg-crumb .sep{opacity:.5}
+
+.blg-head{padding:20px 0 26px;border-bottom:1px solid rgba(139,92,246,.18);position:relative}
+.blg-head::after{
+  content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,#f472b6,#22d3ee,#fbbf24,transparent);opacity:.55;
+}
+.blg-head h1{
+  font-size:clamp(1.5rem,3vw,2.15rem);font-weight:900;line-height:1.25;
+  background:linear-gradient(135deg,#fff 0%,#f472b6 35%,#22d3ee 70%,#fbbf24 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  margin-bottom:12px;
+}
+.blg-head .blg-lede{color:var(--dim);font-size:1.02rem;max-width:760px;margin-bottom:10px}
+.blg-head .blg-lede strong{color:var(--text);font-weight:800}
+
+.blg-audience{
+  margin:28px 0 32px;padding:22px 24px;
+  border-radius:var(--r);
+  background:linear-gradient(135deg,rgba(34,211,238,.08),rgba(20,24,42,.92) 55%);
+  border-left:4px solid #22d3ee;
+  border-top:1px solid rgba(34,211,238,.15);
+  border-right:1px solid rgba(34,211,238,.15);
+  border-bottom:1px solid rgba(34,211,238,.15);
+  display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;
+}
+.blg-audience .blg-aud-emoji{
+  font-size:2.4rem;line-height:1;flex-shrink:0;
+  filter:drop-shadow(0 4px 14px rgba(34,211,238,.4));
+}
+.blg-audience .blg-aud-body h2{
+  font-size:1rem;font-weight:900;color:#22d3ee;margin-bottom:6px;
+}
+.blg-audience .blg-aud-body p{
+  font-size:.88rem;color:var(--dim);line-height:1.65;margin:0;
+}
+.blg-audience .blg-aud-body p strong{color:var(--text);font-weight:800}
+
+.blg-toc{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:10px;
+  margin:0 0 40px;
+}
+.blg-toc a{
+  padding:14px 16px;border-radius:12px;
+  background:rgba(22,27,48,.6);border:1px solid rgba(139,92,246,.12);
+  border-left:3px solid;
+  transition:all .25s;
+  text-decoration:none;
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:12px;
+  align-items:center;
+}
+.blg-toc a:nth-child(1){border-left-color:#f472b6}
+.blg-toc a:nth-child(2){border-left-color:#22d3ee}
+.blg-toc a:nth-child(3){border-left-color:#fbbf24}
+.blg-toc a:nth-child(4){border-left-color:#a78bfa}
+.blg-toc a:nth-child(5){border-left-color:#10b981}
+.blg-toc a:nth-child(6){border-left-color:#fb7185}
+.blg-toc a:nth-child(7){border-left-color:#38bdf8}
+.blg-toc a:nth-child(8){border-left-color:#fb923c}
+.blg-toc a:hover{
+  background:rgba(22,27,48,.9);
+  transform:translateX(4px);
+  box-shadow:0 6px 18px rgba(139,92,246,.15);
+}
+.blg-toc a .blg-toc-ico{font-size:1.5rem;line-height:1}
+.blg-toc a .blg-toc-body{min-width:0}
+.blg-toc a .blg-toc-num{
+  font-size:.66rem;font-weight:900;text-transform:uppercase;
+  letter-spacing:.06em;color:var(--dim);display:block;margin-bottom:2px;
+}
+.blg-toc a .blg-toc-title{
+  font-size:.85rem;font-weight:800;color:var(--text);line-height:1.35;
+}
+
+.blg-article{
+  margin:0 0 48px;
+  padding-bottom:36px;
+  border-bottom:1px dashed rgba(139,92,246,.15);
+  scroll-margin-top:20px;
+}
+.blg-article:last-of-type{border-bottom:none}
+.blg-kicker{
+  font-size:.72rem;font-weight:900;text-transform:uppercase;
+  letter-spacing:.08em;color:#22d3ee;margin-bottom:10px;
+  display:flex;align-items:center;gap:8px;
+}
+.blg-kicker .blg-kicker-dot{
+  display:inline-block;width:8px;height:8px;border-radius:50%;
+  background:#22d3ee;box-shadow:0 0 8px rgba(34,211,238,.7);
+}
+.blg-article h2{
+  font-size:1.4rem;font-weight:900;line-height:1.3;
+  margin-bottom:14px;color:var(--text);
+}
+.blg-article .blg-meta{
+  font-size:.76rem;color:var(--dim);
+  display:flex;gap:14px;flex-wrap:wrap;
+  padding-bottom:14px;margin-bottom:20px;
+  border-bottom:1px solid rgba(139,92,246,.1);
+}
+.blg-article .blg-meta span{display:inline-flex;align-items:center;gap:4px}
+.blg-article p{
+  font-size:.94rem;color:var(--dim);
+  margin-bottom:14px;line-height:1.75;
+}
+.blg-article p strong{color:var(--text);font-weight:800}
+.blg-article p em{color:var(--text);font-style:italic}
+.blg-article p code{
+  display:inline-block;padding:1px 8px;border-radius:5px;
+  background:rgba(15,18,32,.7);
+  border:1px solid rgba(34,211,238,.2);
+  color:#22d3ee;font-family:inherit;font-size:.85rem;font-weight:700;
+}
+
+.blg-quote{
+  margin:24px 0;
+  padding:24px 28px;
+  border-radius:12px;
+  background:linear-gradient(135deg,rgba(244,114,182,.1),rgba(20,24,42,.92) 55%);
+  border-left:4px solid #f472b6;
+  font-size:1.02rem;font-style:italic;color:var(--text);
+  line-height:1.65;
+  position:relative;
+}
+.blg-quote::before{
+  content:'"';
+  font-size:3rem;font-weight:900;
+  color:#f472b6;opacity:.4;line-height:0;
+  vertical-align:-.4em;margin-right:6px;
+}
+
+.blg-principles{display:flex;flex-direction:column;gap:12px;margin:22px 0}
+.blg-principle{
+  display:grid;grid-template-columns:52px 1fr;gap:16px;
+  padding:16px 18px;border-radius:12px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(139,92,246,.1);
+  transition:all .2s;
+}
+.blg-principle:hover{
+  border-color:rgba(34,211,238,.3);
+  background:rgba(15,18,32,.75);
+  transform:translateX(2px);
+}
+.blg-principle .blg-p-num{
+  font-size:1.6rem;font-weight:900;line-height:1;
+  background:linear-gradient(135deg,#22d3ee,#a78bfa);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  padding-top:2px;
+}
+.blg-principle .blg-p-body h3{
+  font-size:.92rem;font-weight:900;color:var(--text);margin-bottom:4px;
+}
+.blg-principle .blg-p-body p{
+  font-size:.82rem;color:var(--dim);line-height:1.6;margin:0;
+}
+
+.blg-table{
+  width:100%;border-collapse:collapse;
+  border-radius:12px;overflow:hidden;
+  border:1px solid rgba(139,92,246,.15);
+  background:rgba(22,27,48,.5);
+  margin:22px 0;
+}
+.blg-table th,
+.blg-table td{
+  padding:11px 14px;text-align:left;font-size:.82rem;
+  border-bottom:1px solid rgba(139,92,246,.06);
+}
+.blg-table thead{background:linear-gradient(135deg,rgba(251,191,36,.18),rgba(251,146,60,.08))}
+.blg-table th{
+  font-weight:800;font-size:.72rem;text-transform:uppercase;
+  letter-spacing:.03em;color:var(--text);
+  border-bottom:1px solid rgba(251,191,36,.25);
+}
+.blg-table tbody tr:last-child td{border-bottom:none}
+.blg-table tbody tr:hover{background:rgba(251,191,36,.05)}
+.blg-table .blg-t-name{color:var(--text);font-weight:700}
+.blg-table .blg-t-cat{color:#22d3ee;font-weight:700;font-family:'Consolas',monospace;font-size:.78rem}
+.blg-table .blg-t-say{color:var(--dim);font-size:.78rem;line-height:1.5}
+
+.blg-diary{
+  display:flex;flex-direction:column;gap:12px;
+  margin:22px 0;
+  padding:20px 22px 20px 26px;
+  border-left:3px dashed rgba(167,139,250,.4);
+  border-radius:12px;
+  background:linear-gradient(135deg,rgba(167,139,250,.05),rgba(20,24,42,.92) 55%);
+}
+.blg-diary p{
+  position:relative;
+  padding-left:22px;
+  margin:0;
+  font-size:.9rem;line-height:1.7;
+}
+.blg-diary p::before{
+  content:'◆';
+  position:absolute;left:0;top:2px;
+  color:#a78bfa;font-size:.7rem;
+}
+
+.blg-qa{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.blg-qa-card{
+  padding:16px 18px;border-radius:12px;
+  background:rgba(22,27,48,.55);
+  border:1px solid rgba(139,92,246,.1);
+  border-left:3px solid #10b981;
+}
+.blg-qa-card:nth-child(2){border-left-color:#22d3ee}
+.blg-qa-card:nth-child(3){border-left-color:#fbbf24}
+.blg-qa-card:nth-child(4){border-left-color:#f472b6}
+.blg-qa-card .blg-q{
+  font-size:.86rem;font-weight:900;color:var(--text);
+  margin-bottom:6px;display:flex;align-items:flex-start;gap:6px;
+}
+.blg-qa-card .blg-q::before{
+  content:'Q.';color:#10b981;font-weight:900;flex-shrink:0;
+}
+.blg-qa-card:nth-child(2) .blg-q::before{color:#22d3ee}
+.blg-qa-card:nth-child(3) .blg-q::before{color:#fbbf24}
+.blg-qa-card:nth-child(4) .blg-q::before{color:#f472b6}
+.blg-qa-card .blg-a{
+  font-size:.82rem;color:var(--dim);line-height:1.6;padding-left:20px;
+}
+
+.blg-image-block{
+  display:grid;grid-template-columns:1fr 1.5fr;gap:22px;
+  align-items:center;margin:24px 0;
+  padding:18px;border-radius:12px;
+  background:linear-gradient(135deg,rgba(251,113,133,.06),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(251,113,133,.15);
+}
+.blg-image-block.blg-img-right{grid-template-columns:1.5fr 1fr}
+.blg-image-block.blg-img-right .blg-img-body{order:1}
+.blg-image-block.blg-img-right img{order:2}
+.blg-image-block img{
+  border-radius:10px;
+  border:1px solid rgba(251,113,133,.25);
+  box-shadow:0 6px 20px rgba(0,0,0,.35);
+}
+.blg-image-block .blg-img-body h3{
+  font-size:.95rem;font-weight:900;color:#fb7185;margin-bottom:6px;
+}
+.blg-image-block .blg-img-body p{
+  font-size:.84rem;color:var(--dim);line-height:1.6;margin:0;
+}
+.blg-image-block .blg-img-body p strong{color:var(--text);font-weight:800}
+
+.blg-absence{
+  margin:22px 0;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:10px;
+}
+.blg-absence-item{
+  padding:14px 16px;border-radius:10px;
+  background:rgba(15,18,32,.55);
+  border:1px solid rgba(251,113,133,.12);
+  border-left:3px solid #fb7185;
+  display:flex;gap:10px;align-items:flex-start;
+}
+.blg-absence-item .blg-ai-emoji{
+  font-size:1.2rem;line-height:1;flex-shrink:0;
+}
+.blg-absence-item .blg-ai-text{
+  font-size:.82rem;color:var(--dim);line-height:1.55;
+}
+.blg-absence-item .blg-ai-text strong{
+  color:var(--text);font-weight:800;display:block;margin-bottom:2px;
+}
+
+.blg-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+  margin:24px 0;
+}
+.blg-stat{
+  padding:16px 14px;border-radius:12px;
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  border-top:3px solid;
+  text-align:center;
+  transition:all .25s;
+}
+.blg-stat:nth-child(1){border-top-color:#22d3ee}
+.blg-stat:nth-child(2){border-top-color:#f472b6}
+.blg-stat:nth-child(3){border-top-color:#fbbf24}
+.blg-stat:nth-child(4){border-top-color:#10b981}
+.blg-stat:nth-child(1):hover,.blg-stat:nth-child(2):hover,.blg-stat:nth-child(3):hover,.blg-stat:nth-child(4):hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 24px rgba(139,92,246,.18);
+}
+.blg-stat .blg-stat-emoji{font-size:1.4rem;line-height:1;margin-bottom:6px}
+.blg-stat .blg-stat-num{
+  font-size:1.4rem;font-weight:900;line-height:1;
+  margin-bottom:4px;
+}
+.blg-stat:nth-child(1) .blg-stat-num{color:#22d3ee}
+.blg-stat:nth-child(2) .blg-stat-num{color:#f472b6}
+.blg-stat:nth-child(3) .blg-stat-num{color:#fbbf24}
+.blg-stat:nth-child(4) .blg-stat-num{color:#34d399}
+.blg-stat .blg-stat-label{
+  font-size:.72rem;color:var(--dim);line-height:1.4;
+}
+
+/* Essay 8 — recipe picks */
+.blg-picks{
+  display:flex;flex-direction:column;gap:12px;
+  margin:22px 0;
+}
+.blg-pick{
+  display:grid;
+  grid-template-columns:56px 1fr auto;
+  gap:18px;
+  padding:18px 20px;
+  border-radius:12px;
+  background:rgba(22,27,48,.6);
+  border:1px solid rgba(139,92,246,.12);
+  border-left:4px solid;
+  align-items:center;
+  transition:all .25s;
+}
+.blg-pick:nth-child(1){border-left-color:#10b981}
+.blg-pick:nth-child(2){border-left-color:#38bdf8}
+.blg-pick:nth-child(3){border-left-color:#fbbf24}
+.blg-pick:nth-child(4){border-left-color:#f472b6}
+.blg-pick:nth-child(5){border-left-color:#a78bfa}
+.blg-pick:hover{
+  background:rgba(22,27,48,.85);
+  transform:translateX(4px);
+  box-shadow:0 8px 20px rgba(139,92,246,.15);
+}
+.blg-pick .blg-pick-emoji{
+  font-size:2rem;line-height:1;
+  text-align:center;
+}
+.blg-pick .blg-pick-body{min-width:0}
+.blg-pick .blg-pick-name{
+  font-size:.95rem;font-weight:900;color:var(--text);margin-bottom:4px;
+}
+.blg-pick .blg-pick-text{
+  font-size:.8rem;color:var(--dim);line-height:1.55;margin:0;
+}
+.blg-pick .blg-pick-text strong{color:var(--text);font-weight:800}
+.blg-pick .blg-pick-link{
+  flex-shrink:0;
+  padding:8px 14px;
+  border-radius:8px;
+  background:rgba(15,18,32,.7);
+  border:1px solid rgba(34,211,238,.25);
+  color:#22d3ee;
+  font-size:.76rem;
+  font-weight:800;
+  white-space:nowrap;
+  transition:all .2s;
+}
+.blg-pick .blg-pick-link:hover{
+  background:linear-gradient(135deg,rgba(34,211,238,.15),rgba(15,18,32,.7));
+  border-color:rgba(34,211,238,.5);
+  color:#f472b6;
+}
+
+/* FAQ */
+.blg-faq{
+  margin:0 0 48px;
+  padding:26px;
+  border-radius:var(--r);
+  background:linear-gradient(135deg,rgba(167,139,250,.08),rgba(20,24,42,.92) 55%);
+  border:1px solid rgba(167,139,250,.2);
+}
+.blg-faq h2{
+  font-size:1.15rem;font-weight:900;color:#a78bfa;
+  margin-bottom:8px;display:flex;align-items:center;gap:10px;
+}
+.blg-faq > p{
+  font-size:.88rem;color:var(--dim);margin-bottom:20px;line-height:1.65;
+}
+.blg-faq > p strong{color:var(--text);font-weight:800}
+.blg-faq-list{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;
+}
+.blg-faq-item{
+  padding:16px 18px;border-radius:12px;
+  background:rgba(15,18,32,.6);
+  border:1px solid rgba(139,92,246,.1);
+  border-left:3px solid #a78bfa;
+}
+.blg-faq-item .blg-fq-q{
+  font-size:.86rem;font-weight:900;color:var(--text);
+  margin-bottom:6px;display:flex;align-items:flex-start;gap:6px;
+}
+.blg-faq-item .blg-fq-q::before{
+  content:'Q.';color:#a78bfa;font-weight:900;flex-shrink:0;
+}
+.blg-faq-item .blg-fq-a{
+  font-size:.8rem;color:var(--dim);line-height:1.6;padding-left:20px;
+}
+.blg-faq-item .blg-fq-a strong{color:var(--text);font-weight:800}
+
+.blg-closing{
+  margin:0;
+  padding:28px;
+  border-radius:var(--r);
+  background:linear-gradient(135deg,rgba(34,211,238,.08),rgba(20,24,42,.92) 60%);
+  border:1px solid rgba(34,211,238,.2);
+  position:relative;overflow:hidden;
+}
+.blg-closing::before{
+  content:'';position:absolute;top:-40%;right:-15%;
+  width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(34,211,238,.18),transparent 70%);
+  pointer-events:none;
+}
+.blg-closing h2{
+  font-size:1.15rem;font-weight:900;color:#22d3ee;
+  margin-bottom:10px;position:relative;
+  display:flex;align-items:center;gap:10px;
+}
+.blg-closing > p{
+  font-size:.9rem;color:var(--dim);line-height:1.65;
+  margin-bottom:18px;position:relative;
+}
+.blg-closing > p strong{color:var(--text);font-weight:800}
+.blg-closing-links{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+  position:relative;
+}
+.blg-closing-link{
+  padding:14px 16px;border-radius:10px;
+  background:rgba(15,18,32,.7);
+  border:1px solid rgba(139,92,246,.15);
+  transition:all .2s;
+  text-decoration:none;
+  display:flex;align-items:center;gap:10px;
+}
+.blg-closing-link:hover{
+  border-color:rgba(34,211,238,.4);
+  background:linear-gradient(135deg,rgba(34,211,238,.1),rgba(15,18,32,.7));
+  transform:translateY(-2px);
+}
+.blg-closing-link .blg-cl-emoji{font-size:1.3rem;line-height:1}
+.blg-closing-link .blg-cl-body{min-width:0}
+.blg-closing-link .blg-cl-name{
+  font-size:.85rem;font-weight:800;color:var(--text);
+  display:block;line-height:1.25;
+}
+.blg-closing-link .blg-cl-hint{
+  font-size:.72rem;color:var(--dim);display:block;margin-top:2px;
+}
+
+.blg-inline{
+  color:#22d3ee;
+  border-bottom:1px dashed rgba(34,211,238,.4);
+  transition:all .2s;
+}
+.blg-inline:hover{color:#f472b6;border-bottom-color:rgba(244,114,182,.6)}
+
+.blg-foot{
+  text-align:center;padding:36px 0 20px;
+  border-top:1px solid rgba(139,92,246,.18);
+  margin-top:52px;font-size:.82rem;color:var(--dim);position:relative;
+}
+.blg-foot::before{
+  content:'';position:absolute;top:-1px;left:20%;right:20%;height:2px;
+  background:linear-gradient(90deg,transparent,#f472b6,#22d3ee,#fbbf24,transparent);opacity:.55;
+}
+.blg-foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-bottom:12px}
+.blg-foot nav a{color:var(--dim);font-size:.82rem;transition:color .2s}
+.blg-foot nav a:nth-child(1):hover{color:#f472b6}
+.blg-foot nav a:nth-child(2):hover{color:#a78bfa}
+.blg-foot nav a:nth-child(3):hover{color:#22d3ee}
+.blg-foot nav a:nth-child(4):hover{color:#fb923c}
+.blg-foot nav a:nth-child(5):hover{color:#fbbf24}
+.blg-foot nav a:nth-child(6):hover{color:#10b981}
+.blg-foot nav a:nth-child(7):hover{color:#fb7185}
+.blg-foot nav a:nth-child(8):hover{color:#38bdf8}
+.blg-foot nav a:nth-child(9):hover{color:#a78bfa}
+.blg-foot nav a:nth-child(10):hover{color:#f472b6}
+
+@media(max-width:960px){
+  .blg-shell{flex-direction:column}
+  .blg-rail{
+    width:100%;height:auto;position:static;
+    flex-direction:row;flex-wrap:wrap;padding:12px;gap:8px;
+    border-right:none;border-bottom:1px solid rgba(139,92,246,.18);
+  }
+  .blg-brand{width:100%;justify-content:center;border:none;padding:0 0 8px;margin:0}
+  .blg-rail nav{flex-direction:row;flex-wrap:wrap;padding:0}
+  .blg-rail nav a{padding:8px 12px;font-size:.82rem}
+  .blg-dropdown{width:100%;border:none;padding:0}
+  .blg-stage{padding:0 16px 40px}
+  .blg-audience{grid-template-columns:1fr;text-align:center}
+  .blg-toc{grid-template-columns:1fr}
+  .blg-qa{grid-template-columns:1fr}
+  .blg-absence{grid-template-columns:1fr}
+  .blg-stats{grid-template-columns:1fr 1fr}
+  .blg-image-block,
+  .blg-image-block.blg-img-right{grid-template-columns:1fr}
+  .blg-image-block.blg-img-right .blg-img-body{order:2}
+  .blg-image-block.blg-img-right img{order:1}
+  .blg-closing-links{grid-template-columns:1fr}
+  .blg-table{font-size:.76rem}
+  .blg-table th,.blg-table td{padding:8px 10px}
+  .blg-pick{grid-template-columns:1fr;text-align:center}
+  .blg-pick .blg-pick-link{margin:0 auto}
+  .blg-faq-list{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .blg-rail nav a .blg-nav-text{display:none}
+  .blg-stats{grid-template-columns:1fr}
+  .blg-pick{padding:16px 14px}
+}
+</style>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7305083056611385"
+     crossorigin="anonymous"></script>
+<style id="ic-ad-styles">
+main > .ic-ad-placement{
+  display:flow-root;
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  margin:18px 0;
+  padding:12px;
+  border:1px solid rgba(139,92,246,.18);
+  border-radius:16px;
+  background:linear-gradient(135deg,rgba(139,92,246,.08),rgba(34,211,238,.04)),#11162a;
+}
+main > .ic-ad-placement--top{text-align:center;line-height:0}
+main > :has(+ .ic-ad-placement){margin-bottom:0}
+main > .ic-ad-placement + *{margin-top:0}
+@media(max-width:960px){
+  .ic-ad-placement--top > .adsbygoogle{min-width:0!important;width:100%!important}
+}
+</style>
+</head>
+<body>
+<div class="blg-shell">
+
+<aside class="blg-rail">
+  <div class="blg-brand">
+    <span class="blg-mark">⚗️</span>
+    <span class="blg-name">Infinite Craft</span>
+  </div>
+  <nav>
+    <a href="/"><span class="blg-ico">🏠</span><span class="blg-nav-text">Home</span></a>
+    <a href="/how-to-play"><span class="blg-ico">🎮</span><span class="blg-nav-text">How to Play</span></a>
+    <a href="/recipes"><span class="blg-ico">📖</span><span class="blg-nav-text">All Recipes</span></a>
+    <a href="/how-to-make-life"><span class="blg-ico">🧬</span><span class="blg-nav-text">Make Life</span></a>
+    <a href="/how-to-make-human"><span class="blg-ico">🧑</span><span class="blg-nav-text">Make Human</span></a>
+    <a href="/how-to-make-anime"><span class="blg-ico">🎌</span><span class="blg-nav-text">Make Anime</span></a>
+    <a href="/how-to-make-gojo"><span class="blg-ico">👁️</span><span class="blg-nav-text">Make Gojo</span></a>
+    <a href="/unblocked"><span class="blg-ico">🔓</span><span class="blg-nav-text">Unblocked</span></a>
+    <a href="/similar-games"><span class="blg-ico">🎯</span><span class="blg-nav-text">Similar Games</span></a>
+  </nav>
+  <div class="blg-dropdown">
+    <details>
+      <summary>⋯ More</summary>
+      <a href="/how-to-make-planet">🪐 Make Planet</a>
+      <a href="/how-to-make-japan">🗾 Make Japan</a>
+      <a href="/how-to-make-money">💰 Make Money</a>
+      <a href="/how-to-make-roblox">🟥 Make Roblox</a>
+      <a href="/how-to-make-woman">👩 Make Woman</a>
+      <a href="/how-to-make-man">👨 Make Man</a>
+      <a href="/how-to-make-mud">🟤 Make Mud</a>
+      <a href="/how-to-make-engine">⚙️ Make Engine</a>
+      <a href="/how-to-make-67">6️⃣7️⃣ Make 67</a>
+      <a href="/tips-and-tricks">💡 Tips &amp; Tricks</a>
+      <a href="/faq">❓ FAQ</a>
+      <a href="/changelog">📋 Changelog</a>
+    </details>
+  </div>
+</aside>
+
+<main class="blg-stage">
+
+  <div class="blg-crumb">
+    <a href="/">Home</a>
+    <span class="sep">›</span>
+    <span>Blog</span>
+  </div>
+
+  <div class="ic-ad-placement ic-ad-placement--top">
+<!-- infinitecraftgame-1 -->
+<ins class="adsbygoogle"
+     style="display: inline-block; min-width: 580px; max-width: 580px; width: 580px; height: 400px;"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="4235422509"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+  <header class="blg-head">
+    <h1>Infinite Craft Blog — Essays on Recipes &amp; the Browser Game</h1>
+    <p class="blg-lede">Not guides. Not recipe lists. This is where I write about what the <strong>Infinite Craft game</strong> actually is once you stop trying to beat it.</p>
+    <p class="blg-lede">Eight essays about the combining engine, the way players drift through <strong>Infinite Craft recipes</strong>, and the parts of the <strong>Infinite Craft browser</strong> experience that keep pulling people back after they have already built Life and already figured out that Pirate plus Pirate equals Pirate Ship.</p>
+  </header>
+
+  <section class="blg-audience">
+    <span class="blg-aud-emoji">🎯</span>
+    <div class="blg-aud-body">
+      <h2>Who this blog is for</h2>
+      <p>You have already played the game. You have already found at least one recipe on your own. You have probably also read a guide somewhere and felt like it missed the point. These essays are for <strong>players who want to think about Infinite Craft</strong>, not just follow chains. If you are brand new and need to learn controls, the <a href="/how-to-play" class="blg-inline">how to play guide</a> is the better starting point.</p>
+    </div>
+  </section>
+
+  <nav class="blg-toc">
+    <a href="#essay-language">
+      <span class="blg-toc-ico">🗣️</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 01</span>
+        <span class="blg-toc-title">It is not really about crafting</span>
+      </div>
+    </a>
+    <a href="#essay-patterns">
+      <span class="blg-toc-ico">🧩</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 02</span>
+        <span class="blg-toc-title">The five patterns behind every recipe</span>
+      </div>
+    </a>
+    <a href="#essay-library">
+      <span class="blg-toc-ico">📚</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 03</span>
+        <span class="blg-toc-title">Reading the shape of your library</span>
+      </div>
+    </a>
+    <a href="#essay-session">
+      <span class="blg-toc-ico">🎲</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 04</span>
+        <span class="blg-toc-title">Two hours without a plan</span>
+      </div>
+    </a>
+    <a href="#essay-shortcuts">
+      <span class="blg-toc-ico">⚡</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 05</span>
+        <span class="blg-toc-title">Why shortcuts feel like cheating</span>
+      </div>
+    </a>
+    <a href="#essay-deadend">
+      <span class="blg-toc-ico">🚪</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 06</span>
+        <span class="blg-toc-title">The quiet joy of a dead-end chain</span>
+      </div>
+    </a>
+    <a href="#essay-sequel">
+      <span class="blg-toc-ico">🔍</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 07</span>
+        <span class="blg-toc-title">Where Infinite Craft 2 would go</span>
+      </div>
+    </a>
+    <a href="#essay-recipes">
+      <span class="blg-toc-ico">🍳</span>
+      <div class="blg-toc-body">
+        <span class="blg-toc-num">Essay 08</span>
+        <span class="blg-toc-title">Five recipes I keep coming back to</span>
+      </div>
+    </a>
+  </nav>
+
+  <article class="blg-article" id="essay-language">
+    <div class="blg-kicker"><span class="blg-kicker-dot"></span>Essay 01 — On language</div>
+    <h2>It is not really about crafting</h2>
+    <div class="blg-meta">
+      <span>📖 5 min read</span>
+      <span>🏷️ Language</span>
+      <span>🎯 Engine</span>
+    </div>
+    <p>The word "crafting" implies materials. You take wood and nails, you follow a plan, you end up with a chair. That is not what happens when you play <strong>Infinite Craft</strong>. There is no plan. There are no materials. You drag one word onto another word and something new pops out, and sometimes the result is obvious and sometimes the result is a small linguistic joke that you either laugh at or miss entirely.</p>
+    <p>What the <strong>Infinite Craft browser</strong> engine actually does is guess at meaning. It takes two labels — <em>Water</em> and <em>Fire</em> — and asks what those two ideas would produce if they were forced together. Steam is the easy answer. But the game is not limited to easy answers. Water and Lava gives Stone. Lava and Lava gives something else entirely. The engine is not running a lookup table. It is reading your pair the way a person would read a crossword clue, and then committing to whatever comes to mind first.</p>
+    <div class="blg-image-block">
+      <img src="images/blog-combine-language.png" alt="Infinite Craft combination of Water and Fire producing Steam on the browser game canvas" loading="lazy" width="300" height="200">
+      <div class="blg-img-body">
+        <h3>🗣️ When the engine surprises you</h3>
+        <p>Every player eventually hits a combination that makes no literal sense. <strong>Pirate plus Pirate equals Pirate Ship</strong>, then <strong>Pirate plus Pirate Ship equals Captain</strong>. Nobody would design that on purpose. The engine just followed the association the way a person would.</p>
+      </div>
+    </div>
+    <p>That is why so many <strong>Infinite Craft recipes</strong> feel like they were made by someone who was half-asleep. Water and Lava, for example, is not the logical answer — it is Stone, which is what you would get if you thought about the two for half a second and then said the first thing that came to mind. Nobody would sit down and design a tree where the second step is "the person in charge of the thing you just made." But that is exactly the shape the game produces, over and over, because the engine is following associations the way a human brain follows associations — loosely, playfully, and without caring about the logic.</p>
+    <div class="blg-quote">
+      The best way to understand Infinite Craft is to stop thinking of it as a game about elements and start thinking of it as a game about the way words pull on each other.
+    </div>
+    <p>Once you notice that, the recipes stop being mysterious. <a href="/how-to-make-gojo" class="blg-inline">How to make Gojo in Infinite Craft</a> is <code>GO + OJ</code> not because it makes any kind of sense as a character recipe, but because a person reading those two letters side by side would see the joke. That is the whole engine. It is a very long, very patient rhyme.</p>
+    <p>The practical implication is that when you are stuck, you should not think about what is <em>logical</em>. You should think about what sounds right, or what wordplay is being set up, or what the two elements suggest together even if neither of them contains it. That is exactly how the engine reasons, and it is why <a href="/how-to-make-67" class="blg-inline">how to make 67 in Infinite Craft</a> is reachable only through an awkward numeric chain — nothing poetic produces a two-digit number, so the game falls back on pure arithmetic instead.</p>
+  </article>
+
+  <div class="ic-ad-placement ic-ad-placement--middle">
+<!-- infinitecraftgame-2 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-7305083056611385"
+     data-ad-slot="1015228766"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+  <article class="blg-article" id="essay-patterns">
+    <div class="blg-kicker"><span class="blg-kicker-dot" style="background:#22d3ee;box-shadow:0 0 8px rgba(34,211,238,.7)"></span>Essay 02 — On logic</div>
+    <h2>The five patterns behind every Infinite Craft recipe</h2>
+    <div class="blg-meta">
+      <span>📖 7 min read</span>
+      <span>🏷️ Engine</span>
+      <span>🎯 Prediction</span>
+    </div>
+    <p>After a few hundred combinations, you start to notice that the results are not random. They come from a small set of rules. Not rules the game tells you about — rules it just <em>obeys</em>, the way the engine internally weighs one outcome over another. Here are the five that show up most often. Once you spot them, you can predict results before you try the pair.</p>
+    <div class="blg-principles">
+      <div class="blg-principle">
+        <div class="blg-p-num">01</div>
+        <div class="blg-p-body">
+          <h3>The literal combination</h3>
+          <p>Two elements whose meanings stack cleanly produce the obvious result. <code>Water + Fire = Steam</code>. <code>Earth + Earth = Mountain</code>. No cleverness. These are the combinations the game gives you on purpose to teach the rhythm.</p>
+        </div>
+      </div>
+      <div class="blg-principle">
+        <div class="blg-p-num">02</div>
+        <div class="blg-p-body">
+          <h3>The subtraction</h3>
+          <p>When two elements share a core idea, the game sometimes strips that idea out and hands you what remains. <code>Pirate + Pirate Ship = Captain</code> works because the ship is the shared part, and the captain is the residue left over.</p>
+        </div>
+      </div>
+      <div class="blg-principle">
+        <div class="blg-p-num">03</div>
+        <div class="blg-p-body">
+          <h3>The category lift</h3>
+          <p>Some pairs rise a level of abstraction. <code>Plant + Plant = Tree</code> is not just more plant. It is a specific larger version. The engine likes to promote concepts into their iconic forms when the pair suggests it.</p>
+        </div>
+      </div>
+      <div class="blg-principle">
+        <div class="blg-p-num">04</div>
+        <div class="blg-p-body">
+          <h3>The pun</h3>
+          <p>Wordplay takes over when nothing literal fits. <code>Ban + Life = Banana</code> is not a combination of meanings — it is a combination of sounds. This is where the recipes stop being predictable and start being funny.</p>
+        </div>
+      </div>
+      <div class="blg-principle">
+        <div class="blg-p-num">05</div>
+        <div class="blg-p-body">
+          <h3>The collision</h3>
+          <p>Sometimes the engine just picks a third thing that both inputs could plausibly lead to, without either of them containing it. <code>Life + Mars = Alien</code>. Life is not alien, Mars is not alien, but the pair points in that direction hard enough for the engine to commit.</p>
+        </div>
+      </div>
+    </div>
+    <div class="blg-image-block blg-img-right">
+      <img src="images/blog-engine-patterns.png" alt="Infinite Craft recipes on the canvas showing the five combination patterns of the game engine" loading="lazy" width="300" height="200">
+      <div class="blg-img-body">
+        <h3>🧩 Patterns in the wild</h3>
+        <p>Look at a long chain on your canvas and try to identify which of the five patterns each step used. You will find that the literal combination dominates the early game, then <strong>subtraction and puns take over</strong> once you start building abstract concepts.</p>
+      </div>
+    </div>
+    <p>If you watch for these five patterns, the game stops feeling arbitrary. It becomes a kind of conversation. You propose a pair. The engine proposes a direction. And when you get a result that does not fit any of the five — that is where <a href="/tips-and-tricks" class="blg-inline">First Discoveries</a> live. Those are the combinations the engine itself has never been asked before, and it makes something up on the spot.</p>
+  </article>
+
+  <article class="blg-article" id="essay-library">
+    <div class="blg-kicker"><span class="blg-kicker-dot" style="background:#fbbf24;box-shadow:0 0 8px rgba(251,191,36,.7)"></span>Essay 03 — On libraries</div>
+    <h2>Reading the shape of your library</h2>
+    <div class="blg-meta">
+      <span>📖 5 min read</span>
+      <span>🏷️ Library</span>
+      <span>🎯 Play style</span>
+    </div>
+    <p>Your sidebar is not just a list. It is a map. After a long session, the categories of elements you have created tell you exactly which branches of the <strong>Infinite Craft game</strong> you have been exploring, and which ones you have been quietly avoiding. Most players have no idea which category they have been neglecting until they actually look.</p>
+    <p>The table below is a rough breakdown of what the categories mean. If one column is empty, that branch is where your next session should start. The categories are not official — the game does not label them — but they are how most long-term players mentally organise the space.</p>
+    <table class="blg-table">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Signature elements</th>
+          <th>What it says about your play</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="blg-t-name">Nature</td>
+          <td class="blg-t-cat">Plant, Tree, River</td>
+          <td class="blg-t-say">You have been building foundations. Good start, but a slow pace.</td>
+        </tr>
+        <tr>
+          <td class="blg-t-name">Life</td>
+          <td class="blg-t-cat">Human, Man, Woman</td>
+          <td class="blg-t-say">You got past the first wall. The character branch is now open to you.</td>
+        </tr>
+        <tr>
+          <td class="blg-t-name">Technology</td>
+          <td class="blg-t-cat">Engine, Computer, Internet</td>
+          <td class="blg-t-say">You went for the shortcuts. Smart — this unlocks the most combinations.</td>
+        </tr>
+        <tr>
+          <td class="blg-t-name">Space</td>
+          <td class="blg-t-cat">Planet, Star, Galaxy</td>
+          <td class="blg-t-say">You are chasing scale rather than detail. Big-picture player.</td>
+        </tr>
+        <tr>
+          <td class="blg-t-name">Mythology</td>
+          <td class="blg-t-cat">Zeus, Dragon, Angel</td>
+          <td class="blg-t-say">You like flavour over mechanics. Rare, and usually fun.</td>
+        </tr>
+        <tr>
+          <td class="blg-t-name">Anime</td>
+          <td class="blg-t-cat">Naruto, Goku, Luffy</td>
+          <td class="blg-t-say">You came to Infinite Craft for a specific fan target. Very common.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="blg-image-block">
+      <img src="images/blog-library-categories.png" alt="Infinite Craft game sidebar with hundreds of element cards grouped by category in the browser" loading="lazy" width="300" height="200">
+      <div class="blg-img-body">
+        <h3>📚 A mixed library</h3>
+        <p>A library with a healthy balance across all six categories is rare. Most players lean hard into two or three. That is not a problem — it just means <strong>your next session should deliberately target the categories you have been ignoring</strong>. The <a href="/recipes" class="blg-inline">Infinite Craft recipes hub</a> shows what each category unlocks.</p>
+      </div>
+    </div>
+    <p>None of these columns are "better" than the others. A library that is heavy on mythology and light on technology is not worse than one that leans the other way. It just means the two players will have very different sessions the next time they open the game. If you have never made <a href="/how-to-make-planet" class="blg-inline">Planet in Infinite Craft</a>, your space column is empty — and that entire branch is one combination away from being unlocked. If you have never tried <a href="/how-to-make-roblox" class="blg-inline">Roblox in Infinite Craft</a>, your tech column is thinner than you think.</p>
+  </article>
+
+  <article class="blg-article" id="essay-session">
+    <div class="blg-kicker"><span class="blg-kicker-dot" style="background:#a78bfa;box-shadow:0 0 8px rgba(167,139,250,.7)"></span>Essay 04 — On drifting</div>
+    <h2>Two hours in the Infinite Craft game without a plan</h2>
+    <div class="blg-meta">
+      <span>📖 5 min read</span>
+      <span>🏷️ Session</span>
+      <span>🎯 Drift</span>
+    </div>
+    <p>I played a session recently where I never picked a target. I opened the game, looked at the four starting elements, and let the combinations go wherever they wanted. Here is what happened, roughly in order, without editing for how it sounds.</p>
+    <div class="blg-diary">
+      <p>Started with Water and Fire. Steam. Obvious. Then Steam and Earth. Mud. Then Mud and Fire. Brick. Now I have three elements I did not plan for and no idea what they are for.</p>
+      <p>Went sideways. Earth and Wind gave Dust. Dust and Earth gave Planet. I had forgotten Planet was this easy. Sat there for a second and then made Star from Planet plus Planet. Galaxy from Star plus Star.</p>
+      <p>Somewhere in the middle I made a mistake. Two cards on the canvas had similar names and I dragged the wrong one onto the wrong one. The result was a nonsense element I had never seen. Turned out to be a First Discovery. I did not even know I had made one until I checked the tab.</p>
+      <p>Followed that thread for a while. The discovery combined with almost everything I tried, which is the opposite of what you expect. Weird ingredients make weird results, and weird results combine more freely than obvious ones.</p>
+      <p>At the end, I realized I had spent two hours and never once used the search bar, never opened a guide, never looked anything up. I had no idea what I was doing the entire time and it was the most fun I have had in the game.</p>
+    </div>
+    <p>The lesson: <strong>Infinite Craft</strong> rewards drift. Chasing a target is efficient. Drifting is better. If you only ever play to reach the next milestone, you miss the parts of the engine that only show up when you are not looking for anything specific. If you are brand new, drifting too early can feel aimless — the <a href="/how-to-play" class="blg-inline">how to play guide</a> gives you the basics to drift productively. But once you have those basics down, drift.</p>
+    <p>Next time you open the game, try this: do not start with a plan. Pick two elements and see where they take you. If you get bored, pick two more. The <a href="/tips-and-tricks" class="blg-inline">tips &amp; tricks guide</a> has strategies for players who want to be efficient, but sometimes efficiency is the wrong goal. Efficiency gets you to a target. Drift gets you to a discovery.</p>
+  </article>
+
+  <article class="blg-article" id="essay-shortcuts">
+    <div class="blg-kicker"><span class="blg-kicker-dot" style="background:#10b981;box-shadow:0 0 8px rgba(16,185,129,.7)"></span>Essay 05 — On shortcuts</div>
+    <h2>Why Infinite Craft shortcuts feel like cheating</h2>
+    <div class="blg-meta">
+      <span>📖 5 min read</span>
+      <span>🏷️ Shortcuts</span>
+      <span>🎯 Ethics</span>
+    </div>
+    <p>Every player eventually finds a combination that feels wrong. Something that should take twelve steps and instead takes two. Something that skips the whole chain you spent an hour on. A common example is <a href="/how-to-make-life" class="blg-inline">how to make Life in Infinite Craft</a> — some players reach it through the seven-step chain, others stumble onto a shortcut and reach it in three. Neither feels like the "real" way.</p>
+    <p>The instinct is to say it should not work. But the engine accepts it, and once it is in your library it is as real as anything else. Here are the questions people ask when this happens, and what the answers actually are.</p>
+    <div class="blg-qa">
+      <div class="blg-qa-card">
+        <div class="blg-q">Is a shortcut the same as a cheat?</div>
+        <div class="blg-a">No. Cheating would be editing your save file. A shortcut is just a combination the engine happens to accept. If the game lets you combine A and B to get C, then A + B = C is a real recipe, even if nobody planned it.</div>
+      </div>
+      <div class="blg-qa-card">
+        <div class="blg-q">Why does the engine allow shortcuts?</div>
+        <div class="blg-a">Because the engine reads <em>meaning</em>, not progression. If two elements suggest a third strongly enough, the engine commits regardless of how long the "canonical" chain is. It does not know which chains are supposed to be hard.</div>
+      </div>
+      <div class="blg-qa-card">
+        <div class="blg-q">Should I avoid shortcuts to keep the game fun?</div>
+        <div class="blg-a">Depends on what you want. If you play for the satisfaction of building a chain, skip the shortcut. If you play to explore what the game can do, use it. The recipes hub shows both routes when they exist.</div>
+      </div>
+      <div class="blg-qa-card">
+        <div class="blg-q">Do shortcuts affect First Discoveries?</div>
+        <div class="blg-a">Yes. If you are the first player to try a pair, you get the credit even if the pair is an obvious shortcut. The engine does not care how "obvious" a combination is. It only cares that nobody has tried it before.</div>
+      </div>
+    </div>
+    <p>The deeper point is that the game does not have an intended experience. There is no designer looking over your shoulder telling you that you used the wrong route. Every combination you find is a valid combination. The only measure is whether you are enjoying yourself. This is also why so many <a href="/how-to-make-human" class="blg-inline">how to make Human in Infinite Craft</a> guides disagree with each other — they are all describing valid routes, and they all feel equally correct to whoever wrote them.</p>
+    <div class="blg-stats">
+      <div class="blg-stat">
+        <div class="blg-stat-emoji">🔗</div>
+        <div class="blg-stat-num">7</div>
+        <div class="blg-stat-label">Steps in the canonical Life chain</div>
+      </div>
+      <div class="blg-stat">
+        <div class="blg-stat-emoji">⚡</div>
+        <div class="blg-stat-num">3</div>
+        <div class="blg-stat-label">Steps in the shortest Life shortcut</div>
+      </div>
+      <div class="blg-stat">
+        <div class="blg-stat-emoji">🎯</div>
+        <div class="blg-stat-num">2</div>
+        <div class="blg-stat-label">Ways to make Human</div>
+      </div>
+      <div class="blg-stat">
+        <div class="blg-stat-emoji">🧩</div>
+        <div class="blg-stat-num">∞</div>
+        <div class="blg-stat-label">Undiscovered shortcuts</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="blg-article" id="essay-deadend">
+    <div class="blg-kicker"><span class="blg-kicker-dot" style="background:#fb7185;box-shadow:0 0 8px rgba(251,113,133,.7)"></span>Essay 06 — On endings</div>
+    <h2>The quiet joy of a dead-end chain in Infinite Craft</h2>
+    <div class="blg-meta">
+      <span>📖 5 min read</span>
+      <span>🏷️ Philosophy</span>
+      <span>🎯 Failure</span>
+    </div>
+    <div class="blg-image-block">
+      <img src="images/blog-dead-end-chain.png" alt="Infinite Craft canvas with a dead-end chain of unused elements ending without a result" loading="lazy" width="300" height="200">
+      <div class="blg-img-body">
+        <h3>🚪 What a dead-end chain looks like</h3>
+        <p>Six or seven elements along the canvas, all pointing toward one card on the right that has no obvious next combination. <strong>Some players delete these immediately.</strong> Others let them sit.</p>
+      </div>
+    </div>
+    <p>Most <strong>Infinite Craft</strong> sessions end the same way. You reach a target, you take a screenshot, you close the tab. The canvas is covered in elements from a chain you no longer need. You could clear it, but you do not. You leave it there, waiting for the next session, when you will probably clear it anyway.</p>
+    <p>But there is a specific feeling that happens when a chain <em>does not</em> work out. You build five combinations in a row, each one suggesting the next, and then on step six you try the obvious follow-up and get nothing. Not a wrong result. Nothing at all. The pair refuses to combine. The chain dies.</p>
+    <p>That moment is underrated. Because it means you found a boundary. You found a spot in the combination space where the engine does not have anything to say. Somewhere in the next hundred million combinations, there is a path that continues from where you stopped. You just have not found it yet.</p>
+    <p>The best dead-end chains are the ones that feel like they <em>should</em> have an ending. Something about the elements on the canvas suggests a specific result, and then the game refuses to give it to you. You try the reverse order. You try a synonym. You try combining the last element with something obvious from your library. Nothing works. The chain is over.</p>
+    <div class="blg-quote">
+      A dead-end chain is not a failure. It is a door the game has not built yet, waiting for someone to find the right key.
+    </div>
+    <p>Next time you hit one, do not delete the canvas. Leave it. Come back a few hours later and look at it fresh. The combination that stumped you will sometimes reveal itself immediately. When it does, that is the moment <strong>Infinite Craft</strong> stops being a recipe book and becomes a game you are actually playing. If it never reveals itself, you have lost nothing — you have a chain worth remembering, and a clear marker of where your library ends.</p>
+  </article>
+
+  <article class="blg-article" id="essay-sequel">
+    <div class="blg-kicker"><span class="blg-kicker-dot" style="background:#38bdf8;box-shadow:0 0 8px rgba(56,189,248,.7)"></span>Essay 07 — On endings that are not endings</div>
+    <h2>Where Infinite Craft 2 would go</h2>
+    <div class="blg-meta">
+      <span>📖 6 min read</span>
+      <span>🏷️ Future</span>
+      <span>🎯 Speculation</span>
+    </div>
+    <p>Every few months, someone searches for <strong>Infinite Craft 2</strong> and lands on a fan page that has nothing to offer. There is no sequel. There has been no announcement of one. The browser version is still the browser version, and the mobile apps are still the mobile apps. But the question is worth taking seriously, because the shape of what a sequel <em>could</em> be tells you something about the shape of what the game already is.</p>
+    <p>Here is what a genuine sequel would need to do differently. Not more elements — the current engine already generates millions of combinations on demand. Not better graphics — the whole point is that it is a word game with cards. Any sequel would have to change the loop itself, and every plausible change runs into the same wall.</p>
+    <div class="blg-absence">
+      <div class="blg-absence-item">
+        <span class="blg-ai-emoji">🚫</span>
+        <div class="blg-ai-text">
+          <strong>Multiplayer is unlikely</strong>
+          The game has no accounts, no profiles, and no server-side save state. Adding multiplayer would require rebuilding the entire backend, which is not what a browser toy wants to become.
+        </div>
+      </div>
+      <div class="blg-absence-item">
+        <span class="blg-ai-emoji">🚫</span>
+        <div class="blg-ai-text">
+          <strong>A campaign mode would break the engine</strong>
+          The engine generates results, it does not enforce them. Any kind of scripted progression would fight against the one thing the game does well.
+        </div>
+      </div>
+      <div class="blg-absence-item">
+        <span class="blg-ai-emoji">🚫</span>
+        <div class="blg-ai-text">
+          <strong>Deeper crafting trees already exist</strong>
+          If you want more chains, more branching, and more systems on top of the core loop, try the <a href="/little-alchemy" class="blg-inline">Little Alchemy alternative</a> or the <a href="/doodle-god" class="blg-inline">Doodle God comparison</a> — both already exist as separate browser games.
+        </div>
+      </div>
+      <div class="blg-absence-item">
+        <span class="blg-ai-emoji">🚫</span>
+        <div class="blg-ai-text">
+          <strong>An "Infinite Craft 2" would fragment the community</strong>
+          Every recipe on this site, every guide, every essay would need a sibling for the new engine. That is not a small cost for the person maintaining the game.
+        </div>
+      </div>
+    </div>
+    <p>What actually happens in cases like this — a small browser game that becomes quietly popular — is not a sequel. It is a longer life for the original. The engine gets small updates. New elements get added when someone suggests a good one. The interface gets quality-of-life improvements. The game keeps being the game, just slightly more polished, because the entire appeal is that it does not demand anything from you. A sequel would demand something. That is the opposite of what works here.</p>
+    <p>So if you came here looking for <strong>Infinite Craft 2</strong>, the honest answer is that you are not going to find it, and you probably should not want it. What you want is already in the browser tab you had open before you searched. Close this page, go back to it, and make something new. That is what the game is for. If you cannot get back to it — for example, if the page is blocked on your network — the <a href="/unblocked" class="blg-inline">Infinite Craft unblocked guide</a> covers what actually works.</p>
+  </article>
+
+  <article class="blg-article" id="essay-recipes">
+    <div class="blg-kicker"><span class="blg-kicker-dot" style="background:#fb923c;box-shadow:0 0 8px rgba(251,146,60,.7)"></span>Essay 08 — On returning</div>
+    <h2>Five recipes I keep coming back to</h2>
+    <div class="blg-meta">
+      <span>📖 6 min read</span>
+      <span>🏷️ Recipes</span>
+      <span>🎯 Favourites</span>
+    </div>
+    <p>There are hundreds of thousands of possible combinations in this game. After a long time playing, the ones that stick with you are not the flashiest. They are the ones that reward coming back to them — because each one opens a branch you had forgotten about, or because they are the fastest way to explain to a friend what the game actually does. These are the five I keep landing on.</p>
+    <div class="blg-picks">
+      <div class="blg-pick">
+        <span class="blg-pick-emoji">🧬</span>
+        <div class="blg-pick-body">
+          <div class="blg-pick-name">Life</div>
+          <p class="blg-pick-text">The first real milestone in the game. <strong>Steam + Venus = Life</strong>, and everything downstream depends on it. Seven steps if you build the canonical chain, three if you stumble onto a shortcut. The full chain is one of the most-searched things on the entire site.</p>
+        </div>
+        <a href="/how-to-make-life" class="blg-pick-link">How to make Life →</a>
+      </div>
+      <div class="blg-pick">
+        <span class="blg-pick-emoji">🧑</span>
+        <div class="blg-pick-body">
+          <div class="blg-pick-name">Human</div>
+          <p class="blg-pick-text">Two valid routes — <strong>Adam + Eve</strong>, or the faster <strong>Life + Dust</strong>. Both produce the same element. Human is the hinge between biology and society, and every named character recipe in the game eventually traces back to it.</p>
+        </div>
+        <a href="/how-to-make-human" class="blg-pick-link">How to make Human →</a>
+      </div>
+      <div class="blg-pick">
+        <span class="blg-pick-emoji">🪐</span>
+        <div class="blg-pick-body">
+          <div class="blg-pick-name">Planet</div>
+          <p class="blg-pick-text">Two steps from the four starting elements. <strong>Earth + Wind = Dust</strong>, then <strong>Dust + Earth = Planet</strong>. The whole space branch unlocks from this one element, and it is also the fourth step in the Life chain — so you need it either way.</p>
+        </div>
+        <a href="/how-to-make-planet" class="blg-pick-link">How to make Planet →</a>
+      </div>
+      <div class="blg-pick">
+        <span class="blg-pick-emoji">🗾</span>
+        <div class="blg-pick-body">
+          <div class="blg-pick-name">Japan</div>
+          <p class="blg-pick-text">The longest country chain in the game. <strong>Land + Sushi = Japan</strong>, and getting to Land and Sushi takes eight combinations. Worth it because Japan opens Manga, Anime, and dozens of character recipes. The <a href="/how-to-make-japan" class="blg-inline">Japan guide</a> covers both the Sushi route and the Asia route.</p>
+        </div>
+        <a href="/how-to-make-japan" class="blg-pick-link">How to make Japan →</a>
+      </div>
+      <div class="blg-pick">
+        <span class="blg-pick-emoji">⚙️</span>
+        <div class="blg-pick-body">
+          <div class="blg-pick-name">Engine</div>
+          <p class="blg-pick-text">The fastest "advanced" element you can build. <strong>Water + Fire = Steam</strong>, then <strong>Steam + Fire = Engine</strong>. Two combinations from the starting elements, and the gateway to every vehicle, every machine, and the entire technology branch.</p>
+        </div>
+        <a href="/how-to-make-engine" class="blg-pick-link">How to make Engine →</a>
+      </div>
+    </div>
+    <p>Notice what these five have in common. None of them are single-purpose. Each one is a hub — the kind of element that keeps showing up later, no matter what you are building. That is the pattern to look for when you are deciding what to chase next. If you want the full list of hubs, the <a href="/recipes" class="blg-inline">Infinite Craft recipes hub</a> organises everything by category. If you want the ones with the most downstream combinations, the <a href="/tips-and-tricks" class="blg-inline">bridge elements section</a> of the tips page is the fastest way in.</p>
+    <p>Some other targets are worth chasing for different reasons. <a href="/how-to-make-money" class="blg-inline">How to make Money in Infinite Craft</a> is a mid-game discovery that opens the economic branch. <a href="/how-to-make-anime" class="blg-inline">How to make Anime in Infinite Craft</a> is the gate to every Japanese pop-culture character. <a href="/how-to-make-man" class="blg-inline">How to make Man in Infinite Craft</a> and <a href="/how-to-make-woman" class="blg-inline">Woman</a> are parallel builds that share nine of ten steps. <a href="/how-to-make-mud" class="blg-inline">Mud</a> is a two-step recipe that quietly gates the entire Adam and Eve chain. Each one is worth the detour for a different reason, and each one makes the next target easier.</p>
+  </article>
+
+  <section class="blg-faq">
+    <h2>❓ Quick questions about this blog</h2>
+    <p>Short answers to the questions readers send after finishing the essays. If your question is about the game itself rather than the writing here, the <a href="/faq" class="blg-inline">full FAQ page</a> covers over twenty-five topics in detail.</p>
+    <div class="blg-faq-list">
+      <div class="blg-faq-item">
+        <div class="blg-fq-q">Is this the official Infinite Craft blog?</div>
+        <p class="blg-fq-a">No. This is a fan resource. Everything on this site is written and tested by players, not by the people who make the game. The <a href="/about" class="blg-inline">about page</a> explains how the site works and how recipes get verified.</p>
+      </div>
+      <div class="blg-faq-item">
+        <div class="blg-fq-q">How often is the blog updated?</div>
+        <p class="blg-fq-a">Not on a schedule. New essays are added when there is something genuinely worth writing about. The <a href="/changelog" class="blg-inline">changelog page</a> tracks actual game updates if that is what you are looking for.</p>
+      </div>
+      <div class="blg-faq-item">
+        <div class="blg-fq-q">Can I use these essays on my own site?</div>
+        <p class="blg-fq-a">Not in full. You can quote short excerpts with a link back to the page they came from, and you can share the URL freely. The <a href="/terms" class="blg-inline">terms of use</a> page covers the specifics.</p>
+      </div>
+      <div class="blg-faq-item">
+        <div class="blg-fq-q">Where should I start if I just want recipes?</div>
+        <p class="blg-fq-a">Skip the blog and go straight to the <a href="/recipes" class="blg-inline">recipes hub</a>. The blog is written for players who already know the game and want to think about what it is doing. Recipes are elsewhere.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="blg-closing">
+    <h2>📖 Where to go from here</h2>
+    <p>These essays sit alongside the guides, not on top of them. If you want the actual chains — the short, direct recipes for <a href="/how-to-make-life" class="blg-inline">Life</a>, <a href="/how-to-make-human" class="blg-inline">Human</a>, <a href="/how-to-make-anime" class="blg-inline">Anime</a> — those live in the guides. This blog is where you come when you want to think about what you have been doing.</p>
+    <div class="blg-closing-links">
+      <a href="/recipes" class="blg-closing-link">
+        <span class="blg-cl-emoji">📖</span>
+        <div class="blg-cl-body">
+          <span class="blg-cl-name">All recipes hub</span>
+          <span class="blg-cl-hint">Every verified combination in one place</span>
+        </div>
+      </a>
+      <a href="/tips-and-tricks" class="blg-closing-link">
+        <span class="blg-cl-emoji">💡</span>
+        <div class="blg-cl-body">
+          <span class="blg-cl-name">Tips &amp; tricks</span>
+          <span class="blg-cl-hint">Bridge elements, reverse engineering, discoveries</span>
+        </div>
+      </a>
+      <a href="/how-to-play" class="blg-closing-link">
+        <span class="blg-cl-emoji">🎮</span>
+        <div class="blg-cl-body">
+          <span class="blg-cl-name">How to play</span>
+          <span class="blg-cl-hint">Controls, mechanics, first recipes</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer class="blg-foot">
+  <nav>
+    <a href="/">Home</a>
+    <a href="/how-to-play">How to Play</a>
+    <a href="/recipes">Recipes</a>
+    <a href="/unblocked">Unblocked</a>
+    <a href="/similar-games">Similar Games</a>
+    <a href="/tips-and-tricks">Tips</a>
+    <a href="/faq">FAQ</a>
+    <a href="/changelog">Changelog</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <p>Infinite Craft Game — fan resource. Play free, discover recipes, and enjoy endless crafting.</p>
+
+<div class="ic-liveinternet" style="display:none">
+<!--LiveInternet counter--><a href="https://www.liveinternet.ru/click"
+target="_blank"><img id="licnt7E62" width="0" height="0" style="border:0" 
+title="LiveInternet"
+src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7"
+alt=""/></a><script>(function(d,s){d.getElementById("licnt7E62").src=
+"https://counter.yadro.ru/hit?t45.1;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->
+</div>
+</footer>
+
+</body>
+</html>
