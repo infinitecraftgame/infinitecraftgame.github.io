@@ -1,0 +1,10 @@
+# Infinite Craft Game — fan resource
+# https://infinitecraftgame.github.io/
+
+User-agent: *
+Allow: /
+
+# Block nothing — every page on this site is meant to be indexed.
+# No admin panels, no private areas, no user-specific routes.
+
+Sitemap: https://infinitecraftgame.github.io/sitemap.xml
