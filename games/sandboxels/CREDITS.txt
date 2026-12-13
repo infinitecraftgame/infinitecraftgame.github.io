@@ -1,6 +1,0 @@
-Sandboxels by R74n.
-Local game version: 1.12, copied from the user-specified https://infinitecraft.co.uk/wp-content/uploads/games/html5/S/Sandboxels/index.html
-Missing fonts, translations and bundled mods: https://github.com/R74nCom/sandboxels
-Bundled featured scenes: https://github.com/R74nCom/Sandboxels-Featured-Saves
-Original license retained in LICENSE.txt.
-Local integration changes: local dependencies and save gallery, portal advertising/analytics/navigation removed.

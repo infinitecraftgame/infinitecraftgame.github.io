@@ -1,7 +1,0 @@
-/* Keep the simulation, settings, local saves and bundled featured saves. */
-#adTimerOverlay, #adCountdown, #playlightButton,
-#savesTabDiscord, #savesTabWorkshop, #savesOpenWorkshop, #savesGetOnSteam,
-#savesMenu .menuTab[data-tab="discord"], #savesMenu .menuTab[data-tab="workshop"],
-#install-button { display: none !important; }
-a:not([href]) { color: inherit; cursor: inherit; text-decoration: none; }
-[hidden] { display: none !important; }
