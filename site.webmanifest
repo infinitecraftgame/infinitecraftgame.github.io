@@ -1,0 +1,21 @@
+{
+  "name": "Infinite Craft \u2014 Play & Discover",
+  "short_name": "Infinite Craft",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f3fa",
+  "theme_color": "#4160f5",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
